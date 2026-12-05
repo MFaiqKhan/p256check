@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:55:55Z",
+ "generated": "2026-12-05T21:24:07Z",
  "cutoff": "2027-03-15",
  "rule": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
  "store_version": 45,
@@ -82,7 +82,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "chatgpt.com",
@@ -135,7 +135,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "api.openai.com",
@@ -188,7 +188,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "anthropic.com",
@@ -244,7 +244,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "claude.ai",
@@ -300,7 +300,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "api.anthropic.com",
@@ -353,7 +353,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "x.ai",
@@ -406,7 +406,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "grok.com",
@@ -459,7 +459,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "api.x.ai",
@@ -512,7 +512,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "gemini.google.com",
@@ -565,7 +565,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "generativelanguage.googleapis.com",
@@ -618,7 +618,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "mistral.ai",
@@ -671,7 +671,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "api.mistral.ai",
@@ -724,7 +724,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "huggingface.co",
@@ -773,7 +773,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "openrouter.ai",
@@ -826,7 +826,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "perplexity.ai",
@@ -879,7 +879,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:05Z"
     },
     {
      "host": "cohere.com",
@@ -935,7 +935,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "api.cohere.com",
@@ -991,7 +991,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "together.ai",
@@ -1044,7 +1044,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "groq.com",
@@ -1100,7 +1100,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "api.groq.com",
@@ -1153,7 +1153,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "deepseek.com",
@@ -1202,7 +1202,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "api.deepseek.com",
@@ -1251,7 +1251,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "replicate.com",
@@ -1304,7 +1304,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "elevenlabs.io",
@@ -1353,7 +1353,7 @@
       "p256_ca": [],
       "root": "GTS Root R1 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "stability.ai",
@@ -1409,7 +1409,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "midjourney.com",
@@ -1462,7 +1462,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "character.ai",
@@ -1515,7 +1515,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:48Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "cursor.com",
@@ -1571,7 +1571,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     }
    ]
   },
@@ -1629,7 +1629,7 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "api.github.com",
@@ -1682,7 +1682,7 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "gitlab.com",
@@ -1731,7 +1731,7 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "bitbucket.org",
@@ -1791,7 +1791,7 @@
       ],
       "root": "Amazon Root CA 3"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "npmjs.com",
@@ -1844,7 +1844,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "registry.npmjs.org",
@@ -1897,7 +1897,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "pypi.org",
@@ -1949,7 +1949,7 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "files.pythonhosted.org",
@@ -1998,7 +1998,7 @@
       "p256_ca": [],
       "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "crates.io",
@@ -2050,7 +2050,7 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "hub.docker.com",
@@ -2106,7 +2106,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "stackoverflow.com",
@@ -2162,7 +2162,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "vercel.com",
@@ -2218,7 +2218,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "netlify.com",
@@ -2270,7 +2270,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "supabase.com",
@@ -2326,7 +2326,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "fly.io",
@@ -2382,7 +2382,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "render.com",
@@ -2435,7 +2435,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "heroku.com",
@@ -2491,7 +2491,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "go.dev",
@@ -2540,7 +2540,7 @@
       "p256_ca": [],
       "root": "GTS Root R1 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "proxy.golang.org",
@@ -2593,7 +2593,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "rubygems.org",
@@ -2645,7 +2645,7 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     }
    ]
   },
@@ -2699,7 +2699,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:49Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "console.aws.amazon.com",
@@ -2715,7 +2715,7 @@
        "source": "served"
       },
       {
-       "name": "Amazon RSA 2048 M01",
+       "name": "Amazon RSA 2048 M04",
        "key": "RSA-2048",
        "role": "intermediate",
        "p256": false,
@@ -2729,7 +2729,7 @@
        "source": "chrome-root-store"
       }
      ],
-     "issuer": "Amazon RSA 2048 M01",
+     "issuer": "Amazon RSA 2048 M04",
      "leaf_expires": "2027-04-05",
      "site_key": "RSA-2048",
      "site_key_p256": false,
@@ -2748,7 +2748,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "cloud.google.com",
@@ -2801,7 +2801,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "console.cloud.google.com",
@@ -2854,7 +2854,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "azure.microsoft.com",
@@ -2913,7 +2913,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "portal.azure.com",
@@ -2972,7 +2972,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "cloudflare.com",
@@ -3025,7 +3025,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "dash.cloudflare.com",
@@ -3078,7 +3078,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "digitalocean.com",
@@ -3131,7 +3131,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "akamai.com",
@@ -3183,7 +3183,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "fastly.com",
@@ -3232,7 +3232,7 @@
       "p256_ca": [],
       "root": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "oracle.com",
@@ -3284,7 +3284,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "ibm.com",
@@ -3336,7 +3336,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "hetzner.com",
@@ -3388,7 +3388,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "ovhcloud.com",
@@ -3444,7 +3444,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     }
    ]
   },
@@ -3502,7 +3502,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "youtube.com",
@@ -3555,7 +3555,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "facebook.com",
@@ -3587,7 +3587,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-12",
+     "leaf_expires": "2026-12-13",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -3607,7 +3607,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "instagram.com",
@@ -3639,7 +3639,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-12",
+     "leaf_expires": "2026-12-13",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -3659,7 +3659,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:50Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "whatsapp.com",
@@ -3691,7 +3691,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-12",
+     "leaf_expires": "2026-12-13",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -3711,7 +3711,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "x.com",
@@ -3767,7 +3767,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "linkedin.com",
@@ -3819,7 +3819,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "reddit.com",
@@ -3871,7 +3871,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "wikipedia.org",
@@ -3927,7 +3927,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "amazon.com",
@@ -3979,7 +3979,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "apple.com",
@@ -4035,7 +4035,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "microsoft.com",
@@ -4094,7 +4094,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "netflix.com",
@@ -4146,7 +4146,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "tiktok.com",
@@ -4198,7 +4198,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "bing.com",
@@ -4257,7 +4257,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     }
    ]
   },
@@ -4318,7 +4318,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "zoom.us",
@@ -4370,7 +4370,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "notion.so",
@@ -4423,7 +4423,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "figma.com",
@@ -4472,7 +4472,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 4"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "atlassian.com",
@@ -4521,7 +4521,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:51Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "salesforce.com",
@@ -4573,7 +4573,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "stripe.com",
@@ -4622,7 +4622,7 @@
       "p256_ca": [],
       "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "api.stripe.com",
@@ -4674,7 +4674,7 @@
       "p256_ca": [],
       "root": "DigiCert Assured ID Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "paypal.com",
@@ -4726,7 +4726,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "shopify.com",
@@ -4779,7 +4779,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "dropbox.com",
@@ -4828,7 +4828,7 @@
       "p256_ca": [],
       "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "discord.com",
@@ -4881,7 +4881,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "okta.com",
@@ -4930,7 +4930,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "auth0.com",
@@ -4986,7 +4986,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "twilio.com",
@@ -5035,7 +5035,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:07Z"
     }
    ]
   },
@@ -5093,7 +5093,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "cisa.gov",
@@ -5145,7 +5145,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "nsa.gov",
@@ -5201,7 +5201,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "nist.gov",
@@ -5257,7 +5257,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "whitehouse.gov",
@@ -5313,7 +5313,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:52Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "login.gov",
@@ -5369,7 +5369,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "irs.gov",
@@ -5418,7 +5418,7 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:07Z"
     },
     {
      "host": "usa.gov",
@@ -5474,7 +5474,7 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:54Z"
+     "checked_at": "2026-12-05T21:24:07Z"
     },
     {
      "host": "nasa.gov",
@@ -5530,7 +5530,7 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "gov.uk",
@@ -5582,7 +5582,7 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T16:55:53Z"
+     "checked_at": "2026-12-05T21:24:06Z"
     },
     {
      "host": "canada.ca",
@@ -5631,7 +5631,7 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T16:55:54Z"
+     "checked_at": "2026-12-05T21:24:07Z"
     },
     {
      "host": "europa.eu",
@@ -5680,7 +5680,7 @@
       "p256_ca": [],
       "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
      },
-     "checked_at": "2026-12-05T16:55:54Z"
+     "checked_at": "2026-12-05T21:24:07Z"
     }
    ]
   }
