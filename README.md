@@ -1,5 +1,9 @@
 # p256check
 
+[![Today's numbers: top-10,000 sites that chain through a P-256 CA](https://mfaiqkhan.github.io/p256check/card.svg)](https://mfaiqkhan.github.io/p256check/)
+
+**Check your site and see the full daily scoreboard: https://mfaiqkhan.github.io/p256check/** (the card above updates every day).
+
 **Will Chrome block your site on 15 March 2027?** From that date Chrome blocks certificate chains in which
 any CA certificate has an ECDSA P-256 key ([Chrome Root Program, 3 Dec 2026](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o)).
 Microsoft follows: Edge applies the same rule on the same day, and Windows stops trusting P-256 *roots* on

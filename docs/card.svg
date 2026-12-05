@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="2,042 of 8,247 top sites chain through a P-256 CA">
+<title>Chrome P-256 CA cutoff: 2,042 of 8,247 top sites at risk (2026-12-05)</title>
+<rect x="1" y="1" width="1198" height="418" rx="18" fill="#ffffff" stroke="#e3e6eb" stroke-width="2"/>
+<text x="48" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="750" fill="#16181d" text-anchor="start">Chrome and Edge distrust P-256 CAs in 100 days</text>
+<text x="48" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#5d6470" text-anchor="start">15 March 2027. Windows drops P-256 roots on 23 February 2027.</text>
+<text x="48" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#b3261e" text-anchor="start">2,042</text>
+<text x="48" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">of 8,247 top-10,000 sites</text>
+<text x="48" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">chain through a P-256 CA (24.8%)</text>
+<text x="440" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#b3261e" text-anchor="start">26</text>
+<text x="440" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">already hold a certificate</text>
+<text x="440" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">valid past 15 March: blocked</text>
+<text x="820" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#8a5300" text-anchor="start">17</text>
+<text x="820" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">chain to a P-256 root that</text>
+<text x="820" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#5d6470" text-anchor="start">Windows drops on 23 February</text>
+<line x1="48" y1="336" x2="1152" y2="336" stroke="#e3e6eb" stroke-width="2"/>
+<text x="48" y="378" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#5d6470" text-anchor="start">Updated 2026-12-05 · Tranco top 10,000 · 96% issued by Google Trust Services · mfaiqkhan.github.io/p256check</text>
+</svg>

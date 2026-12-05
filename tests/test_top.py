@@ -35,5 +35,28 @@ class TestSurveyRows(unittest.TestCase):
         self.assertGreaterEqual(len(rows), 1000)
 
 
+
+class TestCard(unittest.TestCase):
+    def top(self):
+        return {"generated": "2026-12-05T21:27:57Z", "cutoff": "2027-03-15", "windows_cutoff": "2027-02-23",
+                "summary": {"answered": 8247, "p256_ca": 2042, "chrome": {"blocked": 26}, "windows_p256_root": 17,
+                            "by_p256_ca": {"WE1 (Google Trust Services)": 1806, "WE2 (Google Trust Services)": 163,
+                                           "Amazon ECDSA 256 M04": 9}}}
+
+    def test_numbers_and_valid_svg(self):
+        import xml.etree.ElementTree as ET
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scoreboard"))
+        import card
+        svg = card.build(self.top(), [])
+        ET.fromstring(svg)
+        for s in ("in 100 days", "2,042", "of 8,247", "(24.8%)", ">26<", ">17<", "23 February", "96% issued by Google",
+                  "Updated 2026-12-05"):
+            self.assertIn(s, svg)
+        self.assertNotIn("<path", svg)                     # one day of history: no trend line yet
+        two = [{"date": "2026-12-05", "answered": 8247, "p256_ca": 2042},
+               {"date": "2026-12-06", "answered": 8240, "p256_ca": 1990}]
+        self.assertIn("share since 5 Dec", card.build(self.top(), two))
+
+
 if __name__ == "__main__":
     unittest.main()
