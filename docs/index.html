@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>March 15 P-256 countdown: will Chrome block your site?</title>
+<meta name="description" content="From 15 March 2027 Chrome blocks certificate chains with an ECDSA P-256 CA key. Check any site, and see which major AI, developer, cloud and government sites are affected today.">
+<meta property="og:title" content="March 15 P-256 countdown: will Chrome block your site?">
+<meta property="og:description" content="A daily scoreboard of ~100 major sites against Chrome's P-256 CA rule, plus a checker that reads every CA key on the path to a Chrome root.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316181d'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='monospace'%3E15%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Will Chrome block your site on 15 March 2027?</h1>
+  <p class="lede">From <strong>15 March 2027, 00:00 UTC</strong>, Chrome blocks certificate chains in which
+    <strong>any CA certificate has an ECDSA P-256 key</strong> (<a id="rule-link" href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o">Chrome Root Program, 3 Dec 2026</a>).
+    Your own site key is not covered. The CA that issues your <em>next</em> certificate is what matters.
+    Microsoft follows: <strong>Edge</strong> applies the same rule on the same day, and <strong>Windows</strong> stops trusting P-256 <em>roots</em> on <strong>23 February 2027</strong>
+    (<a href="https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md">Microsoft Trusted Root Program, 4 Dec 2026</a>).</p>
+
+  <div class="count" aria-live="polite">
+    <div><div class="big" id="days">–</div><div class="unit">days to the cutoff</div></div>
+    <div><div class="big" id="share-top">–</div><div class="unit">of the top 10,000 sites that answered chain through a P-256 CA today</div></div>
+    <div><div class="big" id="share">–</div><div class="unit" id="share-unit">major AI, developer and cloud sites</div></div>
+  </div>
+
+  <section class="checker" aria-labelledby="check-h">
+    <h2 id="check-h" style="margin-top:0">Check a site</h2>
+    <form id="check-form">
+      <label for="host" class="visually-hidden" style="position:absolute;left:-9999px">Domain</label>
+      <input id="host" name="host" placeholder="example.com" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+      <button id="check-btn" type="submit">Check</button>
+    </form>
+    <p class="hint">Reads the chain the server sends, fetches missing intermediates, and follows it to a root in the Chrome Root Store. Every CA key on the way counts, root included.</p>
+    <div class="result" id="result" aria-live="polite"></div>
+  </section>
+
+  <h2>106 major sites</h2>
+  <p class="small" id="generated"></p>
+  <div class="stats" id="stats"></div>
+  <div id="changes"></div>
+  <div id="spark"></div>
+  <div class="filters" role="group" aria-label="Filter">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="p256" aria-pressed="false">P-256 CA in chain</button>
+    <button type="button" data-f="ok" aria-pressed="false">Not affected</button>
+    <button type="button" data-f="pq" aria-pressed="false">No post-quantum key exchange</button>
+  </div>
+  <div class="tablewrap"><table id="board">
+    <thead><tr><th>Site</th><th>Chrome</th><th class="opt">Edge</th><th class="opt">Windows</th><th>P-256 CA</th><th class="opt">Cert expires</th><th>ML-KEM</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <h2>The top 10,000 sites</h2>
+  <p class="small">Every domain in a pinned <a href="https://tranco-list.eu/">Tranco</a> top-10,000 list, checked daily (the domain, else www). Infrastructure domains with no website do not answer and are left out of the shares.</p>
+  <div id="top"></div>
+
+  <section class="alert" id="alert-box" hidden>
+    <h2 style="margin-top:0">Have 20 or 200 domains?</h2>
+    <p>Send a list and get a CSV of every chain, plus a re-check before each renewal until 15 March.</p>
+    <p><a id="alert-link" href="#">Bulk check and renewal alerts</a></p>
+  </section>
+
+  <h2>How it is judged</h2>
+  <ul class="method">
+    <li><b>Blocked from 15 March</b>: a CA key on the path to a Chrome root is P-256 and the current certificate is valid past the cutoff.</li>
+    <li><b>Renewal at risk</b>: a CA key on the path is P-256, but the certificate expires before the cutoff. If the next one comes from the same CA, it will be blocked. Google says over 99% of affected certificates expire first, so this is the common case.</li>
+    <li><b>Depends on path</b>: the chain the server sends has a P-256 CA key, but another path to a Chrome root avoids it.</li>
+    <li><b>Not affected</b>: no CA key on the path is P-256. A P-256 <em>site</em> key is shown, but the rule does not cover it.</li>
+    <li>Roots come from the Chrome Root Store in Chromium's source (<span id="store-version">version ?</span>). The 3 P-256 roots in it match Google's announcement.</li>
+    <li><b>Edge</b> uses Microsoft's root store with Chrome's rule (any P-256 CA key, 15 March). <b>Windows</b> drops trust in P-256 roots only, on 23 February. Microsoft's roots come from its CCADB report (server-authentication roots, 5 of them P-256) and Microsoft's own download point.</li>
+    <li>Certificates are linked by name and key identifier, as a path builder chooses candidates. Signatures are not verified.</li>
+    <li>One connection from one place: a CDN can serve different chains in other regions, and a server with both RSA and ECDSA certificates shows the one a modern client gets.</li>
+    <li>"ML-KEM key exchange" means the server accepted an ML-KEM group (for example X25519MLKEM768) in a TLS 1.3 handshake. That protects recorded traffic against a future quantum computer. It is separate from the 15 March rule.</li>
+  </ul>
+
+  <footer>
+    <p id="foot-repo"></p>
+    <p>Data is public TLS handshake information, refreshed daily. A wrong result? Open an issue with the host and we will re-check it.</p>
+  </footer>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+ "about": "Real open-source projects for the precision check (eval_real.py). Pinned to release tags; chosen 2026-12-04 before any scan, for a spread of languages and crypto uses.",
+ "seed": 20261204,
+ "per_project": 10,
+ "projects": [
+  {"name": "paramiko",          "lang": "Python", "repo": "https://github.com/paramiko/paramiko",          "ref": "5.1.0"},
+  {"name": "pyjwt",             "lang": "Python", "repo": "https://github.com/jpadilla/pyjwt",            "ref": "2.15.1"},
+  {"name": "requests",          "lang": "Python", "repo": "https://github.com/psf/requests",              "ref": "v2.34.2"},
+  {"name": "django",            "lang": "Python", "repo": "https://github.com/django/django",             "ref": "6.1.4"},
+  {"name": "golang-jwt",        "lang": "Go",     "repo": "https://github.com/golang-jwt/jwt",           "ref": "v5.4.0"},
+  {"name": "age",               "lang": "Go",     "repo": "https://github.com/FiloSottile/age",          "ref": "v1.4.0"},
+  {"name": "jjwt",              "lang": "Java",   "repo": "https://github.com/jwtk/jjwt",                "ref": "0.13.0"},
+  {"name": "node-jsonwebtoken", "lang": "JS",     "repo": "https://github.com/auth0/node-jsonwebtoken",  "ref": "v9.0.3"},
+  {"name": "forge",             "lang": "JS",     "repo": "https://github.com/digitalbazaar/forge",      "ref": "v1.4.4"},
+  {"name": "rust-jsonwebtoken", "lang": "Rust",   "repo": "https://github.com/Keats/jsonwebtoken",       "ref": "v12.0.0"},
+  {"name": "dropbear",          "lang": "C",      "repo": "https://github.com/mkj/dropbear",             "ref": "DROPBEAR_2026.94"}
+ ]
+}

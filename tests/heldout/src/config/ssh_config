@@ -1,0 +1,18 @@
+Host *
+    KexAlgorithms mlkem768x25519-sha256,curve25519-sha256
+    HostKeyAlgorithms ssh-ed25519,rsa-sha2-256
+    IdentityFile ~/.ssh/id_ed25519
+    ServerAliveInterval 30
+
+# Vendor firmware 2.1 on the old switch only speaks the 1024-bit DH group and ssh-rsa.
+Host old-switch.lan
+    KexAlgorithms +diffie-hellman-group1-sha1
+    HostKeyAlgorithms +ssh-rsa
+    PubkeyAcceptedAlgorithms +ssh-dss
+    Ciphers +3des-cbc
+    User admin
+
+Host git.example.com
+    User git
+    # key lives on a YubiKey (ecdsa-sk), see ops wiki
+    IdentityFile ~/.ssh/id_ecdsa_sk

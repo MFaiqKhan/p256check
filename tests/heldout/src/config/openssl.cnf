@@ -1,0 +1,21 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+ssl_conf = ssl_sect
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+MinProtocol = TLSv1.2
+Groups = X25519MLKEM768:X25519:secp256r1:ffdhe3072
+SignatureAlgorithms = ed25519:ECDSA+SHA256:rsa_pss_rsae_sha256
+CipherString = DEFAULT:@SECLEVEL=2
+
+[req]
+default_md = sha256
+distinguished_name = req_dn
+prompt = no
+
+[req_dn]
+CN = internal.example.com

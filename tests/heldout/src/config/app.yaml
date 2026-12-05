@@ -1,0 +1,19 @@
+service:
+  name: orders-api
+  docs_url: https://wiki.example.com/security/md5-deprecation
+
+auth:
+  jwt:
+    issuer: https://auth.example.com
+    algorithm: ES256
+    allowed_algorithms: [ES256, EdDSA]
+    leeway_seconds: 30
+
+storage:
+  # S3 ETags are MD5 for single-part uploads; we do not verify them
+  bucket: orders-archive
+  region: eu-central-1
+
+sensors:
+  pressure_unit: kPa
+  ec_unit: mS/cm

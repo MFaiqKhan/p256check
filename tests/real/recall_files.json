@@ -1,0 +1,296 @@
+[
+ {
+  "project": "paramiko",
+  "ref": "5.1.0",
+  "language": "Python",
+  "path": "paramiko/kex_curve25519.py",
+  "candidates_in_project": 32
+ },
+ {
+  "project": "paramiko",
+  "ref": "5.1.0",
+  "language": "Python",
+  "path": "tests/_loop.py",
+  "candidates_in_project": 32
+ },
+ {
+  "project": "paramiko",
+  "ref": "5.1.0",
+  "language": "Python",
+  "path": "tests/auth.py",
+  "candidates_in_project": 32
+ },
+ {
+  "project": "paramiko",
+  "ref": "5.1.0",
+  "language": "Python",
+  "path": "tests/test_pkey.py",
+  "candidates_in_project": 32
+ },
+ {
+  "project": "pyjwt",
+  "ref": "2.15.1",
+  "language": "Python",
+  "path": "jwt/api_jwk.py",
+  "candidates_in_project": 6
+ },
+ {
+  "project": "pyjwt",
+  "ref": "2.15.1",
+  "language": "Python",
+  "path": "tests/keys/__init__.py",
+  "candidates_in_project": 6
+ },
+ {
+  "project": "pyjwt",
+  "ref": "2.15.1",
+  "language": "Python",
+  "path": "tests/test_advisory.py",
+  "candidates_in_project": 6
+ },
+ {
+  "project": "pyjwt",
+  "ref": "2.15.1",
+  "language": "Python",
+  "path": "tests/test_api_jwk.py",
+  "candidates_in_project": 6
+ },
+ {
+  "project": "requests",
+  "ref": "v2.34.2",
+  "language": "Python",
+  "path": "src/requests/auth.py",
+  "candidates_in_project": 2
+ },
+ {
+  "project": "requests",
+  "ref": "v2.34.2",
+  "language": "Python",
+  "path": "src/requests/packages.py",
+  "candidates_in_project": 2
+ },
+ {
+  "project": "django",
+  "ref": "6.1.4",
+  "language": "Python",
+  "path": "django/contrib/sessions/backends/file.py",
+  "candidates_in_project": 50
+ },
+ {
+  "project": "django",
+  "ref": "6.1.4",
+  "language": "Python",
+  "path": "tests/auth_tests/test_templatetags.py",
+  "candidates_in_project": 50
+ },
+ {
+  "project": "django",
+  "ref": "6.1.4",
+  "language": "Python",
+  "path": "tests/forms_tests/widget_tests/test_textinput.py",
+  "candidates_in_project": 50
+ },
+ {
+  "project": "django",
+  "ref": "6.1.4",
+  "language": "Python",
+  "path": "tests/postgres_tests/test_operations.py",
+  "candidates_in_project": 50
+ },
+ {
+  "project": "golang-jwt",
+  "ref": "v5.4.0",
+  "language": "Go",
+  "path": "ecdsa_test.go",
+  "candidates_in_project": 15
+ },
+ {
+  "project": "golang-jwt",
+  "ref": "v5.4.0",
+  "language": "Go",
+  "path": "ed25519.go",
+  "candidates_in_project": 15
+ },
+ {
+  "project": "golang-jwt",
+  "ref": "v5.4.0",
+  "language": "Go",
+  "path": "rsa_pss.go",
+  "candidates_in_project": 15
+ },
+ {
+  "project": "golang-jwt",
+  "ref": "v5.4.0",
+  "language": "Go",
+  "path": "test/helpers.go",
+  "candidates_in_project": 15
+ },
+ {
+  "project": "age",
+  "ref": "v1.4.0",
+  "language": "Go",
+  "path": "agessh/encrypted_keys.go",
+  "candidates_in_project": 27
+ },
+ {
+  "project": "age",
+  "ref": "v1.4.0",
+  "language": "Go",
+  "path": "cmd/age/parse.go",
+  "candidates_in_project": 27
+ },
+ {
+  "project": "age",
+  "ref": "v1.4.0",
+  "language": "Go",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "candidates_in_project": 27
+ },
+ {
+  "project": "age",
+  "ref": "v1.4.0",
+  "language": "Go",
+  "path": "extra/age-plugin-tagpq/plugin-tagpq.go",
+  "candidates_in_project": 27
+ },
+ {
+  "project": "jjwt",
+  "ref": "0.13.0",
+  "language": "Java",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "candidates_in_project": 116
+ },
+ {
+  "project": "jjwt",
+  "ref": "0.13.0",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "candidates_in_project": 116
+ },
+ {
+  "project": "jjwt",
+  "ref": "0.13.0",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "candidates_in_project": 116
+ },
+ {
+  "project": "jjwt",
+  "ref": "0.13.0",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "candidates_in_project": 116
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "ref": "v9.0.3",
+  "language": "JS",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "candidates_in_project": 11
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "ref": "v9.0.3",
+  "language": "JS",
+  "path": "test/jwt.hs.tests.js",
+  "candidates_in_project": 11
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "ref": "v9.0.3",
+  "language": "JS",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "candidates_in_project": 11
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "ref": "v9.0.3",
+  "language": "JS",
+  "path": "test/verify.tests.js",
+  "candidates_in_project": 11
+ },
+ {
+  "project": "forge",
+  "ref": "v1.4.4",
+  "language": "JS",
+  "path": "lib/asn1-validator.js",
+  "candidates_in_project": 63
+ },
+ {
+  "project": "forge",
+  "ref": "v1.4.4",
+  "language": "JS",
+  "path": "tests/karma/web-worker-rsa.js",
+  "candidates_in_project": 63
+ },
+ {
+  "project": "forge",
+  "ref": "v1.4.4",
+  "language": "JS",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "candidates_in_project": 63
+ },
+ {
+  "project": "forge",
+  "ref": "v1.4.4",
+  "language": "JS",
+  "path": "tests/unit/index.js",
+  "candidates_in_project": 63
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "ref": "v12.0.0",
+  "language": "Rust",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "candidates_in_project": 23
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "ref": "v12.0.0",
+  "language": "Rust",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "candidates_in_project": 23
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "ref": "v12.0.0",
+  "language": "Rust",
+  "path": "src/header.rs",
+  "candidates_in_project": 23
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "ref": "v12.0.0",
+  "language": "Rust",
+  "path": "tests/rsa/mod.rs",
+  "candidates_in_project": 23
+ },
+ {
+  "project": "dropbear",
+  "ref": "DROPBEAR_2026.94",
+  "language": "C",
+  "path": "fuzz/fuzzer-kexmlkem-cli.c",
+  "candidates_in_project": 200
+ },
+ {
+  "project": "dropbear",
+  "ref": "DROPBEAR_2026.94",
+  "language": "C",
+  "path": "libtomcrypt/src/pk/ecc/ltc_ecc_is_valid_idx.c",
+  "candidates_in_project": 200
+ },
+ {
+  "project": "dropbear",
+  "ref": "DROPBEAR_2026.94",
+  "language": "C",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "candidates_in_project": 200
+ },
+ {
+  "project": "dropbear",
+  "ref": "DROPBEAR_2026.94",
+  "language": "C",
+  "path": "libtommath/tommath_superclass.h",
+  "candidates_in_project": 200
+ }
+]

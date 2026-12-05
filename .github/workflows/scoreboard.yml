@@ -1,0 +1,43 @@
+name: scoreboard
+
+on:
+  schedule:
+    - cron: "17 6 * * *"        # daily, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scoreboard
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Refresh the Chrome and Microsoft root stores (Mondays)
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python tools/update_root_store.py
+            python tools/update_ms_root_store.py
+          fi
+      - name: Unit tests
+        run: python -m unittest tests.test_p256
+      - name: Check every scoreboard host
+        run: python scoreboard/scan.py
+      - name: Survey the pinned top 10,000
+        run: python scoreboard/top.py scan --workers 32
+      - name: Commit the new data
+        run: |
+          git config user.name "scoreboard-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data p256check/data/chrome_root_store.json p256check/data/microsoft_root_store.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "scoreboard: $(date -u +%Y-%m-%d)"
+          git push

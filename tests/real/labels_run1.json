@@ -1,0 +1,772 @@
+[
+ {
+  "id": "9c4735c47d",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Declares paramiko's Ed25519Key class, used for SSH Ed25519 signing keys."
+ },
+ {
+  "id": "7b4461bc45",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "nacl.signing.SigningKey built from Ed25519 private key bytes."
+ },
+ {
+  "id": "cb48ed0a26",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Cipher table entry DES-EDE3-CBC -> TripleDES for decrypting legacy PEM private keys."
+ },
+ {
+  "id": "daa816143b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "ecdh-sha2-nistp384 listed in paramiko's preferred SSH key exchange algorithms."
+ },
+ {
+  "id": "8e669658c4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test asserts RSAKey supports the rsa-sha2-256 signature identifier (registry of supported algorithms)."
+ },
+ {
+  "id": "c2e0b14979",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test tries ed25519 key file for SSH public-key authentication."
+ },
+ {
+  "id": "e05161eed4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test signs and verifies with rsa-sha2-512."
+ },
+ {
+  "id": "cea3209a1a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test builds an Ed25519Key public key and checks signing capability."
+ },
+ {
+  "id": "4e339651ec",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test builds RSA host key used for SSH server signature."
+ },
+ {
+  "id": "270dc6df44",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "diffie-hellman-group14-sha256 is listed in disabled_algorithms (explicitly disabled in this test)."
+ },
+ {
+  "id": "2343e4cc08",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "JWK EC crv P-521 mapped to ES512."
+ },
+ {
+  "id": "49efbef1fb",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "SSH key-prefix list used only by is_ssh_key to reject asymmetric keys as HMAC secrets; no ECDSA use."
+ },
+ {
+  "id": "e10210031d",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PKCS#8 EC private key on prime256v1 (P-256)."
+ },
+ {
+  "id": "22a158de06",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "EC public key on P-256, used for ES256 JWT tests."
+ },
+ {
+  "id": "9c2cfc2a96",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test asserts RS512 (RSA PKCS#1 v1.5 signature) is in the JWS algorithm registry."
+ },
+ {
+  "id": "0d233f7e3f",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test parameter ES256K with secp256k1 JWK keys for encode/decode."
+ },
+ {
+  "id": "0e593e0bd9",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Decode with algorithms=['HS256'] (HMAC-SHA256)."
+ },
+ {
+  "id": "83cd7503a1",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "jwt.decode with algorithms=['HS256']."
+ },
+ {
+  "id": "0f515160d5",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "jwt.encode with algorithm='HS256'."
+ },
+ {
+  "id": "d8901c93f6",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "jwt.encode with algorithm='HS256'."
+ },
+ {
+  "id": "f79efd510e",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 used for HTTP Digest auth 'SHA' algorithm."
+ },
+ {
+  "id": "84981acf5b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 used to derive the digest-auth cnonce."
+ },
+ {
+  "id": "2cc1b53e53",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "PKCS#8 RSA private key (rsaEncryption)."
+ },
+ {
+  "id": "845284545b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Self-signed CA cert: RSA 2048 key, sha256WithRSAEncryption signature."
+ },
+ {
+  "id": "05591f31ba",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Server cert with RSA 2048 public key, signed sha256WithRSAEncryption."
+ },
+ {
+  "id": "90736d6562",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Server cert signed with sha256WithRSAEncryption."
+ },
+ {
+  "id": "58f6c968b9",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second cert in bundle (root CA) has RSA 2048 key."
+ },
+ {
+  "id": "db40ecc9fe",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second cert in bundle (root CA) signed sha256WithRSAEncryption."
+ },
+ {
+  "id": "fb1888d607",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Root CA cert in client bundle signed sha256WithRSAEncryption."
+ },
+ {
+  "id": "8b7a99787b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Server cert with RSA 2048 public key, signed sha256WithRSAEncryption."
+ },
+ {
+  "id": "4a8dea22b6",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.md5 used by Django's MD5PasswordHasher."
+ },
+ {
+  "id": "9bbd8e4f84",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Sets default HMAC hash algorithm to sha1 for base64_hmac."
+ },
+ {
+  "id": "cb9a995288",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 used to build template cache keys."
+ },
+ {
+  "id": "280c59f268",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hash_algorithm = 'md5', used by hashlib.new for test shuffling."
+ },
+ {
+  "id": "ab6ee8c188",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 of uploaded file contents in test."
+ },
+ {
+  "id": "1a048da0c7",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 of encoded post data in test."
+ },
+ {
+  "id": "f6dab63c0c",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 of uploaded file in test view."
+ },
+ {
+  "id": "fd342d76a2",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.sha1 of string value in test view."
+ },
+ {
+  "id": "956ec9b7be",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Signer configured with algorithm='sha512' (HMAC-SHA512)."
+ },
+ {
+  "id": "292e99483f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "salted_hmac test case with algorithm 'sha1' and sha1 block size."
+ },
+ {
+  "id": "e85d497581",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Registers ES384 signing method (SHA-384, 384-bit curve)."
+ },
+ {
+  "id": "ea185c91a4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test case selects the EdDSA JWT algorithm with Ed25519 keys."
+ },
+ {
+  "id": "7795c66625",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Parser restricted to valid methods RS256/HS256; RS256 is RSA signature."
+ },
+ {
+  "id": "a7f9b868b5",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Parser valid methods include ES256 (ECDSA P-256)."
+ },
+ {
+  "id": "5a2cd8b096",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "rsa.VerifyPKCS1v15 verifies an RSA signature."
+ },
+ {
+  "id": "360bd0069b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "rsa.SignPSS creates an RSA-PSS signature."
+ },
+ {
+  "id": "91423b7c23",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "rsa.GenerateKey with 2048 bits in test."
+ },
+ {
+  "id": "2abf28a229",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Imports Go crypto/rsa, used to parse RSA keys in this file."
+ },
+ {
+  "id": "19463bd474",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "EC private key on prime256v1 (P-256)."
+ },
+ {
+  "id": "168e842795",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "EC public key on P-256 used for ES256 tests."
+ },
+ {
+  "id": "7b2e26637e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "rsa.GenerateKey 2048 for an age SSH-RSA identity test."
+ },
+ {
+  "id": "3606a30ca4",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Inspector test feeds fake stanza type names with no key material; no ML-KEM/X25519 operation."
+ },
+ {
+  "id": "74c1b6b5c5",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Inspector test with fake stanza type strings; no X25519 operation."
+ },
+ {
+  "id": "e9e819d97c",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "buildFile writes a header with a keyless 'X25519' stanza type label only; no X25519 operation."
+ },
+ {
+  "id": "920821cc97",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Checks the ECDH public key curve is X25519 for the hybrid recipient."
+ },
+ {
+  "id": "b4d058b6bd",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "HPKE label constant for age's ML-KEM-768+X25519 hybrid recipient (param components match; age's combiner is HPKE, not the SSH -sha256 KEX)."
+ },
+ {
+  "id": "1192a20371",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Unwrap only accepts the mlkem768x25519 hybrid stanza type."
+ },
+ {
+  "id": "b52eb811a8",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Error-message text naming mlkem768x25519."
+ },
+ {
+  "id": "440d073c46",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "X25519 recipient stanza type written after an X25519 key agreement."
+ },
+ {
+  "id": "ab04ee8e96",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "curve25519.X25519 computes the shared secret."
+ },
+ {
+  "id": "b394163cac",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Registry constant RSA-OAEP-256 key management algorithm."
+ },
+ {
+  "id": "b35b157a29",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test signs/verifies with EdDSA using Ed448 keys."
+ },
+ {
+  "id": "9f0e64e669",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Uses Jwts.SIG.HS256 to create a signing key and sign."
+ },
+ {
+  "id": "b211084bc5",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Expected JWS header alg HS256 for a token signed with an HMAC key."
+ },
+ {
+  "id": "d5f47d48b6",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Calls signWith with SignatureAlgorithm.ES256 (test of key-type validation)."
+ },
+ {
+  "id": "8c52f9ed8f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Generates an RS256 RSA key pair for a signature test."
+ },
+ {
+  "id": "220e7d47ea",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Loads ES512 (P-521) test key/cert bundle."
+ },
+ {
+  "id": "fc835db6a4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "PKCS#8 RSA private key (3072-bit)."
+ },
+ {
+  "id": "62605c66d3",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "PKCS#8 X25519 private key."
+ },
+ {
+  "id": "9ea240276e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Certificate with an X448 public key (signed with Ed448)."
+ },
+ {
+  "id": "79c73c1c61",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Adds PS256/384/512 (RSA-PSS) to supported signing algorithms."
+ },
+ {
+  "id": "b35e530129",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test signs with algorithm HS256."
+ },
+ {
+  "id": "1556ac4686",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "jwt.sign with algorithm HS256."
+ },
+ {
+  "id": "bf56ccaf01",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Sign helper with algorithm HS256."
+ },
+ {
+  "id": "32d913721e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Sign helper with algorithm HS256."
+ },
+ {
+  "id": "ad6e652f52",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Selects RS256 for jwt.sign in a test of key-type rejection."
+ },
+ {
+  "id": "e885a7bb7b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Selects RS256 for validateAsymmetricKey in a test."
+ },
+ {
+  "id": "df3eab67e8",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test maps ES512 to curve secp521r1 (P-521)."
+ },
+ {
+  "id": "ec64fea105",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Loads a secp521r1 (P-521) private key for ES algorithm tests."
+ },
+ {
+  "id": "a4f6f36f75",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "jwt.verify with algorithms ['ES256']."
+ },
+ {
+  "id": "76e602bf62",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "DES-EDE3-CBC case selects 3DES decryption for encrypted PEM keys."
+ },
+ {
+  "id": "12337f5474",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "RSASSA-PKCS1-V1_5 signature verification scheme."
+ },
+ {
+  "id": "620a6f20c6",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "sha512WithRSAEncryption signature OID selects SHA-512 digest for RSA signature check."
+ },
+ {
+  "id": "aef2053e5d",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "forge.md.sha1.create() in SHA-1 test."
+ },
+ {
+  "id": "8b324e0c1f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "SHA-1 digest used for RSA signing in test."
+ },
+ {
+  "id": "50c85babbe",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "pki.rsa.generateKeyPair(2048) for intermediate CA key."
+ },
+ {
+  "id": "5e10f24294",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "DES-ECB decipher in test."
+ },
+ {
+  "id": "2b8532d89f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "3DES-CBC decipher in test."
+ },
+ {
+  "id": "865ba2742f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "PKCS#12 created with algorithm '3des'."
+ },
+ {
+  "id": "ac76caf562",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Algorithm list includes aes128 for encrypting RSA private keys."
+ },
+ {
+  "id": "8f32933083",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Optional dependency on p384 crate with ecdsa feature."
+ },
+ {
+  "id": "0463577d6f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Optional dependency on rsa crate."
+ },
+ {
+  "id": "0a13bc1bd3",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "ed25519_dalek::SigningKey::generate creates an Ed25519 key."
+ },
+ {
+  "id": "08fa0a468a",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Parses 'EdDSA' into Algorithm::EdDSA."
+ },
+ {
+  "id": "f817b2e4bd",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Imports aws_lc_rs Ed25519KeyPair, used for EdDSA keys in this module."
+ },
+ {
+  "id": "1ad1fd9fde",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Imports p384 ECDSA signing/verifying types used for ES384."
+ },
+ {
+  "id": "ef36a14ed4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "JWK KeyAlgorithm enum entry RSA-OAEP (RSA key encryption)."
+ },
+ {
+  "id": "a11ab06346",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Parses 'ES384' into KeyAlgorithm::ES384."
+ },
+ {
+  "id": "1709e536a9",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Parses 'RS256' into KeyAlgorithm::RS256."
+ },
+ {
+  "id": "78bf189e2b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test JWK with alg RS256 used to encode/decode."
+ },
+ {
+  "id": "b34801bca9",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "3des-cbc entry in Dropbear cipher list (build option, off by default)."
+ },
+ {
+  "id": "b1c1f6835d",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "sk-ssh-ed25519@openssh.com signature algorithm entry."
+ },
+ {
+  "id": "59855dc4d1",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "ecdsa-sha2-nistp384 signature algorithm entry."
+ },
+ {
+  "id": "88c8683d1f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "ssh-dss signature algorithm entry (build option, off by default)."
+ },
+ {
+  "id": "17cc9143a7",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "sntrup761x25519-sha512@openssh.com key exchange entry."
+ },
+ {
+  "id": "e45751497c",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Imported OpenSSH RSA key gets ssh-rsa key type."
+ },
+ {
+  "id": "88c82f2360",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Includes the ML-KEM-768 header in Dropbear's ML-KEM-768 wrapper."
+ },
+ {
+  "id": "013426737a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Defines ssh-ed25519 key type string."
+ },
+ {
+  "id": "190ffd444f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Test requirements pin asyncssh (SSH library)."
+ },
+ {
+  "id": "3c03ebdfd7",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Key conversion test handling ed25519 keys (skips only the PEM variant)."
+ }
+]

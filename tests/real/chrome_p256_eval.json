@@ -1,0 +1,6346 @@
+{
+ "summary": {
+  "hosts": 106,
+  "comparable": 106,
+  "not_comparable": [],
+  "agree": {
+   "verdict": [
+    106,
+    106
+   ],
+   "ca_names": [
+    106,
+    106
+   ],
+   "ca_keys": [
+    106,
+    106
+   ],
+   "leaf_key": [
+    106,
+    106
+   ]
+  },
+  "disagree": [],
+  "verdicts": {
+   "p256": 37,
+   "clean": 69,
+   "no-path": 0
+  },
+  "store_version": 45,
+  "openssl": "OpenSSL 3.6.4 25 Aug 2026 (Library: OpenSSL 3.6.4 25 Aug 2026)",
+  "date": "2026-12-05 04:12 UTC"
+ },
+ "rows": [
+  {
+   "host": "openai.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "openai.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-12",
+    "leaf_sha256": "aa4f78a457de767031bacf63e5d4b9adef654a0c3282e179a7d77d5abab07d24"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "openai.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 12 06:25:38 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "aa4f78a457de767031bacf63e5d4b9adef654a0c3282e179a7d77d5abab07d24"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "chatgpt.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "chatgpt.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-16",
+    "leaf_sha256": "283a2025d3dc19df716b51c7f7b921cd4dccd11dfb809590d5de0ba8d10c4880"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "chatgpt.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 16 22:08:19 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "283a2025d3dc19df716b51c7f7b921cd4dccd11dfb809590d5de0ba8d10c4880"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.openai.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "api.openai.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-01",
+    "leaf_sha256": "2270f63dd2b8877cc70781a9744b5da61fd5eacd1f44f00790764a9908249173"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "api.openai.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  1 04:43:49 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2270f63dd2b8877cc70781a9744b5da61fd5eacd1f44f00790764a9908249173"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "anthropic.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "anthropic.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-01",
+    "leaf_sha256": "9ae37633a4f04c542fc0785eeffb375d578b430f611fe009a1098fa98cec8e41"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "anthropic.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  1 18:24:43 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "9ae37633a4f04c542fc0785eeffb375d578b430f611fe009a1098fa98cec8e41"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "claude.ai",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "claude.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-06",
+    "leaf_sha256": "189f10934c50e254cb76f26fb5223ca05598a36fe92a82b87039af9a9395e88a"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "claude.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  6 13:43:36 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "189f10934c50e254cb76f26fb5223ca05598a36fe92a82b87039af9a9395e88a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.anthropic.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "api.anthropic.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-17",
+    "leaf_sha256": "a7c9fde92631c1fbd0563f9a86f38627267f2d81268c3a6d5809d0f60c942e5e"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "api.anthropic.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 17 19:49:15 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "a7c9fde92631c1fbd0563f9a86f38627267f2d81268c3a6d5809d0f60c942e5e"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "x.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "x.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-05",
+    "leaf_sha256": "87e20ce2c37a3511dddddef9e07d8e6deb0911f6251a5c15001ee2e34529f76d"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "x.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  5 02:49:20 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "87e20ce2c37a3511dddddef9e07d8e6deb0911f6251a5c15001ee2e34529f76d"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "grok.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "grok.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-11",
+    "leaf_sha256": "1c67c6c2b33863709e236e7c02fd78d481ad9fb3503cc0bfde246f377c6ce2b3"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "grok.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 11 03:08:23 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "1c67c6c2b33863709e236e7c02fd78d481ad9fb3503cc0bfde246f377c6ce2b3"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.x.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "x.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-02",
+    "leaf_sha256": "e3d4871bb400b2b12611e22bcf0a656b46c6ec19abd74794b04f624ef980902f"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "x.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  2 04:01:36 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "e3d4871bb400b2b12611e22bcf0a656b46c6ec19abd74794b04f624ef980902f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "gemini.google.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:26:49 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "generativelanguage.googleapis.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "upload.video.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "b07c3e4b1ceb0419f81a1901b831a79663cb11035d627b138b90bb040ab20d93"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "upload.video.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:28:39 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "b07c3e4b1ceb0419f81a1901b831a79663cb11035d627b138b90bb040ab20d93"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "mistral.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "mistral.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-07",
+    "leaf_sha256": "389b075a7bbae2447de4a6fce2ed0fd926a79580a445282cc097dadad24107e5"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "mistral.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan  7 23:08:23 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "389b075a7bbae2447de4a6fce2ed0fd926a79580a445282cc097dadad24107e5"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.mistral.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "api.mistral.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-19",
+    "leaf_sha256": "89da3bfc0d0268dc26a3a68966f10377e169ac0f749008286954bd6837874c58"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "api.mistral.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 19 04:26:12 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "89da3bfc0d0268dc26a3a68966f10377e169ac0f749008286954bd6837874c58"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "huggingface.co",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "huggingface.co",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M01",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-27",
+    "leaf_sha256": "0eca454b46a3617cd2e8c234dcb9e9e215c71c3e161424cae505c876250c38f1"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "huggingface.co",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M01",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 27 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "0eca454b46a3617cd2e8c234dcb9e9e215c71c3e161424cae505c876250c38f1"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "openrouter.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "openrouter.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-04",
+    "leaf_sha256": "0a04f1402769bc6dd6f0c6dde7ad6ee926b779af4a195766aab92c2777066b51"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "openrouter.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  4 08:43:55 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "0a04f1402769bc6dd6f0c6dde7ad6ee926b779af4a195766aab92c2777066b51"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "perplexity.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "perplexity.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-02",
+    "leaf_sha256": "edf3f4b28e77ec10ecb15f3768069dbe4aab715ca4179813a29b9ddd40726368"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "perplexity.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  2 23:55:11 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "edf3f4b28e77ec10ecb15f3768069dbe4aab715ca4179813a29b9ddd40726368"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "cohere.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "cohere.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-22",
+    "leaf_sha256": "a27df680312243fc170549bf25c2846998c339d78df08bd895d4d945befa011d"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "cohere.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan 22 17:43:20 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "a27df680312243fc170549bf25c2846998c339d78df08bd895d4d945befa011d"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.cohere.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "api.cohere.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-16",
+    "leaf_sha256": "3e6e41cf815cc52ad04a70f686070af8a13b87b8445e2f4b75b0cb3adcded943"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "api.cohere.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 16 09:58:23 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "3e6e41cf815cc52ad04a70f686070af8a13b87b8445e2f4b75b0cb3adcded943"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "together.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "together.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "d7c280e4d2d644ccb569a82ba692fe9ae68d9b2328531e466a006f4cf0f2a8be"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "together.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 16:06:01 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "d7c280e4d2d644ccb569a82ba692fe9ae68d9b2328531e466a006f4cf0f2a8be"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "groq.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "groq.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-03",
+    "leaf_sha256": "e2c8f0c758ed782677177a2625efc960a313b6572c7a25c35464b9a790e1dbd2"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "groq.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb  3 16:42:30 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "e2c8f0c758ed782677177a2625efc960a313b6572c7a25c35464b9a790e1dbd2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.groq.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "api.groq.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-02",
+    "leaf_sha256": "4417314d8360af5d68b1194546b0f5372f7011e65f67a64969f1225911117a1e"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "api.groq.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  2 10:51:57 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "4417314d8360af5d68b1194546b0f5372f7011e65f67a64969f1225911117a1e"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "deepseek.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "deepseek.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-05-14",
+    "leaf_sha256": "462a780459cdf873760fe580398f479ea195dca17931c06c27166d815ffd7e76"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "deepseek.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "May 14 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "462a780459cdf873760fe580398f479ea195dca17931c06c27166d815ffd7e76"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.deepseek.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.deepseek.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 S24",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-05-28",
+    "leaf_sha256": "751b4786f7812a4bfac7fd8205a167811e4b69c2827e4f40281d09eef9c125c2"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.deepseek.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 S24",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "May 28 06:37:14 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "751b4786f7812a4bfac7fd8205a167811e4b69c2827e4f40281d09eef9c125c2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "replicate.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "replicate.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-28",
+    "leaf_sha256": "9b47f42d1a99e0b4c18e264c5660dbe23ca2bfd7a142772e4c32673a89eca88a"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "replicate.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 28 14:54:09 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "9b47f42d1a99e0b4c18e264c5660dbe23ca2bfd7a142772e4c32673a89eca88a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "elevenlabs.io",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "elevenlabs.io",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "WR3 (Google Trust Services)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GTS Root R1 (Google Trust Services LLC)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-05",
+    "leaf_sha256": "88f199ed88d3a0a01944c262c118fbf6063146f5ec2442cf7519c6ea3270a5b6"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "elevenlabs.io",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "WR3",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GTS Root R1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan  5 05:02:06 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "88f199ed88d3a0a01944c262c118fbf6063146f5ec2442cf7519c6ea3270a5b6"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "stability.ai",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "stability.ai",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-06",
+    "leaf_sha256": "5012bbc8671c27b412835947c2aef4575720d6b6506501309792673790589796"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "stability.ai",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb  6 00:09:02 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "5012bbc8671c27b412835947c2aef4575720d6b6506501309792673790589796"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "midjourney.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "midjourney.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-21",
+    "leaf_sha256": "c6673dab83e59ecd800ee3708e791578a612195c1c70d832dd4806389c333a31"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "midjourney.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 21 09:05:02 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "c6673dab83e59ecd800ee3708e791578a612195c1c70d832dd4806389c333a31"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "character.ai",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "character.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-03",
+    "leaf_sha256": "2e05e514e596ef28ed8c6183c69bd2987d1cf4fe23a41cc34e877a2f1129cd4f"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "character.ai",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  3 01:43:23 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2e05e514e596ef28ed8c6183c69bd2987d1cf4fe23a41cc34e877a2f1129cd4f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "cursor.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "cursor.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-25",
+    "leaf_sha256": "a24377e706a22c1449e81cbf1d8eb359ca94fecc0a9cfa5523b038934daf9c00"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "cursor.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan 25 10:27:34 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "a24377e706a22c1449e81cbf1d8eb359ca94fecc0a9cfa5523b038934daf9c00"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "github.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "github.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-27",
+    "leaf_sha256": "7dc4d85cf1e310971225bc9a9257679043a243d70a3cc2a91cc5d389892c2776"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "github.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV E36",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root E46",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Sectigo Public Server Authentication CA DV E36"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 27 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "7dc4d85cf1e310971225bc9a9257679043a243d70a3cc2a91cc5d389892c2776"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.github.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.github.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-25",
+    "leaf_sha256": "30988ded7e78994b5c3fc151977c0205cb15ee1eb247639751c5334f2b630e32"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.github.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV E36",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root E46",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Sectigo Public Server Authentication CA DV E36"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 25 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "30988ded7e78994b5c3fc151977c0205cb15ee1eb247639751c5334f2b630e32"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "gitlab.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "gitlab.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-05-12",
+    "leaf_sha256": "8412f4407213bc945455305bcc387579f82b9936c7a02dbaa697a5e48d2e7fff"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "gitlab.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Sectigo Public Server Authentication CA DV R36",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "May 12 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "8412f4407213bc945455305bcc387579f82b9936c7a02dbaa697a5e48d2e7fff"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "bitbucket.org",
+   "ours": {
+    "verdict": "p256",
+    "status": "blocked",
+    "path": [
+     {
+      "name": "*.bitbucket.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Amazon ECDSA 256 S17",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Amazon Root CA 3",
+      "key": "ECDSA P-256"
+     }
+    ],
+    "p256_ca": [
+     "Amazon ECDSA 256 S17",
+     "Amazon Root CA 3"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-05-26",
+    "leaf_sha256": "e514ab3fdeda341ed96cdfc48eef2a3099eacb0f40ff4b1cf325acaf73db318b"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.bitbucket.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Amazon ECDSA 256 S17",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Amazon Root CA 3",
+      "key": "ECDSA P-256"
+     }
+    ],
+    "p256_ca": [
+     "Amazon ECDSA 256 S17",
+     "Amazon Root CA 3"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "May 26 00:25:58 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "e514ab3fdeda341ed96cdfc48eef2a3099eacb0f40ff4b1cf325acaf73db318b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "npmjs.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "npmjs.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-07",
+    "leaf_sha256": "6f5586d5a271d1ff3463b0ab8a07b17389ce4ac9d56500d8f907d3f1caa94140"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "npmjs.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  7 06:08:58 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "6f5586d5a271d1ff3463b0ab8a07b17389ce4ac9d56500d8f907d3f1caa94140"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "registry.npmjs.org",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "npmjs.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-20",
+    "leaf_sha256": "2b073c23a7ba0173e57bfe7196a6a15c934aa0fee73c97b4fed0a567b99b0894"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "npmjs.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 20 11:16:47 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2b073c23a7ba0173e57bfe7196a6a15c934aa0fee73c97b4fed0a567b99b0894"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "pypi.org",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "pypi.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-29",
+    "leaf_sha256": "15581c41023f078985314e7d4c4f8acabf05c7f697aeefcd3024e09839e20ce6"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "pypi.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan 29 04:33:07 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "15581c41023f078985314e7d4c4f8acabf05c7f697aeefcd3024e09839e20ce6"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "files.pythonhosted.org",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.pythonhosted.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R46 DV TLS CA 2026 Q4 (GlobalSign nv-sa)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "GlobalSign Root R46 (GlobalSign nv-sa)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-06-12",
+    "leaf_sha256": "1d3a49f40a7fedf8e627e7e16e57c1492d26bbfddc940a5d604c3362f4ae075b"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.pythonhosted.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R46 DV TLS CA 2026 Q4",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "GlobalSign Root R46",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jun 12 20:13:13 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "1d3a49f40a7fedf8e627e7e16e57c1492d26bbfddc940a5d604c3362f4ae075b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "crates.io",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "crates.io",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-16",
+    "leaf_sha256": "cc59f1a65dcc59d3cbfd5603f3571bcda705e15b58805f9ba110a911bda796d1"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "crates.io",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 16 15:26:58 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "cc59f1a65dcc59d3cbfd5603f3571bcda705e15b58805f9ba110a911bda796d1"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "hub.docker.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "hub.docker.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-30",
+    "leaf_sha256": "05645b1d8309bdd457992dd52fa91e118b8239350b43169dba36bf55f0ad8dfc"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "hub.docker.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 30 18:50:40 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "05645b1d8309bdd457992dd52fa91e118b8239350b43169dba36bf55f0ad8dfc"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "stackoverflow.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "stackoverflow.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-04",
+    "leaf_sha256": "44d5b9529355311dd21ed89ba0c1147330fa264155bd911df34cd36c4e2fec05"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "stackoverflow.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  4 16:03:54 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "44d5b9529355311dd21ed89ba0c1147330fa264155bd911df34cd36c4e2fec05"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "vercel.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.vercel.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-25",
+    "leaf_sha256": "86f50864e2aaaa6c76c42367577a7ab64bde6908a8cbbe6793fe1eba2faa3e7e"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.vercel.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 25 03:47:19 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "86f50864e2aaaa6c76c42367577a7ab64bde6908a8cbbe6793fe1eba2faa3e7e"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "netlify.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "netlify.com (Netlify, Inc)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-05",
+    "leaf_sha256": "b5fcf79e5bb2688fc6f58ca243acff85538a7798b877e0e179b70156a8c5e9cf"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "netlify.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  5 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "b5fcf79e5bb2688fc6f58ca243acff85538a7798b877e0e179b70156a8c5e9cf"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "supabase.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "supabase.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-10",
+    "leaf_sha256": "d43ce5056b08336f9b4c51dac0364e0c3d9adb799ffbb77f231f5e48b18acc9a"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "supabase.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 10 05:18:27 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "d43ce5056b08336f9b4c51dac0364e0c3d9adb799ffbb77f231f5e48b18acc9a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "fly.io",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "fly.io",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-30",
+    "leaf_sha256": "8dfe37957d3f483f339f91ecd551b87cd06f409a54dec5f0e36556486df25ce7"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "fly.io",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 30 23:24:21 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "8dfe37957d3f483f339f91ecd551b87cd06f409a54dec5f0e36556486df25ce7"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "render.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "render.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-15",
+    "leaf_sha256": "13f87d68b6363dcf6f581f027ab6ffc45bc052ab55595e4cc8b9caca6ccb6086"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "render.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 15 14:12:10 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "13f87d68b6363dcf6f581f027ab6ffc45bc052ab55595e4cc8b9caca6ccb6086"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "heroku.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "heroku.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-06",
+    "leaf_sha256": "a7633268396aa30c748b5ff9ed0a27b70999a2c2696f4dbdf94adc1ea25f3d9f"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "heroku.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  6 05:05:23 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "a7633268396aa30c748b5ff9ed0a27b70999a2c2696f4dbdf94adc1ea25f3d9f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "go.dev",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "go.dev",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "WR3 (Google Trust Services)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GTS Root R1 (Google Trust Services LLC)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2026-12-26",
+    "leaf_sha256": "035d7cd0e74c90b0e2d738dfc454fee564868041dd6fe86bb6c6c5d7b8ae4f68"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "go.dev",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "WR3",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GTS Root R1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Dec 26 23:47:23 2026 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "035d7cd0e74c90b0e2d738dfc454fee564868041dd6fe86bb6c6c5d7b8ae4f68"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "proxy.golang.org",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "misc-sni.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "a42be0612f916abe1cb24bccdb02e169b8d8c8ec680ea9e5eba7c0e1b28b20ff"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "misc-sni.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:27:25 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "a42be0612f916abe1cb24bccdb02e169b8d8c8ec680ea9e5eba7c0e1b28b20ff"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "rubygems.org",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "rubygems.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2026 Q1 (GlobalSign nv-sa)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-03-09",
+    "leaf_sha256": "dd93eabe2c612183abc9f58cb20f95dd48e07d3e15e88fef6a9876271557824f"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "rubygems.org",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R3 DV TLS CA 2026 Q1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Mar  9 18:00:25 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "dd93eabe2c612183abc9f58cb20f95dd48e07d3e15e88fef6a9876271557824f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "aws.amazon.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "aws.amazon.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-03-04",
+    "leaf_sha256": "f3b86d1250b710387c9892505cde627cab1e8b6875ce78dea80f42107d6c3e0e"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "aws.amazon.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Mar  4 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "f3b86d1250b710387c9892505cde627cab1e8b6875ce78dea80f42107d6c3e0e"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "console.aws.amazon.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "console.aws.amazon.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M01",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-05",
+    "leaf_sha256": "9fa50afd35dc8235ea6133828b79b35a370263aff4a0b9a79abc82dc98e5a95a"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "console.aws.amazon.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M01",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr  5 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "9fa50afd35dc8235ea6133828b79b35a370263aff4a0b9a79abc82dc98e5a95a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "cloud.google.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:26:49 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "console.cloud.google.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.googlecode.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "f2b33f6c8ba8519d1f63b08a1d6ac2ea7fa79b1ce457b36879cc63cf94ef93bb"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.googlecode.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:28:31 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "f2b33f6c8ba8519d1f63b08a1d6ac2ea7fa79b1ce457b36879cc63cf94ef93bb"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "azure.microsoft.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "azure.microsoft.com (Microsoft Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-02",
+    "leaf_sha256": "24a3fac35c47c79e269abea4dae6da73471c59314be901e2a4cac02fc26ff25f"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "azure.microsoft.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 04",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr  2 19:05:38 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "24a3fac35c47c79e269abea4dae6da73471c59314be901e2a4cac02fc26ff25f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "portal.azure.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "portal.azure.com (Microsoft Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 02 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-03-08",
+    "leaf_sha256": "b9cbe15c1125e3c0d3cf278159f7ab7272af3922bfb140656bf6ae8addd1b75b"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "portal.azure.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 02",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Mar  8 17:01:23 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "b9cbe15c1125e3c0d3cf278159f7ab7272af3922bfb140656bf6ae8addd1b75b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "cloudflare.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "cloudflare.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-01",
+    "leaf_sha256": "8c52547fd86249987285f55d10a781c685d41dae1255f689c7530edcd89472d9"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "cloudflare.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  1 23:47:08 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "8c52547fd86249987285f55d10a781c685d41dae1255f689c7530edcd89472d9"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "dash.cloudflare.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "dash.cloudflare.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-13",
+    "leaf_sha256": "b91d3a41fb22e80d2ba3e690f982b090d69df2a4e2b1b2ebfd242db10137b4f5"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "dash.cloudflare.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 13 11:58:20 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "b91d3a41fb22e80d2ba3e690f982b090d69df2a4e2b1b2ebfd242db10137b4f5"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "digitalocean.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "digitalocean.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-07",
+    "leaf_sha256": "344453e74bd99c2528cb434bbee6a4101e6e10e89a94168666c87ec15cefa659"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "digitalocean.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  7 05:39:57 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "344453e74bd99c2528cb434bbee6a4101e6e10e89a94168666c87ec15cefa659"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "akamai.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.akamai.com (Akamai Technologies, Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-04-20",
+    "leaf_sha256": "7252a1f8b722e7f677aa6ca2d3e09c46e9c5e1900a828fa9328329b70f105829"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.akamai.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Apr 20 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "7252a1f8b722e7f677aa6ca2d3e09c46e9c5e1900a828fa9328329b70f105829"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "fastly.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.fastly.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Certainly Intermediate R1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-02",
+    "leaf_sha256": "b6b3c2c4288d43672660d88471e9e7d218ca50012c438ee9861882c92c74b6ee"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.fastly.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Certainly Intermediate R1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Starfield Root Certificate Authority - G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan  2 14:58:34 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "b6b3c2c4288d43672660d88471e9e7d218ca50012c438ee9861882c92c74b6ee"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "oracle.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "oracle.com (Oracle Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-06-06",
+    "leaf_sha256": "eba35da47cf2a40ea19fccbb390deeb7ff19b1680b9f68b6cf275c8e82c576bf"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "oracle.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jun  6 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "eba35da47cf2a40ea19fccbb390deeb7ff19b1680b9f68b6cf275c8e82c576bf"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "ibm.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "ibm.com (International Business Machines Corporation)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-04-25",
+    "leaf_sha256": "ef82c8af7f331537558cd3a8e00962b9dc565006f1bc2abe4f614317bd8bfdd0"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "ibm.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Apr 25 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "ef82c8af7f331537558cd3a8e00962b9dc565006f1bc2abe4f614317bd8bfdd0"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "hetzner.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.hetzner.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Thawte TLS RSA CA G1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-29",
+    "leaf_sha256": "6840f6bb29ad8beb2c9e2808cff01f9728a3abcce3002f8bdb62c259cb481c08"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.hetzner.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Thawte TLS RSA CA G1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 29 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "6840f6bb29ad8beb2c9e2808cff01f9728a3abcce3002f8bdb62c259cb481c08"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "ovhcloud.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "ovhcloud.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-28",
+    "leaf_sha256": "3d5458e60a4cdbd7873b27c9ff7dd488a67344a897b7a78a2a2fcf15543d6273"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "ovhcloud.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 28 09:17:55 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "3d5458e60a4cdbd7873b27c9ff7dd488a67344a897b7a78a2a2fcf15543d6273"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "google.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:26:49 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "youtube.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-26",
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "*.google.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE2",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE2"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 26 08:26:49 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2b1e9fec6eadf7a870af643f924fbb952f8cc675a93f33926c5e9b392ec574f2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "facebook.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.facebook.com (Meta Platforms, Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2026-12-12",
+    "leaf_sha256": "86e053aeab0bb4fcdc709e5128a03156889e65dcb8e2731f79b55da103957d67"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.facebook.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Dec 12 23:59:59 2026 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "86e053aeab0bb4fcdc709e5128a03156889e65dcb8e2731f79b55da103957d67"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "instagram.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.instagram.com (Meta Platforms, Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2026-12-12",
+    "leaf_sha256": "3351bc13b6668d2a6ffa15c513752a24fb90ebecb605ff59559bad8f0030260b"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.instagram.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Dec 12 23:59:59 2026 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "3351bc13b6668d2a6ffa15c513752a24fb90ebecb605ff59559bad8f0030260b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "whatsapp.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.whatsapp.net (Meta Platforms, Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2026-12-12",
+    "leaf_sha256": "7494002628fc00b29a3b4e4c6c391daf930a263aa63c43cc2b6894fdc3e63c2b"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.whatsapp.net",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Dec 12 23:59:59 2026 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "7494002628fc00b29a3b4e4c6c391daf930a263aa63c43cc2b6894fdc3e63c2b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "x.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.x.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-11",
+    "leaf_sha256": "5c9c80f9a55b1632ff332c77d8e3c4fca583c8d56671666b09eb8b3aa22a4f72"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.x.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 11 03:18:03 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "5c9c80f9a55b1632ff332c77d8e3c4fca583c8d56671666b09eb8b3aa22a4f72"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "linkedin.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "linkedin.com (Linkedin Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-22",
+    "leaf_sha256": "6e3f96967c7389c51c77a719c170dbfce4ef8366d403105a617b372d2073c741"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "linkedin.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr 22 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "6e3f96967c7389c51c77a719c170dbfce4ef8366d403105a617b372d2073c741"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "reddit.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.reddit.com (Reddit, Inc.)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-16",
+    "leaf_sha256": "7a35356b270e2cf70d871018cb498e400f5c6fa8bdcb7d1c93753b10bd071a93"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.reddit.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 16 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "7a35356b270e2cf70d871018cb498e400f5c6fa8bdcb7d1c93753b10bd071a93"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "wikipedia.org",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.wikipedia.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-02",
+    "leaf_sha256": "14a7accb60f49ba0bedc0986c99750b37d25f0151312eb9d8f1a8a3f8748426f"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.wikipedia.org",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan  2 18:34:50 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "14a7accb60f49ba0bedc0986c99750b37d25f0151312eb9d8f1a8a3f8748426f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "amazon.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.peg.a2z.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-05",
+    "leaf_sha256": "38e76460a4322f4fc9c07112b129e181a87a064e4600ae2880e64bcf3607ad32"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.peg.a2z.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GeoTrust TLS RSA CA G1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr  5 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "38e76460a4322f4fc9c07112b129e181a87a064e4600ae2880e64bcf3607ad32"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "apple.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "apple.com (Apple Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global Root G3 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-09",
+    "leaf_sha256": "cda806f50c945f7ea752365f5601296b150034debb78ef808c3257d5f1f3fc0b"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "apple.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "Apple Public EV Server ECC CA 1 - G1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global Root G3",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "Apple Public EV Server ECC CA 1 - G1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  9 20:22:52 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "cda806f50c945f7ea752365f5601296b150034debb78ef808c3257d5f1f3fc0b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "microsoft.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "microsoft.com (Microsoft Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-30",
+    "leaf_sha256": "3ca23160dd4e70f960a9a3652a166d93c1c927ad7197cad8c78f4bd4f08a77e2"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "microsoft.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 04",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan 30 14:50:49 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "3ca23160dd4e70f960a9a3652a166d93c1c927ad7197cad8c78f4bd4f08a77e2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "netflix.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.netflix.com (Netflix)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-18",
+    "leaf_sha256": "a5f1682e76b7f050eeca639add23a409f1fed34e0b8a079aa0d9dcd56eb6e0f7"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.netflix.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 18 21:41:48 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "a5f1682e76b7f050eeca639add23a409f1fed34e0b8a079aa0d9dcd56eb6e0f7"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "tiktok.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.tiktok.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-06-06",
+    "leaf_sha256": "d0b1aa207d0415f4316acaae656a624b73d2fbe1d7311929fbe1c0028c2692fe"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.tiktok.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GeoTrust TLS RSA CA G1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jun  6 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "d0b1aa207d0415f4316acaae656a624b73d2fbe1d7311929fbe1c0028c2692fe"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "bing.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.bing.com (Microsoft Corporation)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-03-11",
+    "leaf_sha256": "e84b10dcffb14eb2507b3d7bc4819289b767b5f9840b3493ac2bf0e6a8022277"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.bing.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Microsoft TLS G2 RSA CA OCSP 16",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Microsoft TLS RSA Root G2",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Mar 11 08:39:17 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "e84b10dcffb14eb2507b3d7bc4819289b767b5f9840b3493ac2bf0e6a8022277"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "slack.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "slack.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-01-05",
+    "leaf_sha256": "5f83b5a94af562cb440b4cd4e57ca12e95598a620b065e032a3f5e939b8af3fe"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "slack.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jan  5 08:37:07 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "5f83b5a94af562cb440b4cd4e57ca12e95598a620b065e032a3f5e939b8af3fe"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "zoom.us",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.zoom.us (Zoom Communications, Inc.)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-05-31",
+    "leaf_sha256": "4d05dbdf2fd331a99433d1a45353aee9b6f6373b0614a6412c1e5584d9b8289b"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.zoom.us",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "May 31 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "4d05dbdf2fd331a99433d1a45353aee9b6f6373b0614a6412c1e5584d9b8289b"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "notion.so",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "notion.so",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-10",
+    "leaf_sha256": "6c421586bc5dda930a923a11a986fcb7497e31d3315e8a01387968ad37eff1db"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "notion.so",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 10 00:40:01 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "6c421586bc5dda930a923a11a986fcb7497e31d3315e8a01387968ad37eff1db"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "figma.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.figma.com",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Amazon ECDSA 384 S28",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Amazon Root CA 4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-384",
+    "leaf_expires": "2027-06-20",
+    "leaf_sha256": "5abd5ce3322deb0d0cd49d859d69caf7e65dab0a154442fa0092947a6e6729d2"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.figma.com",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Amazon ECDSA 384 S28",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Amazon Root CA 4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-384",
+    "leaf_expires": "Jun 20 18:51:01 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "5abd5ce3322deb0d0cd49d859d69caf7e65dab0a154442fa0092947a6e6729d2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "atlassian.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.frontend.public.atl-paas.net",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-09",
+    "leaf_sha256": "ce0299db97f955260e39d11592391a42fa34dc00f96cfd270061e9469c66e36c"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.frontend.public.atl-paas.net",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb  9 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "ce0299db97f955260e39d11592391a42fa34dc00f96cfd270061e9469c66e36c"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "salesforce.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "salesforce.com (Salesforce, Inc.)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-04-09",
+    "leaf_sha256": "a39015975bb70ecc3b4fac4d457cc4cd0f8d37ff225a04eda9e4be2ca2a13f72"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "salesforce.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Apr  9 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "a39015975bb70ecc3b4fac4d457cc4cd0f8d37ff225a04eda9e4be2ca2a13f72"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "stripe.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "stripe.com (Stripe, LLC)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-05-09",
+    "leaf_sha256": "15948f33112bd06ef06861e03f0bf255b839a0063497bf6fcd027bc95abdbf4f"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "stripe.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert G5 TLS ECC SHA384 2021 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert TLS ECC P384 Root G5",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "May  9 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "15948f33112bd06ef06861e03f0bf255b839a0063497bf6fcd027bc95abdbf4f"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "api.stripe.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "api.stripe.com (Stripe, LLC)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Assured ID G2 TLS RSA4096 SHA256 2026 CA2 (DigiCert, Inc.)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Assured ID Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-05-19",
+    "leaf_sha256": "71e0b040ab7caffbf45d70a2eb97b86da61e26b86af8f3e5d8186cf6c695b019"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "api.stripe.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Assured ID G2 TLS RSA4096 SHA256 2026 CA2",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "DigiCert Assured ID Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "May 19 23:59:59 2027 GMT",
+    "served": 5,
+    "aia_fetched": 0,
+    "leaf_sha256": "71e0b040ab7caffbf45d70a2eb97b86da61e26b86af8f3e5d8186cf6c695b019"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "paypal.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "paypal.com (PayPal, Inc.)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2 (DigiCert Inc)",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-10",
+    "leaf_sha256": "c4ec9b40fce745cf25cb0f01679563ca053ad9968ad459f825b8e975a230c2ae"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "paypal.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "DigiCert Global Root G2",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr 10 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "c4ec9b40fce745cf25cb0f01679563ca053ad9968ad459f825b8e975a230c2ae"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "shopify.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "shopify.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-06",
+    "leaf_sha256": "5b63ca3373886cc026e002c1c51634059e5b4a5b812331f312ecfe579d8e059d"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "shopify.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan  6 20:15:23 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "5b63ca3373886cc026e002c1c51634059e5b4a5b812331f312ecfe579d8e059d"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "dropbox.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.app.dropbox.com (Dropbox, Inc)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-05-22",
+    "leaf_sha256": "2ec75fa86e3d6fdb3391b4544f431573b245dec000d6c6a834c05c4e2cef8928"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.app.dropbox.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert G5 TLS ECC SHA384 2021 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert TLS ECC P384 Root G5",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "May 22 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2ec75fa86e3d6fdb3391b4544f431573b245dec000d6c6a834c05c4e2cef8928"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "discord.com",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "discord.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-25",
+    "leaf_sha256": "2cbd361af205eb087adf6c92df9a526e39abeb5a0c573db475681730611b394d"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "discord.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 25 06:42:35 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "2cbd361af205eb087adf6c92df9a526e39abeb5a0c573db475681730611b394d"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "okta.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "okta.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-04-19",
+    "leaf_sha256": "99e955938efe0387035c00df74f2f44d1bbfb3bf49740379f86bcd5549a4e3d3"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "okta.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 M04",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Apr 19 23:59:59 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "99e955938efe0387035c00df74f2f44d1bbfb3bf49740379f86bcd5549a4e3d3"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "auth0.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "auth0.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-11",
+    "leaf_sha256": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "auth0.com",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb 11 21:11:09 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "twilio.com",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "*.twilio.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 S19",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-06-14",
+    "leaf_sha256": "96807a4ebbcd26dc839fefee403ca42df4337939ce37ea4e4a0e245f83bf9ac3"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "*.twilio.com",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon RSA 2048 S19",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Amazon Root CA 1",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Jun 14 04:01:20 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "96807a4ebbcd26dc839fefee403ca42df4337939ce37ea4e4a0e245f83bf9ac3"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "fbi.gov",
+   "ours": {
+    "verdict": "p256",
+    "status": "renewal-at-risk",
+    "path": [
+     {
+      "name": "fbi.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1 (Google Trust Services)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4 (Google Trust Services LLC)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1 (Google Trust Services)"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-02-08",
+    "leaf_sha256": "f1065ba4a92faed2c2501b45b277373f984d259a7501e3072a387d4d3fdb11d7"
+   },
+   "reference": {
+    "verdict": "p256",
+    "path": [
+     {
+      "name": "fbi.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "WE1",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "GTS Root R4",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [
+     "WE1"
+    ],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Feb  8 14:48:39 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "f1065ba4a92faed2c2501b45b277373f984d259a7501e3072a387d4d3fdb11d7"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "cisa.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.homelandsecurity.gov (United States Department of Homeland Security)",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3 (DigiCert Inc)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-03",
+    "leaf_sha256": "c18a811082b1febb0a9319409b5eb700882f47c05c052f0ca0c02f28f87e0bd5"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.homelandsecurity.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "DigiCert Global Root G3",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  3 23:59:59 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "c18a811082b1febb0a9319409b5eb700882f47c05c052f0ca0c02f28f87e0bd5"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "nsa.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.defense.gov",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-01",
+    "leaf_sha256": "dda8198c1a9bc4a32ad464b958c350cb68d93d8f82efd0489d3d08a9806f9547"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.defense.gov",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR2",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb  1 20:48:16 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "dda8198c1a9bc4a32ad464b958c350cb68d93d8f82efd0489d3d08a9806f9547"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "nist.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "nist.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-03-04",
+    "leaf_sha256": "0797431c81a265caef3d6d8d430a9b140eabea3ef9eb37066c7344c441f0a123"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "nist.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Mar  4 14:24:55 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "0797431c81a265caef3d6d8d430a9b140eabea3ef9eb37066c7344c441f0a123"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "whitehouse.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "whitehouse.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-03",
+    "leaf_sha256": "f42c456afffcae42883472b2af20a15d6a0676e9eb819536f92a0297c75f8541"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "whitehouse.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE1",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan  3 18:02:07 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "f42c456afffcae42883472b2af20a15d6a0676e9eb819536f92a0297c75f8541"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "login.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "login.gov",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-01",
+    "leaf_sha256": "fe76b2ec6e671dcfe60c5f8083317622a71c75fd0f8739ba6282ab9150db0616"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "login.gov",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "YR1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb  1 10:21:13 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "fe76b2ec6e671dcfe60c5f8083317622a71c75fd0f8739ba6282ab9150db0616"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "irs.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "irs.gov (Department of Treasury)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-4096",
+    "leaf_expires": "2027-06-05",
+    "leaf_sha256": "c40abfa7210c24265639a1f1309d4141f3adbe2d8dd878c307be172310cc81a0"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "irs.gov",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "Entrust OV TLS Issuing RSA CA 2",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-4096",
+    "leaf_expires": "Jun  5 23:59:59 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "c40abfa7210c24265639a1f1309d4141f3adbe2d8dd878c307be172310cc81a0"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "usa.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "firstgov.gov",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "YR1 (Let's Encrypt)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR (ISRG)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1 (Internet Security Research Group)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-4096",
+    "leaf_expires": "2027-01-04",
+    "leaf_sha256": "ecc3babcf1f98de03acf49fd418151a3fb741ecf2b014cedb34c076792778385"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "firstgov.gov",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "YR1",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Root YR",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "ISRG Root X1",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-4096",
+    "leaf_expires": "Jan  4 19:57:28 2027 GMT",
+    "served": 3,
+    "aia_fetched": 0,
+    "leaf_sha256": "ecc3babcf1f98de03acf49fd418151a3fb741ecf2b014cedb34c076792778385"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "nasa.gov",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "nasa.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2 (Let's Encrypt)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE (ISRG)",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2 (Internet Security Research Group)",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "2027-01-10",
+    "leaf_sha256": "caf40652dbe9766f5dd053e3761df1829c34b05e3271d4909ea9975b5413625a"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "nasa.gov",
+      "key": "ECDSA P-256"
+     },
+     {
+      "name": "YE2",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "Root YE",
+      "key": "ECDSA P-384"
+     },
+     {
+      "name": "ISRG Root X2",
+      "key": "ECDSA P-384"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "ECDSA P-256",
+    "leaf_expires": "Jan 10 22:24:42 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "caf40652dbe9766f5dd053e3761df1829c34b05e3271d4909ea9975b5413625a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "gov.uk",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www.gov.uk (Government Digital Service)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign RSA OV SSL CA 2018 (GlobalSign nv-sa)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2026-12-28",
+    "leaf_sha256": "7b86b9317eae2af253d3e34cda9517b997a5a9adbc53f165cff55476e3f61b56"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www.gov.uk",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign RSA OV SSL CA 2018",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign",
+      "key": "RSA-2048"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Dec 28 22:06:14 2026 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "7b86b9317eae2af253d3e34cda9517b997a5a9adbc53f165cff55476e3f61b56"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "canada.ca",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "www1.canada.ca (Shared Services Canada)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-14",
+    "leaf_sha256": "c9a42a531425a257bae4abd3f65ed1d1ee2bfd672432d5a0d5801826880befe4"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "www1.canada.ca",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "Entrust OV TLS Issuing RSA CA 2",
+      "key": "RSA-3072"
+     },
+     {
+      "name": "Sectigo Public Server Authentication Root R46",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 14 23:59:59 2027 GMT",
+    "served": 4,
+    "aia_fetched": 0,
+    "leaf_sha256": "c9a42a531425a257bae4abd3f65ed1d1ee2bfd672432d5a0d5801826880befe4"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  },
+  {
+   "host": "europa.eu",
+   "ours": {
+    "verdict": "clean",
+    "status": "ok",
+    "path": [
+     {
+      "name": "europa.eu (European Commission)",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R46 OV TLS CA 2026 Q3 (GlobalSign nv-sa)",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "GlobalSign Root R46 (GlobalSign nv-sa)",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "2027-02-26",
+    "leaf_sha256": "e23703efd8cfe38d6c26aef1566615dd2e25a61291dace8916a9d32c9c8e485a"
+   },
+   "reference": {
+    "verdict": "clean",
+    "path": [
+     {
+      "name": "europa.eu",
+      "key": "RSA-2048"
+     },
+     {
+      "name": "GlobalSign Atlas R46 OV TLS CA 2026 Q3",
+      "key": "RSA-4096"
+     },
+     {
+      "name": "GlobalSign Root R46",
+      "key": "RSA-4096"
+     }
+    ],
+    "p256_ca": [],
+    "leaf_key": "RSA-2048",
+    "leaf_expires": "Feb 26 08:28:09 2027 GMT",
+    "served": 2,
+    "aia_fetched": 0,
+    "leaf_sha256": "e23703efd8cfe38d6c26aef1566615dd2e25a61291dace8916a9d32c9c8e485a"
+   },
+   "compare": {
+    "comparable": true,
+    "same_leaf": true,
+    "verdict": true,
+    "ca_names": true,
+    "ca_keys": true,
+    "leaf_key": true
+   }
+  }
+ ]
+}

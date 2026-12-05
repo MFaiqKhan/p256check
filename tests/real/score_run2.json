@@ -1,0 +1,207 @@
+{
+ "overall": [
+  103,
+  110
+ ],
+ "code_only": [
+  43,
+  45
+ ],
+ "param": [
+  53,
+  53
+ ],
+ "role": [
+  84,
+  88
+ ],
+ "unclear": 0,
+ "by_project": {
+  "paramiko": [
+   10,
+   10
+  ],
+  "pyjwt": [
+   6,
+   10
+  ],
+  "requests": [
+   10,
+   10
+  ],
+  "django": [
+   10,
+   10
+  ],
+  "golang-jwt": [
+   10,
+   10
+  ],
+  "age": [
+   8,
+   10
+  ],
+  "jjwt": [
+   10,
+   10
+  ],
+  "node-jsonwebtoken": [
+   10,
+   10
+  ],
+  "forge": [
+   10,
+   10
+  ],
+  "rust-jsonwebtoken": [
+   9,
+   10
+  ],
+  "dropbear": [
+   10,
+   10
+  ]
+ },
+ "by_layer": {
+  "source": [
+   82,
+   89
+  ],
+  "artifact": [
+   20,
+   20
+  ],
+  "dependency": [
+   1,
+   1
+  ]
+ },
+ "by_family": {
+  "ECDSA": [
+   11,
+   15
+  ],
+  "DH": [
+   3,
+   3
+  ],
+  "RSA": [
+   41,
+   42
+  ],
+  "ECC": [
+   7,
+   7
+  ],
+  "EdDSA": [
+   7,
+   7
+  ],
+  "HMAC": [
+   10,
+   10
+  ],
+  "DSA": [
+   1,
+   2
+  ],
+  "MD5": [
+   8,
+   8
+  ],
+  "SHA1": [
+   6,
+   6
+  ],
+  "X25519": [
+   2,
+   3
+  ],
+  "ECDH": [
+   2,
+   2
+  ],
+  "X448": [
+   2,
+   2
+  ],
+  "DES": [
+   1,
+   1
+  ],
+  "AES": [
+   1,
+   1
+  ],
+  "ML-KEM": [
+   1,
+   1
+  ]
+ },
+ "wrong": [
+  {
+   "id": "7e6175290d",
+   "project": "pyjwt",
+   "path": "jwt/utils.py",
+   "line": 141,
+   "family": "ECDSA",
+   "reason": "Entry in a list of SSH key prefixes used only to detect and refuse SSH keys as HMAC secrets; no ECDSA use."
+  },
+  {
+   "id": "d7d5bbdc27",
+   "project": "pyjwt",
+   "path": "tests/test_algorithms.py",
+   "line": 1263,
+   "family": "ECDSA",
+   "reason": "Test sets an invalid crv 'P-256' on an Ed25519 JWK to check it is rejected; no ECDSA exercised."
+  },
+  {
+   "id": "d264ce46cf",
+   "project": "pyjwt",
+   "path": "tests/test_algorithms.py",
+   "line": 1510,
+   "family": "ECDSA",
+   "reason": "Assertion on error-message text containing 'secp256r1'."
+  },
+  {
+   "id": "866d270d1c",
+   "project": "pyjwt",
+   "path": "tests/test_utils.py",
+   "line": 54,
+   "family": "DSA",
+   "reason": "Test parameter for the SSH-key prefix detector (is_ssh_key); no DSA use."
+  },
+  {
+   "id": "3aa2860488",
+   "project": "age",
+   "path": "cmd/age/age_test.go",
+   "line": 153,
+   "family": "ECDSA",
+   "reason": "Test table entry checking that ECDSA SSH keys are reported as unsupported; no ECDSA use."
+  },
+  {
+   "id": "b2b279b493",
+   "project": "age",
+   "path": "internal/inspect/inspect_test.go",
+   "line": 66,
+   "family": "X25519",
+   "reason": "Stanza-type label 'X25519' in a post-quantum classification test table; no X25519 operation."
+  },
+  {
+   "id": "12b232b6a7",
+   "project": "rust-jsonwebtoken",
+   "path": "src/crypto/rust_crypto/rsa.rs",
+   "line": 1,
+   "family": "RSA",
+   "reason": "Line 1 is a module doc comment describing the RSA implementation, not code."
+  }
+ ],
+ "weighted": {
+  "precision": 0.899,
+  "ci95": [
+   0.833,
+   0.965
+  ],
+  "population": 1690
+ }
+}

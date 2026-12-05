@@ -1,0 +1,11 @@
+{
+ "about": "Public endpoints for the server-check agreement test (eval_probes.py). Chosen 2026-12-04 before any comparison run: big sites, PQ early adopters, code hosts, identity providers, signed and unsigned zones.",
+ "tls": ["cloudflare.com", "pq.cloudflareresearch.com", "google.com", "github.com", "microsoft.com", "wikipedia.org",
+         "mozilla.org", "apple.com", "amazon.com", "letsencrypt.org", "nasa.gov", "example.com", "facebook.com", "openssl.org"],
+ "ssh": ["github.com", "gitlab.com", "bitbucket.org", "ssh.dev.azure.com", "git.sr.ht", "codeberg.org"],
+ "jwks": ["accounts.google.com", "https://login.microsoftonline.com/common/v2.0", "appleid.apple.com",
+          "https://token.actions.githubusercontent.com", "gitlab.com", "login.salesforce.com", "slack.com",
+          "https://www.facebook.com"],
+ "dnssec": [".", "se", "gov", "cloudflare.com", "isc.org", "nic.cz", "nasa.gov", "example.com", "ietf.org",
+            "debian.org", "nlnetlabs.nl", "verisign.com", "internetsociety.org", "google.com"]
+}

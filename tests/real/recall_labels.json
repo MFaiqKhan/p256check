@@ -1,0 +1,4202 @@
+[
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 20,
+  "family": "X25519",
+  "what": "class KexCurve25519 (curve25519-sha256 kex impl)"
+ },
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 30,
+  "family": "X25519",
+  "what": "X25519PrivateKey.generate() availability check"
+ },
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 37,
+  "family": "X25519",
+  "what": "self.key.exchange(peer_key) X25519 shared secret"
+ },
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 45,
+  "family": "X25519",
+  "what": "X25519PrivateKey.generate() ephemeral key"
+ },
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 71,
+  "family": "X25519",
+  "what": "X25519PublicKey.from_public_bytes peer key"
+ },
+ {
+  "project": "paramiko",
+  "path": "paramiko/kex_curve25519.py",
+  "line": 109,
+  "family": "X25519",
+  "what": "X25519PublicKey.from_public_bytes peer key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 83,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 154,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 169,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 196,
+  "family": "RSA",
+  "what": "assert agreed pubkey algo rsa-sha2-256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 199,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 206,
+  "family": "RSA",
+  "what": "assert agreed pubkey algo rsa-sha2-512"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 209,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 216,
+  "family": "RSA",
+  "what": "assert agreed pubkey algo rsa-sha2-256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 293,
+  "family": "EdDSA",
+  "what": "PKey.from_path loads ed25519.key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/auth.py",
+  "line": 301,
+  "family": "EdDSA",
+  "what": "PKey.from_path loads ed25519.key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 50,
+  "family": "RSA",
+  "what": "PUB_RSA ssh-rsa public key literal"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 51,
+  "family": "ECDSA",
+  "what": "PUB_ECDSA_256 ecdsa-sha2-nistp256 public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 52,
+  "family": "ECDSA",
+  "what": "PUB_ECDSA_384 ecdsa-sha2-nistp384 public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 53,
+  "family": "ECDSA",
+  "what": "PUB_ECDSA_521 ecdsa-sha2-nistp521 public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 54,
+  "family": "RSA",
+  "what": "PUB_RSA_2K_OPENSSH ssh-rsa public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 55,
+  "family": "RSA",
+  "what": "RSA prime P constant"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 56,
+  "family": "RSA",
+  "what": "RSA prime Q constant"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 57,
+  "family": "ECDSA",
+  "what": "PUB_EC_384_OPENSSH ecdsa-sha2-nistp384 key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 70,
+  "family": "RSA",
+  "what": "BEGIN RSA PRIVATE KEY literal"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 88,
+  "family": "ECDSA",
+  "what": "BEGIN EC PRIVATE KEY (P-256 ECDSA test key)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 96,
+  "family": "ECDSA",
+  "what": "BEGIN EC PRIVATE KEY (P-384 ECDSA test key)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 105,
+  "family": "ECDSA",
+  "what": "BEGIN EC PRIVATE KEY (P-521 ECDSA test key)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 116,
+  "family": "RSA",
+  "what": "TEST_KEY_BYTESTR ssh-rsa key blob"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 126,
+  "family": "RSA",
+  "what": "assert RSA PRIVATE KEY PEM header"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 132,
+  "family": "MD5",
+  "what": "util.generate_key_bytes(md5, ...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 137,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 138,
+  "family": "RSA",
+  "what": "assert key name ssh-rsa"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 149,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 160,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 165,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file blank key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 168,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file password"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 171,
+  "family": "RSA",
+  "what": "assert key name ssh-rsa"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 180,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 182,
+  "family": "RSA",
+  "what": "RSAKey(data=...) public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 188,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 189,
+  "family": "RSA",
+  "what": "key.sign_ssh_data RSA signature"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 198,
+  "family": "RSA",
+  "what": "RSAKey(data=...) public key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 199,
+  "family": "RSA",
+  "what": "pub.verify_ssh_sig RSA verify"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 202,
+  "family": "RSA",
+  "what": "sign with rsa-sha2-512"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 205,
+  "family": "RSA",
+  "what": "sign with rsa-sha2-256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 208,
+  "family": "RSA",
+  "what": "RSAKey.generate(4096)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 209,
+  "family": "RSA",
+  "what": "key.sign_ssh_data RSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 211,
+  "family": "RSA",
+  "what": "key.verify_ssh_sig RSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 214,
+  "family": "RSA",
+  "what": "assert default rsa-sha2-512"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 217,
+  "family": "ECDSA",
+  "what": "ECDSAKey.generate()"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 218,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 220,
+  "family": "ECDSA",
+  "what": "key.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 222,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 224,
+  "family": "ECDSA",
+  "what": "ECDSAKey.generate(bits=256)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 225,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 227,
+  "family": "ECDSA",
+  "what": "key.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 229,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 231,
+  "family": "ECDSA",
+  "what": "ECDSAKey.generate(bits=384)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 232,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 234,
+  "family": "ECDSA",
+  "what": "key.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 236,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp384"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 238,
+  "family": "ECDSA",
+  "what": "ECDSAKey.generate(bits=521)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 239,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 241,
+  "family": "ECDSA",
+  "what": "key.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 243,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp521"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 246,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 247,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 258,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 262,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file password"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 265,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 274,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 276,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 283,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 284,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 287,
+  "family": "ECDSA",
+  "what": "assert sig name ecdsa-sha2-nistp256"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 293,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 294,
+  "family": "ECDSA",
+  "what": "pub.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 297,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 298,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp384"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 309,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 313,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file password"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 316,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp384"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 332,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 336,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 338,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 345,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 346,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 349,
+  "family": "ECDSA",
+  "what": "assert sig name ecdsa-sha2-nistp384"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 355,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 356,
+  "family": "ECDSA",
+  "what": "pub.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 359,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 360,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp521"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 374,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 378,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file password"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 381,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp521"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 390,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 392,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 399,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 400,
+  "family": "ECDSA",
+  "what": "key.sign_ssh_data ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 403,
+  "family": "ECDSA",
+  "what": "assert sig name ecdsa-sha2-nistp521"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 409,
+  "family": "ECDSA",
+  "what": "ECDSAKey(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 410,
+  "family": "ECDSA",
+  "what": "pub.verify_ssh_sig ECDSA"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 413,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file openssh format"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 416,
+  "family": "RSA",
+  "what": "assert name ssh-rsa"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 426,
+  "family": "RSA",
+  "what": "patch rsa.RSAPrivateNumbers spy"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 429,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 439,
+  "family": "ECDSA",
+  "what": "ECDSAKey.from_private_key_file openssh format"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 442,
+  "family": "ECDSA",
+  "what": "assert name ecdsa-sha2-nistp384"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 455,
+  "family": "RSA",
+  "what": "RSAKey(filename=..., password=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 462,
+  "family": "RSA",
+  "what": "RSAKey(filename=newfile, ...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 469,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file nopad"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 472,
+  "family": "RSA",
+  "what": "RSAKey.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 477,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 478,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file password"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 485,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 491,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 497,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 499,
+  "family": "EdDSA",
+  "what": "Ed25519Key(data=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 511,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 514,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 521,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key_file"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 531,
+  "family": "EdDSA",
+  "what": "Ed25519Key.from_private_key"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 541,
+  "family": "RSA",
+  "what": "RSAKey(filename=..., password=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 564,
+  "family": "ECDSA",
+  "what": "ECDSAKey(filename=..., password=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 591,
+  "family": "ECDSA",
+  "what": "ECDSAKey(filename=..., password=...)"
+ },
+ {
+  "project": "paramiko",
+  "path": "tests/test_pkey.py",
+  "line": 598,
+  "family": "ECDSA",
+  "what": "ECDSAKey(filename=new, ...)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 43,
+  "family": "ECDSA",
+  "what": "kty == 'EC' -> ES* algorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 44,
+  "family": "ECDSA",
+  "what": "crv P-256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 45,
+  "family": "ECDSA",
+  "what": "algorithm = ES256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 46,
+  "family": "ECDSA",
+  "what": "crv P-384"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 47,
+  "family": "ECDSA",
+  "what": "algorithm = ES384"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 48,
+  "family": "ECDSA",
+  "what": "crv P-521"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 49,
+  "family": "ECDSA",
+  "what": "algorithm = ES512"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 50,
+  "family": "ECDSA",
+  "what": "crv secp256k1"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 51,
+  "family": "ECDSA",
+  "what": "algorithm = ES256K"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 54,
+  "family": "RSA",
+  "what": "kty == 'RSA'"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 55,
+  "family": "RSA",
+  "what": "algorithm = RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 61,
+  "family": "EdDSA",
+  "what": "crv == 'Ed25519'"
+ },
+ {
+  "project": "pyjwt",
+  "path": "jwt/api_jwk.py",
+  "line": 62,
+  "family": "EdDSA",
+  "what": "algorithm = EdDSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/keys/__init__.py",
+  "line": 29,
+  "family": "RSA",
+  "what": "RSAAlgorithm.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/keys/__init__.py",
+  "line": 35,
+  "family": "ECC",
+  "what": "ec.EllipticCurvePublicNumbers(...).public_key()"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/keys/__init__.py",
+  "line": 38,
+  "family": "ECC",
+  "what": "curve=ec.SECP521R1()"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 9,
+  "family": "EdDSA",
+  "what": "PKCS8 Ed25519 private key literal"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 14,
+  "family": "EdDSA",
+  "what": "ssh-ed25519 public key literal"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 17,
+  "family": "ECDSA",
+  "what": "BEGIN EC PRIVATE KEY (P-256, used for ES256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 23,
+  "family": "ECDSA",
+  "what": "ecdsa-sha2-nistp256 public key literal"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 48,
+  "family": "EdDSA",
+  "what": "JWT signed with alg EdDSA, verified by jwt.decode"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_advisory.py",
+  "line": 100,
+  "family": "ECDSA",
+  "what": "JWT signed with alg ES256, verified by jwt.decode"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 23,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 26,
+  "family": "RSA",
+  "what": "algo.from_jwk RSA public key"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 32,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 38,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 44,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 47,
+  "family": "RSA",
+  "what": "algo.from_jwk RSA public key"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 53,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 59,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 70,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 71,
+  "family": "RSA",
+  "what": "isinstance RSAAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 72,
+  "family": "RSA",
+  "what": "hash_alg == RSAAlgorithm.SHA256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 73,
+  "family": "RSA",
+  "what": "algorithm_name RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 80,
+  "family": "RSA",
+  "what": "PyJWK.from_dict algorithm=RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 82,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 83,
+  "family": "RSA",
+  "what": "isinstance RSAAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 84,
+  "family": "RSA",
+  "what": "hash_alg == RSAAlgorithm.SHA256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 85,
+  "family": "RSA",
+  "what": "algorithm_name RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 94,
+  "family": "ECDSA",
+  "what": "assert key_type EC"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 95,
+  "family": "ECDSA",
+  "what": "isinstance ECAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 96,
+  "family": "ECDSA",
+  "what": "ECAlgorithm.SHA256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 97,
+  "family": "ECDSA",
+  "what": "algorithm_name ES256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 106,
+  "family": "ECDSA",
+  "what": "assert key_type EC"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 107,
+  "family": "ECDSA",
+  "what": "isinstance ECAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 108,
+  "family": "ECDSA",
+  "what": "ECAlgorithm.SHA384"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 109,
+  "family": "ECDSA",
+  "what": "algorithm_name ES384"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 118,
+  "family": "ECDSA",
+  "what": "assert key_type EC"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 119,
+  "family": "ECDSA",
+  "what": "isinstance ECAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 120,
+  "family": "ECDSA",
+  "what": "ECAlgorithm.SHA512"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 121,
+  "family": "ECDSA",
+  "what": "algorithm_name ES512"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 130,
+  "family": "ECDSA",
+  "what": "assert key_type EC"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 131,
+  "family": "ECDSA",
+  "what": "isinstance ECAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 132,
+  "family": "ECDSA",
+  "what": "ECAlgorithm.SHA256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 133,
+  "family": "ECDSA",
+  "what": "algorithm_name ES256K"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 168,
+  "family": "EdDSA",
+  "what": "isinstance OKPAlgorithm"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 169,
+  "family": "EdDSA",
+  "what": "algorithm_name EdDSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 217,
+  "family": "RSA",
+  "what": "PyJWK(..., algorithm=RS256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 223,
+  "family": "RSA",
+  "what": "PyJWK(..., algorithm=RS256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 242,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 246,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 249,
+  "family": "RSA",
+  "what": "algo.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 255,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 262,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 268,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 271,
+  "family": "RSA",
+  "what": "algo.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 277,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 284,
+  "family": "RSA",
+  "what": "assert key_type RSA"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 290,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 293,
+  "family": "RSA",
+  "what": "algo.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 299,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 313,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 316,
+  "family": "RSA",
+  "what": "algo.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 329,
+  "family": "RSA",
+  "what": "RSAAlgorithm(RSAAlgorithm.SHA256)"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 331,
+  "family": "RSA",
+  "what": "algo.from_jwk"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 334,
+  "family": "RSA",
+  "what": "alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 351,
+  "family": "RSA",
+  "what": "JWK kty RSA with n/e"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 356,
+  "family": "RSA",
+  "what": "PyJWK kty RSA alg RS256"
+ },
+ {
+  "project": "pyjwt",
+  "path": "tests/test_api_jwk.py",
+  "line": 391,
+  "family": "RSA",
+  "what": "JWK kty RSA"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 170,
+  "family": "MD5",
+  "what": "default digest algorithm MD5"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 174,
+  "family": "MD5",
+  "what": "_algorithm == MD5 / MD5-SESS"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 176,
+  "family": "MD5",
+  "what": "def md5_utf8"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 179,
+  "family": "MD5",
+  "what": "hashlib.md5(...)"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 182,
+  "family": "SHA1",
+  "what": "_algorithm == 'SHA' (SHA-1)"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 184,
+  "family": "SHA1",
+  "what": "def sha_utf8"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 187,
+  "family": "SHA1",
+  "what": "hashlib.sha1(...)"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 237,
+  "family": "SHA1",
+  "what": "hashlib.sha1 cnonce"
+ },
+ {
+  "project": "requests",
+  "path": "src/requests/auth.py",
+  "line": 238,
+  "family": "MD5",
+  "what": "_algorithm == MD5-SESS"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 25,
+  "family": "ECDSA",
+  "what": "alg ES256"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 33,
+  "family": "ECDSA",
+  "what": "alg ES384"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 41,
+  "family": "ECDSA",
+  "what": "alg ES512"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 49,
+  "family": "ECDSA",
+  "what": "alg ES256"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 61,
+  "family": "ECDSA",
+  "what": "var *ecdsa.PublicKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 62,
+  "family": "ECDSA",
+  "what": "jwt.ParseECPublicKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 69,
+  "family": "ECDSA",
+  "what": "method.Verify with ecdsaKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 84,
+  "family": "ECDSA",
+  "what": "var *ecdsa.PrivateKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 85,
+  "family": "ECDSA",
+  "what": "jwt.ParseECPrivateKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 93,
+  "family": "ECDSA",
+  "what": "method.Sign with ecdsaKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 103,
+  "family": "ECDSA",
+  "what": "method.Verify with ecdsaKey.Public()"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 120,
+  "family": "ECDSA",
+  "what": "jwt.ParseECPrivateKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 133,
+  "family": "ECDSA",
+  "what": "jwt.ParseECPrivateKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 141,
+  "family": "ECDSA",
+  "what": "benchmarkSigning with ecdsaKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ecdsa_test.go",
+  "line": 156,
+  "family": "ECDSA",
+  "what": "method.Sign with ecdsaKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 16,
+  "family": "EdDSA",
+  "what": "type SigningMethodEd25519"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 20,
+  "family": "EdDSA",
+  "what": "var SigningMethodEdDSA"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 24,
+  "family": "EdDSA",
+  "what": "SigningMethodEdDSA = &SigningMethodEd25519{}"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 25,
+  "family": "EdDSA",
+  "what": "RegisterSigningMethod EdDSA"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 30,
+  "family": "EdDSA",
+  "what": "func (*SigningMethodEd25519) Alg()"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 31,
+  "family": "EdDSA",
+  "what": "return \"EdDSA\""
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 36,
+  "family": "EdDSA",
+  "what": "func (*SigningMethodEd25519) Verify"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 37,
+  "family": "EdDSA",
+  "what": "var ed25519.PublicKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 40,
+  "family": "EdDSA",
+  "what": "key.(ed25519.PublicKey)"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 44,
+  "family": "EdDSA",
+  "what": "ed25519.PublicKeySize"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 49,
+  "family": "EdDSA",
+  "what": "ed25519.Verify"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 58,
+  "family": "EdDSA",
+  "what": "func (*SigningMethodEd25519) Sign"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 66,
+  "family": "EdDSA",
+  "what": "Public().(ed25519.PublicKey)"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "ed25519.go",
+  "line": 73,
+  "family": "EdDSA",
+  "what": "ed25519Key.Sign"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 10,
+  "family": "RSA",
+  "what": "type SigningMethodRSAPSS"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 11,
+  "family": "RSA",
+  "what": "embedded *SigningMethodRSA"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 12,
+  "family": "RSA",
+  "what": "Options *rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 17,
+  "family": "RSA",
+  "what": "VerifyOptions *rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 22,
+  "family": "RSA",
+  "what": "var SigningMethodPS256"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 23,
+  "family": "RSA",
+  "what": "var SigningMethodPS384"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 24,
+  "family": "RSA",
+  "what": "var SigningMethodPS512"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 29,
+  "family": "RSA",
+  "what": "SigningMethodPS256 = &SigningMethodRSAPSS{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 30,
+  "family": "RSA",
+  "what": "SigningMethodRSA: &SigningMethodRSA{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 31,
+  "family": "RSA",
+  "what": "Name PS256"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 34,
+  "family": "RSA",
+  "what": "Options rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 35,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthEqualsHash"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 37,
+  "family": "RSA",
+  "what": "VerifyOptions rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 38,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthAuto"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 41,
+  "family": "RSA",
+  "what": "RegisterSigningMethod PS256"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 46,
+  "family": "RSA",
+  "what": "SigningMethodPS384 = &SigningMethodRSAPSS{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 47,
+  "family": "RSA",
+  "what": "SigningMethodRSA: &SigningMethodRSA{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 48,
+  "family": "RSA",
+  "what": "Name PS384"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 51,
+  "family": "RSA",
+  "what": "Options rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 52,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthEqualsHash"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 54,
+  "family": "RSA",
+  "what": "VerifyOptions rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 55,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthAuto"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 58,
+  "family": "RSA",
+  "what": "RegisterSigningMethod PS384"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 63,
+  "family": "RSA",
+  "what": "SigningMethodPS512 = &SigningMethodRSAPSS{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 64,
+  "family": "RSA",
+  "what": "SigningMethodRSA: &SigningMethodRSA{"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 65,
+  "family": "RSA",
+  "what": "Name PS512"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 68,
+  "family": "RSA",
+  "what": "Options rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 69,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthEqualsHash"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 71,
+  "family": "RSA",
+  "what": "VerifyOptions rsa.PSSOptions"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 72,
+  "family": "RSA",
+  "what": "rsa.PSSSaltLengthAuto"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 75,
+  "family": "RSA",
+  "what": "RegisterSigningMethod PS512"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 82,
+  "family": "RSA",
+  "what": "func (*SigningMethodRSAPSS) Verify"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 83,
+  "family": "RSA",
+  "what": "var *rsa.PublicKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 85,
+  "family": "RSA",
+  "what": "case *rsa.PublicKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 103,
+  "family": "RSA",
+  "what": "rsa.VerifyPSS"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 108,
+  "family": "RSA",
+  "what": "func (*SigningMethodRSAPSS) Sign"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 109,
+  "family": "RSA",
+  "what": "var *rsa.PrivateKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 112,
+  "family": "RSA",
+  "what": "case *rsa.PrivateKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "rsa_pss.go",
+  "line": 127,
+  "family": "RSA",
+  "what": "rsa.SignPSS"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 11,
+  "family": "RSA",
+  "what": "func LoadRSAPrivateKeyFromDisk *rsa.PrivateKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 16,
+  "family": "RSA",
+  "what": "jwt.ParseRSAPrivateKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 23,
+  "family": "RSA",
+  "what": "func LoadRSAPublicKeyFromDisk *rsa.PublicKey"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 28,
+  "family": "RSA",
+  "what": "jwt.ParseRSAPublicKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 47,
+  "family": "ECC",
+  "what": "func LoadECPrivateKeyFromDisk"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 52,
+  "family": "ECC",
+  "what": "jwt.ParseECPrivateKeyFromPEM"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 59,
+  "family": "ECC",
+  "what": "func LoadECPublicKeyFromDisk"
+ },
+ {
+  "project": "golang-jwt",
+  "path": "test/helpers.go",
+  "line": 64,
+  "family": "ECC",
+  "what": "jwt.ParseECPublicKeyFromPEM"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 50,
+  "family": "EdDSA",
+  "what": "case \"ssh-ed25519\" key type"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 51,
+  "family": "EdDSA",
+  "what": "NewEd25519Recipient"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 56,
+  "family": "RSA",
+  "what": "case \"ssh-rsa\" key type"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 57,
+  "family": "RSA",
+  "what": "NewRSARecipient"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 114,
+  "family": "EdDSA",
+  "what": "case *ed25519.PrivateKey"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 115,
+  "family": "EdDSA",
+  "what": "NewEd25519Identity"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 116,
+  "family": "EdDSA",
+  "what": "k.Public().(ed25519.PublicKey)"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 118,
+  "family": "EdDSA",
+  "what": "case ed25519.PrivateKey"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 119,
+  "family": "EdDSA",
+  "what": "NewEd25519Identity"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 120,
+  "family": "EdDSA",
+  "what": "k.Public().(ed25519.PublicKey)"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 121,
+  "family": "RSA",
+  "what": "case *rsa.PrivateKey"
+ },
+ {
+  "project": "age",
+  "path": "agessh/encrypted_keys.go",
+  "line": 122,
+  "family": "RSA",
+  "what": "NewRSAIdentity"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 38,
+  "family": "ECDH",
+  "what": "age1tag1 prefix (P-256 tag recipient)"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 38,
+  "family": "HYBRID-KEM",
+  "what": "age1tagpq1 prefix (ML-KEM-768+P-256 tag recipient)"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 41,
+  "family": "HYBRID-KEM",
+  "what": "age1pq1 prefix (ML-KEM-768+X25519)"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 42,
+  "family": "HYBRID-KEM",
+  "what": "age.ParseHybridRecipient"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 45,
+  "family": "X25519",
+  "what": "age1 prefix (X25519 recipient)"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 47,
+  "family": "X25519",
+  "what": "age.ParseX25519Recipient"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 141,
+  "family": "EdDSA",
+  "what": "case ssh-ed25519 accepted"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 143,
+  "family": "RSA",
+  "what": "case ssh-rsa"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 152,
+  "family": "RSA",
+  "what": "(*rsa.PublicKey) type assertion"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 156,
+  "family": "RSA",
+  "what": "rsaKey.N.BitLen() < 2048"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 246,
+  "family": "X25519",
+  "what": "AGE-SECRET-KEY-1 prefix"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 247,
+  "family": "X25519",
+  "what": "age.ParseX25519Identity"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 248,
+  "family": "HYBRID-KEM",
+  "what": "AGE-SECRET-KEY-PQ-1 prefix"
+ },
+ {
+  "project": "age",
+  "path": "cmd/age/parse.go",
+  "line": 249,
+  "family": "HYBRID-KEM",
+  "what": "age.ParseHybridIdentity"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 103,
+  "family": "HYBRID-KEM",
+  "what": "age.ParseHybridRecipient"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 108,
+  "family": "HYBRID-KEM",
+  "what": "bech32 AGE-SECRET-KEY-PQ- identity"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 112,
+  "family": "HYBRID-KEM",
+  "what": "age.ParseHybridIdentity"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 115,
+  "family": "HYBRID-KEM",
+  "what": "bech32 AGE-SECRET-KEY-PQ- identity"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 119,
+  "family": "HYBRID-KEM",
+  "what": "age.ParseHybridIdentity"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-pq/plugin-pq.go",
+  "line": 135,
+  "family": "HYBRID-KEM",
+  "what": "id.(*age.HybridIdentity)"
+ },
+ {
+  "project": "age",
+  "path": "extra/age-plugin-tagpq/plugin-tagpq.go",
+  "line": 48,
+  "family": "HYBRID-KEM",
+  "what": "tag.NewHybridRecipient (ML-KEM-768+P-256)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 47,
+  "family": "RSA",
+  "what": "class RsaPrivateJwkFactory <RSAPrivateKey>"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 51,
+  "family": "RSA",
+  "what": "RSA private params FIRST_PRIME/SECOND_PRIME"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 52,
+  "family": "RSA",
+  "what": "RSA CRT exponent params"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 53,
+  "family": "RSA",
+  "what": "RSA CRT coefficient param"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 65,
+  "family": "RSA",
+  "what": "RsaPrivateJwkFactory() constructor"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 66,
+  "family": "RSA",
+  "what": "super(DefaultRsaPublicJwk.TYPE_VALUE, RSAPrivateKey.class, ...)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 71,
+  "family": "RSA",
+  "what": "DefaultRsaPrivateJwk.PRIVATE_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 74,
+  "family": "RSA",
+  "what": "getPublicExponent(RSAPrivateKey)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 75,
+  "family": "RSA",
+  "what": "instanceof RSAPrivateCrtKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 76,
+  "family": "RSA",
+  "what": "(RSAPrivateCrtKey).getPublicExponent"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 77,
+  "family": "RSA",
+  "what": "instanceof RSAMultiPrimePrivateCrtKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 78,
+  "family": "RSA",
+  "what": "(RSAMultiPrimePrivateCrtKey).getPublicExponent"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 85,
+  "family": "RSA",
+  "what": "RSAPublicKey derivePublic(JwkContext<RSAPrivateKey>)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 86,
+  "family": "RSA",
+  "what": "RSAPrivateKey key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 89,
+  "family": "RSA",
+  "what": "new RSAPublicKeySpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 90,
+  "family": "RSA",
+  "what": "generateKey(ctx, RSAPublicKey.class, ...)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 92,
+  "family": "RSA",
+  "what": "RSAPublicKey apply(KeyFactory)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 94,
+  "family": "RSA",
+  "what": "(RSAPublicKey) kf.generatePublic"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 104,
+  "family": "RSA",
+  "what": "createJwkFromKey(JwkContext<RSAPrivateKey>)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 106,
+  "family": "RSA",
+  "what": "RSAPrivateKey key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 107,
+  "family": "RSA",
+  "what": "RSAPublicKey rsaPublicKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 111,
+  "family": "RSA",
+  "what": "isInstanceOf(RSAPublicKey.class ...)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 123,
+  "family": "RSA",
+  "what": "JwkContext<RSAPublicKey> via RsaPublicJwkFactory"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 124,
+  "family": "RSA",
+  "what": "RsaPublicJwkFactory.createJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 130,
+  "family": "RSA",
+  "what": "PRIVATE_EXPONENT getPrivateExponent"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 132,
+  "family": "RSA",
+  "what": "instanceof RSAPrivateCrtKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 133,
+  "family": "RSA",
+  "what": "RSAPrivateCrtKey cast"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 135,
+  "family": "RSA",
+  "what": "FIRST_PRIME getPrimeP"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 136,
+  "family": "RSA",
+  "what": "SECOND_PRIME getPrimeQ"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 137,
+  "family": "RSA",
+  "what": "FIRST_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 138,
+  "family": "RSA",
+  "what": "SECOND_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 139,
+  "family": "RSA",
+  "what": "FIRST_CRT_COEFFICIENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 140,
+  "family": "RSA",
+  "what": "instanceof RSAMultiPrimePrivateCrtKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 141,
+  "family": "RSA",
+  "what": "RSAMultiPrimePrivateCrtKey cast"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 143,
+  "family": "RSA",
+  "what": "FIRST_PRIME getPrimeP"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 144,
+  "family": "RSA",
+  "what": "SECOND_PRIME getPrimeQ"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 145,
+  "family": "RSA",
+  "what": "FIRST_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 146,
+  "family": "RSA",
+  "what": "SECOND_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 147,
+  "family": "RSA",
+  "what": "FIRST_CRT_COEFFICIENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 148,
+  "family": "RSA",
+  "what": "List<RSAOtherPrimeInfo>"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 150,
+  "family": "RSA",
+  "what": "OTHER_PRIMES_INFO"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 154,
+  "family": "RSA",
+  "what": "new DefaultRsaPrivateJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 158,
+  "family": "RSA",
+  "what": "createJwkFromValues(JwkContext<RSAPrivateKey>)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 162,
+  "family": "RSA",
+  "what": "reader.get(PRIVATE_EXPONENT)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 166,
+  "family": "RSA",
+  "what": "JwkContext<RSAPublicKey> DefaultRsaPublicJwk.PARAMS"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 167,
+  "family": "RSA",
+  "what": "RsaPublicJwkFactory.createJwkFromValues"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 168,
+  "family": "RSA",
+  "what": "RSAPublicKey pubKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 190,
+  "family": "RSA",
+  "what": "FIRST_PRIME"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 191,
+  "family": "RSA",
+  "what": "SECOND_PRIME"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 192,
+  "family": "RSA",
+  "what": "FIRST_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 193,
+  "family": "RSA",
+  "what": "SECOND_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 194,
+  "family": "RSA",
+  "what": "FIRST_CRT_COEFFICIENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 197,
+  "family": "RSA",
+  "what": "OTHER_PRIMES_INFO"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 198,
+  "family": "RSA",
+  "what": "List<RSAOtherPrimeInfo>"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 199,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfo[]"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 201,
+  "family": "RSA",
+  "what": "new RSAMultiPrimePrivateCrtKeySpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 204,
+  "family": "RSA",
+  "what": "new RSAPrivateCrtKeySpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 208,
+  "family": "RSA",
+  "what": "new RSAPrivateKeySpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 211,
+  "family": "RSA",
+  "what": "RSAPrivateKey key = generateFromSpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 214,
+  "family": "RSA",
+  "what": "new DefaultRsaPrivateJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 217,
+  "family": "RSA",
+  "what": "RSAPrivateKey generateFromSpec(JwkContext<RSAPrivateKey>)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 218,
+  "family": "RSA",
+  "what": "CheckedFunction<KeyFactory, RSAPrivateKey>"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 220,
+  "family": "RSA",
+  "what": "RSAPrivateKey apply(KeyFactory)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/main/java/io/jsonwebtoken/impl/security/RsaPrivateJwkFactory.java",
+  "line": 221,
+  "family": "RSA",
+  "what": "(RSAPrivateKey) kf.generatePrivate"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 144,
+  "family": "ECDSA",
+  "what": "TestKeys.ES256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 147,
+  "family": "RSA",
+  "what": "TestKeys.RS256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 158,
+  "family": "ECDSA",
+  "what": "TestKeys.ES256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 159,
+  "family": "ECDSA",
+  "what": "TestKeys.ES256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 162,
+  "family": "RSA",
+  "what": "TestKeys.RS256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractJwkTest.groovy",
+  "line": 163,
+  "family": "RSA",
+  "what": "TestKeys.RS256 private key JWK"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 43,
+  "family": "ECDSA",
+  "what": "JWK kty EC (use sig)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 46,
+  "family": "ECDSA",
+  "what": "crv P-521"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 57,
+  "family": "RSA",
+  "what": "JWK kty RSA"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 121,
+  "family": "ECDSA",
+  "what": "JWK kty EC (use sig)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 124,
+  "family": "ECDSA",
+  "what": "crv P-521"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 131,
+  "family": "ECDSA",
+  "what": "parse as EcPublicJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 132,
+  "family": "ECDSA",
+  "what": "assert type EC"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 135,
+  "family": "ECDSA",
+  "what": "assert crv P-521"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 136,
+  "family": "ECDSA",
+  "what": "instanceof ECPublicKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 141,
+  "family": "ECDSA",
+  "what": "parse as EcPrivateJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 142,
+  "family": "ECDSA",
+  "what": "assert type EC"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 145,
+  "family": "ECDSA",
+  "what": "assert crv P-521"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 146,
+  "family": "ECDSA",
+  "what": "instanceof ECPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 153,
+  "family": "RSA",
+  "what": "JWK kty RSA"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 166,
+  "family": "RSA",
+  "what": "parse as RsaPublicJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 167,
+  "family": "RSA",
+  "what": "assert type RSA"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 171,
+  "family": "RSA",
+  "what": "instanceof RSAPublicKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 176,
+  "family": "RSA",
+  "what": "parse as RsaPrivateJwk"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 177,
+  "family": "RSA",
+  "what": "assert type RSA"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RFC7520Section3Test.groovy",
+  "line": 182,
+  "family": "RSA",
+  "what": "instanceof RSAPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 40,
+  "family": "RSA",
+  "what": "new TestRSAPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 58,
+  "family": "RSA",
+  "what": "new RSAPrivateCrtKey() anonymous"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 113,
+  "family": "RSA",
+  "what": "as RSAPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 126,
+  "family": "RSA",
+  "what": "TestKeys.RS256.pair"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 127,
+  "family": "RSA",
+  "what": "RSAPrivateCrtKey priv"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 129,
+  "family": "RSA",
+  "what": "new RSAOtherPrimeInfo"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 130,
+  "family": "RSA",
+  "what": "new RSAOtherPrimeInfo"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 134,
+  "family": "RSA",
+  "what": "RSAMultiPrimePrivateCrtKey key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 136,
+  "family": "RSA",
+  "what": "RsaPrivateJwk built from key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 138,
+  "family": "RSA",
+  "what": "List<RSAOtherPrimeInfo> oth"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 143,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.PRIME_FACTOR"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 144,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.FACTOR_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 145,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.FACTOR_CRT_COEFFICIENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 148,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.PRIME_FACTOR"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 149,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.FACTOR_CRT_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 150,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfoConverter.FACTOR_CRT_COEFFICIENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 155,
+  "family": "RSA",
+  "what": "TestKeys.RS256.pair"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 156,
+  "family": "RSA",
+  "what": "RSAPrivateCrtKey priv"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 157,
+  "family": "RSA",
+  "what": "RSAPublicKey pub"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 159,
+  "family": "RSA",
+  "what": "RsaPrivateJwk built"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 162,
+  "family": "RSA",
+  "what": "RSAMultiPrimePrivateCrtKey key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 163,
+  "family": "RSA",
+  "what": "RsaPrivateJwk jwk2"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 165,
+  "family": "RSA",
+  "what": "DefaultRsaPrivateJwk.OTHER_PRIMES_INFO"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 166,
+  "family": "RSA",
+  "what": "DefaultRsaPrivateJwk.OTHER_PRIMES_INFO"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 172,
+  "family": "RSA",
+  "what": "TestKeys.RS256.pair"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 173,
+  "family": "RSA",
+  "what": "RSAPrivateCrtKey privCrtKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 174,
+  "family": "RSA",
+  "what": "RSAPublicKey pub"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 176,
+  "family": "RSA",
+  "what": "new TestRSAPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 178,
+  "family": "RSA",
+  "what": "RsaPrivateJwk built"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 180,
+  "family": "RSA",
+  "what": "assert type RSA"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 181,
+  "family": "RSA",
+  "what": "DefaultRsaPublicJwk.MODULUS"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 182,
+  "family": "RSA",
+  "what": "DefaultRsaPublicJwk.PUBLIC_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 183,
+  "family": "RSA",
+  "what": "DefaultRsaPrivateJwk.PRIVATE_EXPONENT"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 188,
+  "family": "RSA",
+  "what": "TestKeys.RS256.pair"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 189,
+  "family": "RSA",
+  "what": "RSAPublicKey pub"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 190,
+  "family": "RSA",
+  "what": "RSAPrivateKey priv = new TestRSAPrivateKey"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 205,
+  "family": "RSA",
+  "what": "TestKeys.RS256.pair"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 206,
+  "family": "RSA",
+  "what": "RSAPrivateCrtKey priv"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 207,
+  "family": "RSA",
+  "what": "RSAPublicKey pub"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 209,
+  "family": "RSA",
+  "what": "new RSAOtherPrimeInfo"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 210,
+  "family": "RSA",
+  "what": "new RSAOtherPrimeInfo"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 212,
+  "family": "RSA",
+  "what": "RSAMultiPrimePrivateCrtKey key"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 214,
+  "family": "RSA",
+  "what": "RsaPrivateJwk built"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 218,
+  "family": "RSA",
+  "what": "new RsaPrivateJwkFactory() override"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 220,
+  "family": "RSA",
+  "what": "RSAPrivateKey generateFromSpec(JwkContext<RSAPrivateKey>)"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 221,
+  "family": "RSA",
+  "what": "instanceof RSAMultiPrimePrivateCrtKeySpec"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 222,
+  "family": "RSA",
+  "what": "RSAMultiPrimePrivateCrtKeySpec cast"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 233,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfo orig"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 234,
+  "family": "RSA",
+  "what": "RSAOtherPrimeInfo copy"
+ },
+ {
+  "project": "jjwt",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/RsaPrivateJwkFactoryTest.groovy",
+  "line": 240,
+  "family": "RSA",
+  "what": "new TestRSAMultiPrimePrivateCrtKey"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 15,
+  "family": "RSA",
+  "what": "algorithms.RS256 key set"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 20,
+  "family": "ECDSA",
+  "what": "algorithms.ES256 key set"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 30,
+  "family": "RSA",
+  "what": "algorithms.PS256 key set"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 179,
+  "family": "RSA",
+  "what": "algorithm = 'RS256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 191,
+  "family": "ECDSA",
+  "what": "algorithm = 'ES256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 201,
+  "family": "ECDSA",
+  "what": "algorithm = 'ES256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/jwt.hs.tests.js",
+  "line": 12,
+  "family": "RSA",
+  "what": "generateKeyPairSync('rsa', modulusLength 2048)"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 17,
+  "family": "RSA",
+  "what": "RS256 params"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 20,
+  "family": "ECDSA",
+  "what": "ES256 params"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 26,
+  "family": "RSA",
+  "what": "algorithmParams.PS256"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 50,
+  "family": "ECDSA",
+  "what": "algorithm = 'ES256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 62,
+  "family": "RSA",
+  "what": "algorithm = 'RS256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 74,
+  "family": "ECDSA",
+  "what": "ES256 with curve prime256v1"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 75,
+  "family": "ECDSA",
+  "what": "ES384 with curve secp384r1"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 76,
+  "family": "ECDSA",
+  "what": "ES512 with curve secp521r1"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 80,
+  "family": "ECDSA",
+  "what": "curve prime256v1 key"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 81,
+  "family": "ECDSA",
+  "what": "curve secp384r1 key"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 82,
+  "family": "ECDSA",
+  "what": "curve secp521r1 key"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 120,
+  "family": "RSA",
+  "what": "algorithm = 'PS512'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 127,
+  "family": "RSA",
+  "what": "algorithm = 'PS256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 136,
+  "family": "RSA",
+  "what": "algorithm = 'PS256'"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/verify.tests.js",
+  "line": 16,
+  "family": "RSA",
+  "what": "header alg RS256"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/verify.tests.js",
+  "line": 288,
+  "family": "ECDSA",
+  "what": "algorithms ['ES256']"
+ },
+ {
+  "project": "node-jsonwebtoken",
+  "path": "test/verify.tests.js",
+  "line": 297,
+  "family": "ECDSA",
+  "what": "algorithms ['ES256']"
+ },
+ {
+  "project": "forge",
+  "path": "lib/asn1-validator.js",
+  "line": 70,
+  "family": "EdDSA",
+  "what": "capture ed25519PublicKey in SPKI validator"
+ },
+ {
+  "project": "forge",
+  "path": "tests/karma/web-worker-rsa.js",
+  "line": 17,
+  "family": "RSA",
+  "what": "worker message rsa.generateKeyPair"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 11,
+  "family": "RSA",
+  "what": "pki.rsa.generateKeyPair(2048)"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 24,
+  "family": "RSA",
+  "what": "rootCert.sign with RSA private key"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 27,
+  "family": "RSA",
+  "what": "pki.rsa.generateKeyPair(2048)"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 55,
+  "family": "RSA",
+  "what": "interCert.sign with RSA private key"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 58,
+  "family": "RSA",
+  "what": "pki.rsa.generateKeyPair(2048)"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 67,
+  "family": "RSA",
+  "what": "evilCert.sign with RSA private key"
+ },
+ {
+  "project": "forge",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 78,
+  "family": "RSA",
+  "what": "verifyCertificateChain (RSA signatures)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 15,
+  "family": "ECDSA",
+  "what": "macro define_ecdsa_signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 17,
+  "family": "ECDSA",
+  "what": "struct $name(EcdsaKeyPair)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 21,
+  "family": "ECDSA",
+  "what": "family() != AlgorithmFamily::Ec"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 26,
+  "family": "ECDSA",
+  "what": "EcdsaKeyPair::from_pkcs8"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 35,
+  "family": "ECDSA",
+  "what": "self.0.sign ECDSA signature"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 48,
+  "family": "ECDSA",
+  "what": "macro define_ecdsa_verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 54,
+  "family": "ECDSA",
+  "what": "family() != AlgorithmFamily::Ec"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 65,
+  "family": "ECDSA",
+  "what": "verify_sig ECDSA verify"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 83,
+  "family": "ECDSA",
+  "what": "Es256Signer ES256 ECDSA_P256_SHA256_FIXED_SIGNING"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 84,
+  "family": "ECDSA",
+  "what": "Es256Verifier ECDSA_P256_SHA256_FIXED"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 86,
+  "family": "ECDSA",
+  "what": "Es384Signer ES384 ECDSA_P384_SHA384_FIXED_SIGNING"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/ecdsa.rs",
+  "line": 87,
+  "family": "ECDSA",
+  "what": "Es384Verifier ECDSA_P384_SHA384_FIXED"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 21,
+  "family": "RSA",
+  "what": "fn rsa_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 22,
+  "family": "RSA",
+  "what": "RsaKeyPair::from_der"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 25,
+  "family": "RSA",
+  "what": "RsaPublicKeyComponents::from"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 29,
+  "family": "RSA",
+  "what": "fn rsa_components_from_public_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 30,
+  "family": "RSA",
+  "what": "aws_lc_rs::rsa::PublicKey::from_der"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 33,
+  "family": "RSA",
+  "what": "RsaPublicKeyComponents::from"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 37,
+  "family": "ECDSA",
+  "what": "fn ec_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 42,
+  "family": "ECDSA",
+  "what": "ES256 / ECDSA_P256_SHA256_FIXED_SIGNING / P256"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 43,
+  "family": "ECDSA",
+  "what": "ES384 / ECDSA_P384_SHA384_FIXED_SIGNING / P384"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 47,
+  "family": "ECDSA",
+  "what": "EcdsaKeyPair::from_pkcs8"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 59,
+  "family": "EdDSA",
+  "what": "fn ed_pub_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 64,
+  "family": "EdDSA",
+  "what": "EllipticCurve::Ed25519 Ed25519KeyPair::from_pkcs8"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 87,
+  "family": "ECDSA",
+  "what": "ES256 -> Es256Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 88,
+  "family": "ECDSA",
+  "what": "ES384 -> Es384Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 89,
+  "family": "RSA",
+  "what": "RS256 -> Rsa256Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 90,
+  "family": "RSA",
+  "what": "RS384 -> Rsa384Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 91,
+  "family": "RSA",
+  "what": "RS512 -> Rsa512Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 92,
+  "family": "RSA",
+  "what": "PS256 -> RsaPss256Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 93,
+  "family": "RSA",
+  "what": "PS384 -> RsaPss384Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 94,
+  "family": "RSA",
+  "what": "PS512 -> RsaPss512Signer"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 95,
+  "family": "EdDSA",
+  "what": "EdDSA -> EdDSASigner"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 109,
+  "family": "ECDSA",
+  "what": "ES256 -> Es256Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 110,
+  "family": "ECDSA",
+  "what": "ES384 -> Es384Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 111,
+  "family": "RSA",
+  "what": "RS256 -> Rsa256Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 112,
+  "family": "RSA",
+  "what": "RS384 -> Rsa384Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 113,
+  "family": "RSA",
+  "what": "RS512 -> Rsa512Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 114,
+  "family": "RSA",
+  "what": "PS256 -> RsaPss256Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 115,
+  "family": "RSA",
+  "what": "PS384 -> RsaPss384Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 116,
+  "family": "RSA",
+  "what": "PS512 -> RsaPss512Verifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 117,
+  "family": "EdDSA",
+  "what": "EdDSA -> EdDSAVerifier"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 128,
+  "family": "RSA",
+  "what": "key_utils rsa_pub_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 129,
+  "family": "RSA",
+  "what": "key_utils rsa_pub_components_from_public_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 130,
+  "family": "ECDSA",
+  "what": "key_utils ec_pub_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 131,
+  "family": "EdDSA",
+  "what": "key_utils ed_pub_components_from_private_key"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/header.rs",
+  "line": 385,
+  "family": "EdDSA",
+  "what": "Header alg Algorithm::EdDSA"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "src/header.rs",
+  "line": 386,
+  "family": "ECDSA",
+  "what": "Header alg Algorithm::ES256"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 14,
+  "family": "RSA",
+  "what": "Algorithm::RS256"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 15,
+  "family": "RSA",
+  "what": "Algorithm::RS384"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 16,
+  "family": "RSA",
+  "what": "Algorithm::RS512"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 17,
+  "family": "RSA",
+  "what": "Algorithm::PS256"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 18,
+  "family": "RSA",
+  "what": "Algorithm::PS384"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 19,
+  "family": "RSA",
+  "what": "Algorithm::PS512"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 39,
+  "family": "RSA",
+  "what": "sign with EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 44,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 53,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem certificate"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 71,
+  "family": "RSA",
+  "what": "sign with EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 76,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 85,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem certificate"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 100,
+  "family": "RSA",
+  "what": "sign with EncodingKey::from_rsa_der"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 102,
+  "family": "RSA",
+  "what": "verify with DecodingKey::from_rsa_der"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 123,
+  "family": "RSA",
+  "what": "encode with EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 127,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 136,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem certificate"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 155,
+  "family": "RSA",
+  "what": "RSA modulus n literal"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 159,
+  "family": "RSA",
+  "what": "Header::new(Algorithm::RS256)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 161,
+  "family": "RSA",
+  "what": "EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 166,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_components(n, e)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 167,
+  "family": "RSA",
+  "what": "Validation::new(Algorithm::RS256)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 186,
+  "family": "RSA",
+  "what": "JWK kty RSA"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 190,
+  "family": "RSA",
+  "what": "JWK alg RS256"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 195,
+  "family": "RSA",
+  "what": "Header::new(Algorithm::RS256)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 197,
+  "family": "RSA",
+  "what": "EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 203,
+  "family": "RSA",
+  "what": "Validation::new(Algorithm::RS256)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 225,
+  "family": "RSA",
+  "what": "encode with EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 230,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 238,
+  "family": "RSA",
+  "what": "DecodingKey::from_rsa_pem certificate"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 254,
+  "family": "RSA",
+  "what": "EncodingKey::from_rsa_pem"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 255,
+  "family": "RSA",
+  "what": "Jwk::from_encoding_key(..., Algorithm::RS256)"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 257,
+  "family": "RSA",
+  "what": "JWK kty RSA"
+ },
+ {
+  "project": "rust-jsonwebtoken",
+  "path": "tests/rsa/mod.rs",
+  "line": 260,
+  "family": "RSA",
+  "what": "JWK alg RS256"
+ },
+ {
+  "project": "dropbear",
+  "path": "fuzz/fuzzer-kexmlkem-cli.c",
+  "line": 16,
+  "family": "HYBRID-KEM",
+  "what": "fuzz_get_algo mlkem768x25519-sha256"
+ },
+ {
+  "project": "dropbear",
+  "path": "fuzz/fuzzer-kexmlkem-cli.c",
+  "line": 31,
+  "family": "HYBRID-KEM",
+  "what": "gen_kexpqhybrid_param()"
+ },
+ {
+  "project": "dropbear",
+  "path": "fuzz/fuzzer-kexmlkem-cli.c",
+  "line": 36,
+  "family": "HYBRID-KEM",
+  "what": "kexpqhybrid_comb_key"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/src/pk/ecc/ltc_ecc_is_valid_idx.c",
+  "line": 22,
+  "family": "ECC",
+  "what": "#ifdef LTC_MECC build switch"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/src/pk/ecc/ltc_ecc_is_valid_idx.c",
+  "line": 28,
+  "family": "ECC",
+  "what": "ltc_ecc_is_valid_idx() curve index check"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/src/pk/ecc/ltc_ecc_is_valid_idx.c",
+  "line": 32,
+  "family": "ECC",
+  "what": "ltc_ecc_sets curve table"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 21,
+  "family": "SHA1",
+  "what": "find_hash(\"sha1\") for OAEP"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 30,
+  "family": "RSA",
+  "what": "rsa_key k"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 34,
+  "family": "RSA",
+  "what": "load RSA e"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 35,
+  "family": "RSA",
+  "what": "load RSA d"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 36,
+  "family": "RSA",
+  "what": "load RSA n"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 37,
+  "family": "RSA",
+  "what": "load RSA dQ"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 38,
+  "family": "RSA",
+  "what": "load RSA dP"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 39,
+  "family": "RSA",
+  "what": "load RSA qInv"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 40,
+  "family": "RSA",
+  "what": "load RSA q"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 41,
+  "family": "RSA",
+  "what": "load RSA p"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 50,
+  "family": "RSA",
+  "what": "rsa_encrypt_key OAEP"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtomcrypt/tests/pkcs_1_oaep_test.c",
+  "line": 53,
+  "family": "RSA",
+  "what": "rsa_decrypt_key OAEP"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtommath/tommath_superclass.h",
+  "line": 21,
+  "family": "RSA",
+  "what": "#ifdef SC_RSA_1_WITH_TESTS build profile"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtommath/tommath_superclass.h",
+  "line": 46,
+  "family": "RSA",
+  "what": "#if SC_RSA_1 RSA-only build profile"
+ },
+ {
+  "project": "dropbear",
+  "path": "libtommath/tommath_superclass.h",
+  "line": 96,
+  "family": "RSA",
+  "what": "#ifndef SC_RSA_1_WITH_TESTS"
+ }
+]

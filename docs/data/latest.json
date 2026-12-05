@@ -1,0 +1,5688 @@
+{
+ "generated": "2026-12-05T16:55:55Z",
+ "cutoff": "2027-03-15",
+ "rule": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+ "store_version": 45,
+ "summary": {
+  "checked": 106,
+  "errors": 0,
+  "p256_ca": 37,
+  "blocked": 1,
+  "renewal_at_risk": 36,
+  "alt_path": 0,
+  "ok": 69,
+  "no_chrome_root": 0,
+  "edge_p256_ca": 37,
+  "windows_p256_root": 1,
+  "windows_blocked": 1,
+  "pq": 88,
+  "site_key_p256": 62,
+  "by_p256_ca": {
+   "WE1 (Google Trust Services)": 26,
+   "WE2 (Google Trust Services)": 7,
+   "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 2,
+   "Amazon ECDSA 256 S17": 1,
+   "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 1
+  }
+ },
+ "changes_since": null,
+ "changes": [],
+ "groups": [
+  {
+   "name": "AI labs and APIs",
+   "sites": [
+    {
+     "host": "openai.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-12, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "openai.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-12",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-12, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "chatgpt.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-16, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "chatgpt.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-16",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-16, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.openai.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-01, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "api.openai.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-01",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-01, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "anthropic.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "anthropic.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-01",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "claude.ai",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "claude.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-06",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.anthropic.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-17, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "api.anthropic.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-17",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-17, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "x.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-03-05, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "x.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-03-05",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-03-05, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "grok.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-11, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "grok.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-11",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-11, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.x.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-03-02, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "x.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-03-02",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-03-02, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "gemini.google.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "*.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "generativelanguage.googleapis.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "upload.video.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "mistral.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-07, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "mistral.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-07",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-07, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.mistral.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-19, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "api.mistral.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-19",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-19, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "huggingface.co",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "huggingface.co",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M01",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M01",
+     "leaf_expires": "2027-02-27",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "openrouter.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-03-04, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "openrouter.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-03-04",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-03-04, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "perplexity.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-03-02, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "perplexity.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-03-02",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-03-02, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "cohere.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "cohere.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR1 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR1 (Let's Encrypt)",
+     "leaf_expires": "2027-01-22",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "api.cohere.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "api.cohere.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-16",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "together.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "together.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "groq.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "groq.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-03",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.groq.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-02, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "api.groq.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-02",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-02, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "deepseek.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "deepseek.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M04",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M04",
+     "leaf_expires": "2027-05-14",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "api.deepseek.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.deepseek.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 S24",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 S24",
+     "leaf_expires": "2027-05-28",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "replicate.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-28, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "replicate.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-28",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-28, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "elevenlabs.io",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "elevenlabs.io",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "WR3 (Google Trust Services)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R1 (Google Trust Services LLC)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WR3 (Google Trust Services)",
+     "leaf_expires": "2027-01-05",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R1 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R1 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "stability.ai",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "stability.ai",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR1 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR1 (Let's Encrypt)",
+     "leaf_expires": "2027-02-06",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "midjourney.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-21, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "midjourney.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-21",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-21, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "character.ai",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-03-03, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "character.ai",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-03-03",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-03-03, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:48Z"
+    },
+    {
+     "host": "cursor.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "cursor.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-01-25",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    }
+   ]
+  },
+  {
+   "name": "Developer platforms",
+   "sites": [
+    {
+     "host": "github.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-27, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+     ],
+     "path": [
+      {
+       "name": "github.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+     "leaf_expires": "2027-01-27",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)); this certificate expires 2027-01-27, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+      ],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "api.github.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-25, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+     ],
+     "path": [
+      {
+       "name": "*.github.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+     "leaf_expires": "2027-01-25",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)); this certificate expires 2027-01-25, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+      ],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "gitlab.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "gitlab.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+       "key": "RSA-3072",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+     "leaf_expires": "2027-05-12",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "bitbucket.org",
+     "status": "blocked",
+     "headline": "Blocked in Chrome from 15 March 2027: P-256 CA key in the chain, and this certificate is valid until 2027-05-26",
+     "p256_ca": [
+      "Amazon ECDSA 256 S17",
+      "Amazon Root CA 3"
+     ],
+     "path": [
+      {
+       "name": "*.bitbucket.org",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Amazon ECDSA 256 S17",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 3",
+       "key": "ECDSA P-256",
+       "role": "root",
+       "p256": true,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Amazon ECDSA 256 S17",
+     "leaf_expires": "2027-05-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from Amazon Root CA 3 logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "blocked",
+      "headline": "Edge: blocked from 15 March 2027: P-256 CA key in the chain (Amazon ECDSA 256 S17, Amazon Root CA 3) and the certificate is valid until 2027-05-26",
+      "p256_ca": [
+       "Amazon ECDSA 256 S17",
+       "Amazon Root CA 3"
+      ],
+      "root": "Amazon Root CA 3"
+     },
+     "windows": {
+      "status": "blocked",
+      "headline": "Windows: blocked from 23 February 2027: P-256 root (Amazon Root CA 3) and the certificate is valid until 2027-05-26",
+      "p256_ca": [
+       "Amazon Root CA 3"
+      ],
+      "root": "Amazon Root CA 3"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "npmjs.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-07, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "npmjs.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-07",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-07, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "registry.npmjs.org",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-20, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "npmjs.org",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-20",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-20, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "pypi.org",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "pypi.org",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2026-09-30"
+      }
+     ],
+     "issuer": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+     "leaf_expires": "2027-01-29",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from GlobalSign logged after 2026-09-30: the next certificate must chain to another root"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "files.pythonhosted.org",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.pythonhosted.org",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Atlas R46 DV TLS CA 2026 Q4 (GlobalSign nv-sa)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Root R46 (GlobalSign nv-sa)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "GlobalSign Atlas R46 DV TLS CA 2026 Q4 (GlobalSign nv-sa)",
+     "leaf_expires": "2027-06-12",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "crates.io",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "crates.io",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2026-09-30"
+      }
+     ],
+     "issuer": "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (GlobalSign nv-sa)",
+     "leaf_expires": "2027-02-16",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from GlobalSign logged after 2026-09-30: the next certificate must chain to another root"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "hub.docker.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "hub.docker.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE1 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE1 (Let's Encrypt)",
+     "leaf_expires": "2027-01-30",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "stackoverflow.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "stackoverflow.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-03-04",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "vercel.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.vercel.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR1 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR1 (Let's Encrypt)",
+     "leaf_expires": "2027-02-25",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "netlify.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "netlify.com (Netlify, Inc)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-02-05",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "supabase.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "supabase.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-10",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "fly.io",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "fly.io",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-01-30",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "render.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-15, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "render.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-15",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-15, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "heroku.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "heroku.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-06",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "go.dev",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "go.dev",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "WR3 (Google Trust Services)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R1 (Google Trust Services LLC)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WR3 (Google Trust Services)",
+     "leaf_expires": "2026-12-26",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R1 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R1 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "proxy.golang.org",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "misc-sni.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "rubygems.org",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "rubygems.org",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Atlas R3 DV TLS CA 2026 Q1 (GlobalSign nv-sa)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2026-09-30"
+      }
+     ],
+     "issuer": "GlobalSign Atlas R3 DV TLS CA 2026 Q1 (GlobalSign nv-sa)",
+     "leaf_expires": "2027-03-09",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from GlobalSign logged after 2026-09-30: the next certificate must chain to another root"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    }
+   ]
+  },
+  {
+   "name": "Cloud and infrastructure",
+   "sites": [
+    {
+     "host": "aws.amazon.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "aws.amazon.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M04",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M04",
+     "leaf_expires": "2027-03-04",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:49Z"
+    },
+    {
+     "host": "console.aws.amazon.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "console.aws.amazon.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M01",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M01",
+     "leaf_expires": "2027-04-05",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "cloud.google.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "*.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "console.cloud.google.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "*.googlecode.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "azure.microsoft.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "azure.microsoft.com (Microsoft Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+     "leaf_expires": "2027-04-02",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "portal.azure.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "portal.azure.com (Microsoft Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS G2 RSA CA OCSP 02 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Microsoft TLS G2 RSA CA OCSP 02 (Microsoft Corporation)",
+     "leaf_expires": "2027-03-08",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "SecP256r1MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "cloudflare.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-01, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "cloudflare.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-01",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-01, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "dash.cloudflare.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-13, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "dash.cloudflare.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-13",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-13, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "digitalocean.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-07, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "digitalocean.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-07",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-07, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "akamai.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.akamai.com (Akamai Technologies, Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G3 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-20",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G3 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "fastly.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.fastly.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Certainly Intermediate R1",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Certainly Intermediate R1",
+     "leaf_expires": "2027-01-02",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "oracle.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "oracle.com (Oracle Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-06-06",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "ibm.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "ibm.com (International Business Machines Corporation)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G3 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-25",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G3 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "hetzner.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.hetzner.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Thawte TLS RSA CA G1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Thawte TLS RSA CA G1 (DigiCert Inc)",
+     "leaf_expires": "2027-01-29",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "ovhcloud.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "ovhcloud.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE1 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE1 (Let's Encrypt)",
+     "leaf_expires": "2027-02-28",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    }
+   ]
+  },
+  {
+   "name": "Big consumer sites",
+   "sites": [
+    {
+     "host": "google.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "*.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "youtube.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-26, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE2 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "*.google.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE2 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE2 (Google Trust Services)",
+     "leaf_expires": "2027-01-26",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE2 (Google Trust Services)); this certificate expires 2027-01-26, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE2 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "facebook.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.facebook.com (Meta Platforms, Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2026-12-12",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "instagram.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.instagram.com (Meta Platforms, Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2026-12-12",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:50Z"
+    },
+    {
+     "host": "whatsapp.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.whatsapp.net (Meta Platforms, Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2026-12-12",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "x.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.x.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-11",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "linkedin.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "linkedin.com (Linkedin Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-22",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "reddit.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.reddit.com (Reddit, Inc.)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-02-16",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "wikipedia.org",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.wikipedia.org",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-01-02",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "amazon.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.peg.a2z.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-05",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "apple.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-09, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)"
+     ],
+     "path": [
+      {
+       "name": "apple.com (Apple Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G3 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)",
+     "leaf_expires": "2027-02-09",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G3 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)); this certificate expires 2027-02-09, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)"
+      ],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "microsoft.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "microsoft.com (Microsoft Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation)",
+     "leaf_expires": "2027-01-30",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "SecP256r1MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "netflix.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.netflix.com (Netflix)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G3 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-02-18",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G3 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "tiktok.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.tiktok.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "GeoTrust TLS RSA CA G1 (DigiCert Inc)",
+     "leaf_expires": "2027-06-06",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "bing.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.bing.com (Microsoft Corporation)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Microsoft TLS RSA Root G2 (Microsoft Corporation)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation)",
+     "leaf_expires": "2027-03-11",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    }
+   ]
+  },
+  {
+   "name": "SaaS and payments",
+   "sites": [
+    {
+     "host": "slack.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "slack.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-01-05",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "zoom.us",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.zoom.us (Zoom Communications, Inc.)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-05-31",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "notion.so",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-10, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "notion.so",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-10",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-10, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "figma.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.figma.com",
+       "key": "ECDSA P-384",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon ECDSA 384 S28",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 4",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon ECDSA 384 S28",
+     "leaf_expires": "2027-06-20",
+     "site_key": "ECDSA P-384",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 4"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 4"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "atlassian.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.frontend.public.atl-paas.net",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M04",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M04",
+     "leaf_expires": "2027-02-09",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:51Z"
+    },
+    {
+     "host": "salesforce.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "salesforce.com (Salesforce, Inc.)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-09",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "stripe.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "stripe.com (Stripe, LLC)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+     "leaf_expires": "2027-05-09",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "api.stripe.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "api.stripe.com (Stripe, LLC)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Assured ID G2 TLS RSA4096 SHA256 2026 CA2 (DigiCert, Inc.)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Assured ID Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2026-09-14"
+      }
+     ],
+     "issuer": "DigiCert Assured ID G2 TLS RSA4096 SHA256 2026 CA2 (DigiCert, Inc.)",
+     "leaf_expires": "2027-05-19",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [
+      "issued after 2026-09-14, the last date Chrome (153+) accepts new certificates from DigiCert Assured ID Root G2 (DigiCert Inc): Chrome may already reject it unless another path exists"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Assured ID Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Assured ID Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "paypal.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "paypal.com (PayPal, Inc.)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G2 (DigiCert Inc)",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-04-10",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G2 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G2 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "shopify.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-06, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "shopify.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-06",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-06, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "dropbox.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.app.dropbox.com (Dropbox, Inc)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "DigiCert G5 TLS ECC SHA384 2021 CA1 (DigiCert, Inc.)",
+     "leaf_expires": "2027-05-22",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "discord.com",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-25, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "discord.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-01-25",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-25, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "okta.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "okta.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 M04",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 M04",
+     "leaf_expires": "2027-04-19",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "auth0.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "auth0.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE1 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE1 (Let's Encrypt)",
+     "leaf_expires": "2027-02-11",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "twilio.com",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "*.twilio.com",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon RSA 2048 S19",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Amazon Root CA 1",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Amazon RSA 2048 S19",
+     "leaf_expires": "2027-06-14",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Amazon Root CA 1"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    }
+   ]
+  },
+  {
+   "name": "Government",
+   "sites": [
+    {
+     "host": "fbi.gov",
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-08, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "WE1 (Google Trust Services)"
+     ],
+     "path": [
+      {
+       "name": "fbi.gov",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "WE1 (Google Trust Services)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "GTS Root R4 (Google Trust Services LLC)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "WE1 (Google Trust Services)",
+     "leaf_expires": "2027-02-08",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-08, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "WE1 (Google Trust Services)"
+      ],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GTS Root R4 (Google Trust Services LLC)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "cisa.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.homelandsecurity.gov (United States Department of Homeland Security)",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "DigiCert Global Root G3 (DigiCert Inc)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2027-09-14"
+      }
+     ],
+     "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (DigiCert Inc)",
+     "leaf_expires": "2027-03-03",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from DigiCert Global Root G3 (DigiCert Inc) logged after 2027-09-14"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "DigiCert Global Root G3 (DigiCert Inc)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "nsa.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.defense.gov",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR2 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR2 (Let's Encrypt)",
+     "leaf_expires": "2027-02-01",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "nist.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "nist.gov",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE1 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE1 (Let's Encrypt)",
+     "leaf_expires": "2027-03-04",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "whitehouse.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "whitehouse.gov",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE1 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE1 (Let's Encrypt)",
+     "leaf_expires": "2027-01-03",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:52Z"
+    },
+    {
+     "host": "login.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "login.gov",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR1 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR1 (Let's Encrypt)",
+     "leaf_expires": "2027-02-01",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "irs.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "irs.gov (Department of Treasury)",
+       "key": "RSA-4096",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+       "key": "RSA-3072",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+     "leaf_expires": "2027-06-05",
+     "site_key": "RSA-4096",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "usa.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "firstgov.gov",
+       "key": "RSA-4096",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "YR1 (Let's Encrypt)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YR (ISRG)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X1 (Internet Security Research Group)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YR1 (Let's Encrypt)",
+     "leaf_expires": "2027-01-04",
+     "site_key": "RSA-4096",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X1 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:54Z"
+    },
+    {
+     "host": "nasa.gov",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "nasa.gov",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "YE2 (Let's Encrypt)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Root YE (ISRG)",
+       "key": "ECDSA P-384",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "ISRG Root X2 (Internet Security Research Group)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "YE2 (Let's Encrypt)",
+     "leaf_expires": "2027-01-10",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "ISRG Root X2 (Internet Security Research Group)"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "gov.uk",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www.gov.uk (Government Digital Service)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign RSA OV SSL CA 2018 (GlobalSign nv-sa)",
+       "key": "RSA-2048",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign",
+       "key": "RSA-2048",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store",
+       "chrome_new_cert_cutoff": "2026-09-30"
+      }
+     ],
+     "issuer": "GlobalSign RSA OV SSL CA 2018 (GlobalSign nv-sa)",
+     "leaf_expires": "2026-12-28",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
+     "notes": [
+      "Chrome (153+) accepts no certificates from GlobalSign logged after 2026-09-30: the next certificate must chain to another root"
+     ],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign"
+     },
+     "checked_at": "2026-12-05T16:55:53Z"
+    },
+    {
+     "host": "canada.ca",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "www1.canada.ca (Shared Services Canada)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+       "key": "RSA-3072",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Entrust OV TLS Issuing RSA CA 2 (Entrust Limited)",
+     "leaf_expires": "2027-02-14",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
+     },
+     "checked_at": "2026-12-05T16:55:54Z"
+    },
+    {
+     "host": "europa.eu",
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
+     "path": [
+      {
+       "name": "europa.eu (European Commission)",
+       "key": "RSA-2048",
+       "role": "leaf",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Atlas R46 OV TLS CA 2026 Q3 (GlobalSign nv-sa)",
+       "key": "RSA-4096",
+       "role": "intermediate",
+       "p256": false,
+       "source": "served"
+      },
+      {
+       "name": "GlobalSign Root R46 (GlobalSign nv-sa)",
+       "key": "RSA-4096",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "GlobalSign Atlas R46 OV TLS CA 2026 Q3 (GlobalSign nv-sa)",
+     "leaf_expires": "2027-02-26",
+     "site_key": "RSA-2048",
+     "site_key_p256": false,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
+     },
+     "checked_at": "2026-12-05T16:55:54Z"
+    }
+   ]
+  }
+ ]
+}

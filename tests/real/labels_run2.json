@@ -1,0 +1,772 @@
+[
+ {
+  "id": "ecf2c0826b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Generates an EC private key and wraps it in paramiko's ECDSAKey (SSH signing key)."
+ },
+ {
+  "id": "1c25225cf0",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Paramiko KEX class name diffie-hellman-group16-sha512 (RFC 3526 4096-bit MODP group)."
+ },
+ {
+  "id": "90f6aa9739",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Returns RSAKey wrapping a freshly generated RSA private key (SSH signing key)."
+ },
+ {
+  "id": "8367c31e6a",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test loads an RSA private key and attempts RSA pubkey auth (with only the SHA-2 variants disabled)."
+ },
+ {
+  "id": "c751535d5c",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test loads an RSA private key for pubkey authentication."
+ },
+ {
+  "id": "eeec22d50e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PEM EC private key; openssl shows a 521-bit (P-521) key."
+ },
+ {
+  "id": "4390caf1a2",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test builds an RSAKey from a key blob and stores it as an ssh-rsa host key."
+ },
+ {
+  "id": "a3e5d02a4c",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test asserts loaded ECDSA key name is ecdsa-sha2-nistp256."
+ },
+ {
+  "id": "2c6aebadcd",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test builds an ECDSAKey from the public bytes of a P-384 key and checks signing ability."
+ },
+ {
+  "id": "0e7e88fce1",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test loads an OpenSSH-format ECDSA P-384 private key."
+ },
+ {
+  "id": "cbb6407784",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "JWK with crv P-256 (or none) mapped to ES256."
+ },
+ {
+  "id": "b50c20686b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "OKP JWK with crv Ed25519 mapped to EdDSA."
+ },
+ {
+  "id": "7e6175290d",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Entry in a list of SSH key prefixes used only to detect and refuse SSH keys as HMAC secrets; no ECDSA use."
+ },
+ {
+  "id": "d7d5bbdc27",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Test sets an invalid crv 'P-256' on an Ed25519 JWK to check it is rejected; no ECDSA exercised."
+ },
+ {
+  "id": "d264ce46cf",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Assertion on error-message text containing 'secp256r1'."
+ },
+ {
+  "id": "096f7433e5",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test encodes a JWS with HS256 (HMAC-SHA256)."
+ },
+ {
+  "id": "6b8dce834e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test encodes a JWS with algorithm HS256."
+ },
+ {
+  "id": "9b12937aa6",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test decodes a JWS allowing HS256."
+ },
+ {
+  "id": "ae9e35b965",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test decodes a JWT with algorithms ['HS256']."
+ },
+ {
+  "id": "866d270d1c",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Test parameter for the SSH-key prefix detector (is_ssh_key); no DSA use."
+ },
+ {
+  "id": "10ede0472b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "HTTP Digest auth defaults to MD5 when no algorithm is given."
+ },
+ {
+  "id": "b0bd593116",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "hashlib.md5 used for Digest auth hashing."
+ },
+ {
+  "id": "2336b72a17",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Self-signed CA certificate with 2048-bit RSA key, sha256WithRSAEncryption."
+ },
+ {
+  "id": "6acdce86cb",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "PKCS#8 private key; openssl shows a 2048-bit RSA key."
+ },
+ {
+  "id": "5ccebfb986",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Client certificate signed with sha256WithRSAEncryption."
+ },
+ {
+  "id": "3f3b85d629",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second cert in client.pem: CA cert with 2048-bit RSA key."
+ },
+ {
+  "id": "ec7fa21470",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "PKCS#8 private key; openssl shows a 2048-bit RSA key."
+ },
+ {
+  "id": "dd1cfa0ec9",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Server certificate signed with sha256WithRSAEncryption."
+ },
+ {
+  "id": "ecbe01edda",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second cert in server.pem: CA cert with 2048-bit RSA key."
+ },
+ {
+  "id": "1342c482a6",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second cert in server.pem signed with sha256WithRSAEncryption."
+ },
+ {
+  "id": "86facb5b87",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "PBKDF2-SHA1 password hasher sets digest = hashlib.sha1."
+ },
+ {
+  "id": "2d3f6be87b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "MD5PasswordHasher algorithm name 'md5'; encode uses hashlib.md5."
+ },
+ {
+  "id": "790c37e0a4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "md5() used to digest names for shortening identifiers."
+ },
+ {
+  "id": "c75c4e9fcd",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "md5 of response content for ETag."
+ },
+ {
+  "id": "f03033f560",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "md5 context for cache key generation."
+ },
+ {
+  "id": "37be36e993",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "md5 of URL for cache header key."
+ },
+ {
+  "id": "746da28078",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "salted_hmac default algorithm set to 'sha1' (HMAC-SHA1)."
+ },
+ {
+  "id": "bbbba289e5",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test computes hashlib.sha1 (among md5/sha256) checksums of artifacts."
+ },
+ {
+  "id": "c50642d702",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test shuffler subclass sets hash_algorithm = 'sha1' and checks the SHA-1 output."
+ },
+ {
+  "id": "1c2c0bc30e",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "PBKDF2 test vector with digest hashlib.sha1."
+ },
+ {
+  "id": "3efb9669a4",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "ES512 signing method: ECDSA with SHA-512 on P-521 (521-bit curve)."
+ },
+ {
+  "id": "100a3246d9",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "ecdsa.Verify verifies a JWT signature."
+ },
+ {
+  "id": "948e07326b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Imports Go crypto/ecdsa for ECDSA key parsing."
+ },
+ {
+  "id": "1ad28b43a4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Ed25519 signing method returns its JWS alg name EdDSA."
+ },
+ {
+  "id": "679eb0021d",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "RS384 RSA signing method definition."
+ },
+ {
+  "id": "4e82892e15",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "RS512 RSA signing method definition."
+ },
+ {
+  "id": "0db393ca21",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "rsa.VerifyPSS verifies an RSA-PSS signature."
+ },
+ {
+  "id": "cea9bf7734",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test case uses PS512 (RSA-PSS) token verification."
+ },
+ {
+  "id": "a28e8a7e5a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PEM EC private key; openssl shows a 384-bit (P-384) key."
+ },
+ {
+  "id": "329186a518",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PEM public key; openssl shows a 2048-bit RSA key."
+ },
+ {
+  "id": "451b10c757",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Real ssh-ed25519 public keys given for verifying Sigsum release proofs."
+ },
+ {
+  "id": "da680c320b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": false,
+  "reason": "ssh-rsa recipient case creating an RSA recipient; age uses RSA-OAEP to wrap file keys, not signatures."
+ },
+ {
+  "id": "a39be5898d",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "curve25519.X25519 computes a shared secret for the ssh-ed25519 recipient."
+ },
+ {
+  "id": "be1bc1d89e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": false,
+  "reason": "Test generates an Ed25519 key pair; age uses Ed25519 SSH keys for encryption (converted to X25519), not signing."
+ },
+ {
+  "id": "3aa2860488",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Test table entry checking that ECDSA SSH keys are reported as unsupported; no ECDSA use."
+ },
+ {
+  "id": "f3397fea4a",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": false,
+  "reason": "ssh-rsa case parses an RSA public key and checks its modulus size; in age RSA keys are for encryption, not signatures."
+ },
+ {
+  "id": "c17179de4e",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": false,
+  "reason": "go.mod requires filippo.io/edwards25519; used only to convert Ed25519 public keys to X25519 for encryption, not for signatures."
+ },
+ {
+  "id": "b2b279b493",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Stanza-type label 'X25519' in a post-quantum classification test table; no X25519 operation."
+ },
+ {
+  "id": "975e263949",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Builds an HPKE DHKEM(P-256) public key for the tag recipient test."
+ },
+ {
+  "id": "f2e192de09",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "curve25519.X25519 derives the public key from an X25519 identity's secret."
+ },
+ {
+  "id": "9713c2fd1c",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Workaround check for a JDK bug when generating X448/X25519 (XDH) private keys used for ECDH-ES."
+ },
+ {
+  "id": "f4410f8f25",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test signs a JWS with SignatureAlgorithm.HS256."
+ },
+ {
+  "id": "37804efda1",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test signs a JWT with SignatureAlgorithm.HS256."
+ },
+ {
+  "id": "5ca9407a89",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Test builds an EC P-256 JWK with invalid coordinates to exercise P-256 point-on-curve validation."
+ },
+ {
+  "id": "4db5e546cc",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Generates an ES256 (P-256 ECDSA) key pair."
+ },
+ {
+  "id": "d23f88591a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "RFC 7517 example EC public JWK on P-256 parsed by the test."
+ },
+ {
+  "id": "896cdebf90",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "RFC 7520 RSA JWK with alg RSA-OAEP (key encryption)."
+ },
+ {
+  "id": "1f905a8287",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "RFC 8037 test builds an X448 ephemeral OKP JWK for ECDH-ES."
+ },
+ {
+  "id": "e277b1182a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "PEM public key; openssl shows a 256-bit (P-256) EC key, the ES256 test key."
+ },
+ {
+  "id": "5e38158f91",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Certificate with a 3072-bit RSA key (RS384 test cert)."
+ },
+ {
+  "id": "6703542ddc",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Validation branch for rsa-pss keys used for PS algorithms."
+ },
+ {
+  "id": "328c8fd506",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test signs a JWT with RS256 using an RSA key."
+ },
+ {
+  "id": "09ee887da8",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Test generates a 2048-bit RSA key pair (to check it is refused as an HS256 secret)."
+ },
+ {
+  "id": "f9ad530457",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test verifies a token with HS256."
+ },
+ {
+  "id": "4500e7df72",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test verifies a token with HS256."
+ },
+ {
+  "id": "cd7a3f9ce8",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Verify options allow HS256."
+ },
+ {
+  "id": "437ad41e7f",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Verify options allow RS256."
+ },
+ {
+  "id": "05fa81c123",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test verifies a token with algorithm HS256."
+ },
+ {
+  "id": "6fb644fe2a",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test signs with algorithm RS256 using an RSA key."
+ },
+ {
+  "id": "1e4737576b",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "List of public-key JWS algs RS256/RS384/RS512."
+ },
+ {
+  "id": "2c09eea670",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Registers the DES-CBC cipher."
+ },
+ {
+  "id": "dc958c205e",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "RSA-OAEP decryption scheme selection in RSA private-key decrypt."
+ },
+ {
+  "id": "4bb186c250",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "PuTTY key export of an RSA key labelled ssh-rsa."
+ },
+ {
+  "id": "d4b6c5798e",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "OpenSSH public key export of an RSA key (type ssh-rsa)."
+ },
+ {
+  "id": "15e9e657de",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "md5WithRSAEncryption certificate signature uses an MD5 digest."
+ },
+ {
+  "id": "85c279b50c",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Generates a 1024-bit RSA key pair for a PoC test."
+ },
+ {
+  "id": "113f95ad8a",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Generates a 1024-bit RSA key pair for a PKCS#12 test."
+ },
+ {
+  "id": "07757ca772",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Test list of private-key encryption algorithms includes aes256."
+ },
+ {
+  "id": "49379083d3",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Generates a 512-bit RSA key pair for a TLS test cert."
+ },
+ {
+  "id": "001ce1c6dd",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Test asserts certificate siginfo algorithm is RSASSA-PSS."
+ },
+ {
+  "id": "41e93c75b1",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Parses alg name PS512 (RSA-PSS) into Algorithm::PS512."
+ },
+ {
+  "id": "f5a66faea3",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Loads an RSA key pair from DER to extract n and e for JWT keys."
+ },
+ {
+  "id": "12b232b6a7",
+  "verdict": "wrong",
+  "param_ok": null,
+  "role_ok": null,
+  "reason": "Line 1 is a module doc comment describing the RSA implementation, not code."
+ },
+ {
+  "id": "988f5b1ce9",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "JWK key-algorithm enum entry RSA-OAEP-256 (key encryption)."
+ },
+ {
+  "id": "55e0d4ed97",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Expected ES256 JWK with crv P-256 in an ECDSA test."
+ },
+ {
+  "id": "a393e3440c",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PKCS#8 EC private key; openssl shows a 256-bit (P-256) key."
+ },
+ {
+  "id": "b1bd284aae",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "PEM public key; openssl shows an Ed25519 key."
+ },
+ {
+  "id": "1c500a30a0",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Go Daddy intermediate certificate with a 2048-bit RSA key, sha1WithRSAEncryption."
+ },
+ {
+  "id": "c46c03f5c3",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Second certificate is signed with sha1WithRSAEncryption."
+ },
+ {
+  "id": "3e381d7990",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "Self-signed certificate with a 2048-bit RSA key."
+ },
+ {
+  "id": "6d0fe361f7",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "PEM RSA private key; openssl shows 1024 bits."
+ },
+ {
+  "id": "00488d843e",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "KEX table entry ecdh-sha2-nistp384."
+ },
+ {
+  "id": "f139a21a3b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "KEX table entry diffie-hellman-group14-sha256 (2048-bit MODP)."
+ },
+ {
+  "id": "6fb057e01b",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "KEX table entry diffie-hellman-group1-sha1 (1024-bit Oakley group 2), compile-time option."
+ },
+ {
+  "id": "dc05ae5f5c",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": true,
+  "reason": "dropbearkey accepts 'ed25519' key type for generation."
+ },
+ {
+  "id": "e255327161",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Curve descriptor for nistp384."
+ },
+ {
+  "id": "4f1e18a330",
+  "verdict": "right",
+  "param_ok": true,
+  "role_ok": null,
+  "reason": "Curve descriptor for nistp521."
+ },
+ {
+  "id": "2681e868b4",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Key import writes ssh-dss blob for DSA keys."
+ },
+ {
+  "id": "2d3893ff72",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "ML-KEM NTT zetas (Montgomery form) table in libcrux ML-KEM-768."
+ },
+ {
+  "id": "88aa000c55",
+  "verdict": "right",
+  "param_ok": null,
+  "role_ok": true,
+  "reason": "Sign key name table entry ssh-rsa."
+ }
+]

@@ -1,0 +1,1382 @@
+{
+ "when": "2026-12-03T19:47:26+00:00",
+ "rows": [
+  {
+   "kind": "tls",
+   "target": "cloudflare.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "pq.cloudflareresearch.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "google.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": true,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": true,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "github.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "microsoft.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": true,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": false,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096",
+     "RSA-4096"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": true,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": false,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096",
+     "RSA-4096"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "wikipedia.org",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "mozilla.org",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "apple.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "amazon.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": true
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": false,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": true
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "letsencrypt.org",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "nasa.gov",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "example.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "EC-P-256",
+     "EC-P-384",
+     "EC-P-384"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "facebook.com",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": false,
+     "x448": false
+    },
+    "certs": [
+     "EC-P-256",
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "tls",
+   "target": "openssl.org",
+   "ours": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096"
+    ],
+    "error": null
+   },
+   "ref": {
+    "groups": {
+     "X25519MLKEM768": true,
+     "SecP256r1MLKEM768": false,
+     "SecP384r1MLKEM1024": false,
+     "MLKEM768": false,
+     "MLKEM1024": false,
+     "x25519": true,
+     "secp256r1": true,
+     "secp384r1": true,
+     "x448": false
+    },
+    "certs": [
+     "RSA-2048",
+     "RSA-2048",
+     "RSA-4096"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "github.com",
+   "ours": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group-exchange-sha256",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-ed25519",
+     "ecdsa-sha2-nistp256",
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-3072"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group-exchange-sha256",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-ed25519",
+     "ecdsa-sha2-nistp256",
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-3072"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "gitlab.com",
+   "ours": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group14-sha1",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-dss",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519",
+     "rsa-sha2-256",
+     "rsa-sha2-512",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group14-sha1",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-dss",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519",
+     "rsa-sha2-256",
+     "rsa-sha2-512",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "bitbucket.org",
+   "ours": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group14-sha1",
+     "diffie-hellman-group1-sha1",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-ed25519",
+     "ecdsa-sha2-nistp256",
+     "rsa-sha2-256",
+     "rsa-sha2-512",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-3072"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group14-sha1",
+     "diffie-hellman-group1-sha1",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "ssh-ed25519",
+     "ecdsa-sha2-nistp256",
+     "rsa-sha2-256",
+     "rsa-sha2-512",
+     "ssh-rsa"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-3072"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "ssh.dev.azure.com",
+   "ours": {
+    "kex": [
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group16-sha512",
+     "diffie-hellman-group-exchange-sha256",
+     "diffie-hellman-group18-sha512",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256"
+    ],
+    "host_keys": [
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "diffie-hellman-group14-sha256",
+     "diffie-hellman-group16-sha512",
+     "diffie-hellman-group-exchange-sha256",
+     "diffie-hellman-group18-sha512",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256"
+    ],
+    "host_keys": [
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "git.sr.ht",
+   "ours": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "ext-info-s",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "ext-info-s",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "ssh",
+   "target": "codeberg.org",
+   "ours": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "ext-info-s",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "kex": [
+     "mlkem768x25519-sha256",
+     "sntrup761x25519-sha512",
+     "sntrup761x25519-sha512@openssh.com",
+     "curve25519-sha256",
+     "curve25519-sha256@libssh.org",
+     "ecdh-sha2-nistp256",
+     "ecdh-sha2-nistp384",
+     "ecdh-sha2-nistp521",
+     "ext-info-s",
+     "kex-strict-s-v00@openssh.com"
+    ],
+    "hostkey_algs": [
+     "rsa-sha2-512",
+     "rsa-sha2-256",
+     "ecdsa-sha2-nistp256",
+     "ssh-ed25519"
+    ],
+    "host_keys": [
+     "EC-P-256",
+     "Ed25519",
+     "RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "accounts.google.com",
+   "ours": {
+    "jwks_uri": "https://www.googleapis.com/oauth2/v3/certs",
+    "keys": [
+     "943a3a5d7d919625a454e489b75c29adab57acba|RSA-2048",
+     "9e7b714e8bfb4ef03bac2570eb322bfb7d686ee9|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://www.googleapis.com/oauth2/v3/certs",
+    "keys": [
+     "943a3a5d7d919625a454e489b75c29adab57acba|RSA-2048",
+     "9e7b714e8bfb4ef03bac2570eb322bfb7d686ee9|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "https://login.microsoftonline.com/common/v2.0",
+   "ours": {
+    "jwks_uri": "https://login.microsoftonline.com/common/discovery/v2.0/keys",
+    "keys": [
+     "OnajO4j25jF_mMcNhZW42zC7TdA|RSA-2048",
+     "R5qOXefkAgOfTi4DSCdfDz_EU0U|RSA-2048",
+     "UloAReFhxlC3GvdvIns6r6l44mU|RSA-2048",
+     "Xqtg30yHerhLh5UO88-4NMblzWA|RSA-2048",
+     "ryBx-65jNoxH4FQH_6zarNjaNf4|RSA-2048",
+     "wCGk6u8EOXJ9aZ8XRr3i-Np4Xok|RSA-2048",
+     "xH9DJH3N086Ags8JL6IQzeQh1p8|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://login.microsoftonline.com/common/discovery/v2.0/keys",
+    "keys": [
+     "OnajO4j25jF_mMcNhZW42zC7TdA|RSA-2048",
+     "R5qOXefkAgOfTi4DSCdfDz_EU0U|RSA-2048",
+     "UloAReFhxlC3GvdvIns6r6l44mU|RSA-2048",
+     "Xqtg30yHerhLh5UO88-4NMblzWA|RSA-2048",
+     "e1ApdTPqxaLoJi3AWK4InqBnqV4|RSA-2048",
+     "ryBx-65jNoxH4FQH_6zarNjaNf4|RSA-2048",
+     "wCGk6u8EOXJ9aZ8XRr3i-Np4Xok|RSA-2048",
+     "xH9DJH3N086Ags8JL6IQzeQh1p8|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "appleid.apple.com",
+   "ours": {
+    "jwks_uri": "https://appleid.apple.com/auth/keys",
+    "keys": [
+     "8nTlO3M2Bk|RSA-2048",
+     "GNCf4J83Oh|RSA-2048",
+     "nP41CGTvOz|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://appleid.apple.com/auth/keys",
+    "keys": [
+     "8nTlO3M2Bk|RSA-2048",
+     "GNCf4J83Oh|RSA-2048",
+     "nP41CGTvOz|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "https://token.actions.githubusercontent.com",
+   "ours": {
+    "jwks_uri": "https://token.actions.githubusercontent.com/.well-known/jwks",
+    "keys": [
+     "38826b17-6a30-5f9b-b169-8beb8202f723|RSA-2048",
+     "38E9B30B3A023A1B72309921A69A42FCC496C42C|RSA-2048",
+     "4F3E9AD8C9A6F5EB3173006F4FA630E28F43DCE9|RSA-2048",
+     "cc413527-173f-5a05-976e-9c52b1d7b431|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://token.actions.githubusercontent.com/.well-known/jwks",
+    "keys": [
+     "38826b17-6a30-5f9b-b169-8beb8202f723|RSA-2048",
+     "38E9B30B3A023A1B72309921A69A42FCC496C42C|RSA-2048",
+     "4F3E9AD8C9A6F5EB3173006F4FA630E28F43DCE9|RSA-2048",
+     "cc413527-173f-5a05-976e-9c52b1d7b431|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "gitlab.com",
+   "ours": {
+    "jwks_uri": "https://gitlab.com/oauth/discovery/keys",
+    "keys": [
+     "4i3sFE7sxqNPOT7FdvcGA1ZVGGI_r-tsDXnEuYT4ZqE|RSA-2048",
+     "i3ZOa_TGMII4F39SBmXwxMok3WTPSU7kgacm4RIceio|RSA-2048",
+     "kewiQq9jiC84CvSsJYOB-N6A8WFLSV20Mb-y7IlWDSQ|RSA-4096"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://gitlab.com/oauth/discovery/keys",
+    "keys": [
+     "4i3sFE7sxqNPOT7FdvcGA1ZVGGI_r-tsDXnEuYT4ZqE|RSA-2048",
+     "i3ZOa_TGMII4F39SBmXwxMok3WTPSU7kgacm4RIceio|RSA-2048",
+     "kewiQq9jiC84CvSsJYOB-N6A8WFLSV20Mb-y7IlWDSQ|RSA-4096"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "login.salesforce.com",
+   "ours": {
+    "jwks_uri": "https://login.salesforce.com/id/keys",
+    "keys": [
+     "262|RSA-4096",
+     "264|RSA-4096",
+     "266|RSA-4096"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://login.salesforce.com/id/keys",
+    "keys": [
+     "262|RSA-4096",
+     "264|RSA-4096",
+     "266|RSA-4096"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "slack.com",
+   "ours": {
+    "jwks_uri": "https://slack.com/openid/connect/keys",
+    "keys": [
+     "mB2MAyKSn555isd0EbdhKx6nkyAi9xLq8rvCEb_nOyY|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://slack.com/openid/connect/keys",
+    "keys": [
+     "mB2MAyKSn555isd0EbdhKx6nkyAi9xLq8rvCEb_nOyY|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "jwks",
+   "target": "https://www.facebook.com",
+   "ours": {
+    "jwks_uri": "https://www.facebook.com/.well-known/oauth/openid/jwks/",
+    "keys": [
+     "7818b1ddd98093a35704a8a132752f262fbdf3bd|RSA-2048",
+     "a6ea9a793202ca71cf3be2e78b76956fa6577ef7|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "jwks_uri": "https://www.facebook.com/.well-known/oauth/openid/jwks/",
+    "keys": [
+     "7818b1ddd98093a35704a8a132752f262fbdf3bd|RSA-2048",
+     "a6ea9a793202ca71cf3be2e78b76956fa6577ef7|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": ".",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "se",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-2048"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-2048"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "gov",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "cloudflare.com",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "isc.org",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "nic.cz",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "nasa.gov",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "example.com",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "ietf.org",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "debian.org",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "KSK|8|RSA-2048",
+     "ZSK|13|P-256",
+     "ZSK|8|RSA-1536"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "KSK|8|RSA-2048",
+     "ZSK|13|P-256",
+     "ZSK|8|RSA-1536"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "nlnetlabs.nl",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "verisign.com",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|8|RSA-2048",
+     "ZSK|8|RSA-1024"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "internetsociety.org",
+   "ours": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   },
+   "ref": {
+    "signed": true,
+    "keys": [
+     "KSK|13|P-256",
+     "ZSK|13|P-256"
+    ],
+    "error": null
+   }
+  },
+  {
+   "kind": "dnssec",
+   "target": "google.com",
+   "ours": {
+    "signed": false,
+    "keys": [],
+    "error": null
+   },
+   "ref": {
+    "signed": false,
+    "keys": [],
+    "error": null
+   }
+  }
+ ]
+}

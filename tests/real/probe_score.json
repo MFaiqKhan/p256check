@@ -1,0 +1,49 @@
+{
+ "when": "2026-12-03T19:47:26+00:00",
+ "by_kind": {
+  "tls": {
+   "endpoints": 14,
+   "endpoints_agree": 14,
+   "facts": 167,
+   "facts_agree": 167
+  },
+  "ssh": {
+   "endpoints": 6,
+   "endpoints_agree": 6,
+   "facts": 96,
+   "facts_agree": 96
+  },
+  "jwks": {
+   "endpoints": 8,
+   "endpoints_agree": 7,
+   "facts": 34,
+   "facts_agree": 33
+  },
+  "dnssec": {
+   "endpoints": 14,
+   "endpoints_agree": 14,
+   "facts": 42,
+   "facts_agree": 42
+  }
+ },
+ "disagreements": [
+  {
+   "kind": "jwks",
+   "target": "https://login.microsoftonline.com/common/v2.0",
+   "facts": [
+    {
+     "fact": "key e1ApdTPqxaLoJi3AWK4InqBnqV4|RSA-2048",
+     "p256check": false,
+     "reference": true
+    }
+   ]
+  }
+ ],
+ "not_compared": [],
+ "total": {
+  "facts": 339,
+  "facts_agree": 338,
+  "endpoints": 42,
+  "endpoints_agree": 41
+ }
+}

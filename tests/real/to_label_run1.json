@@ -1,0 +1,1542 @@
+[
+ {
+  "id": "9c4735c47d",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "paramiko/ed25519key.py",
+  "line": 30,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "      24 | from paramiko.message import Message\n      25 | from paramiko.pkey import OPENSSH_AUTH_MAGIC, PKey, _unpad_openssh\n      26 | from paramiko.ssh_exception import PasswordRequiredException, SSHException\n      27 | from paramiko.util import b\n      28 | \n      29 | \n>>    30 | class Ed25519Key(PKey):\n      31 |     \"\"\"\n      32 |     Representation of an `Ed25519 <https://ed25519.cr.yp.to/>`_ key.\n      33 | \n      34 |     .. note::\n      35 |         Ed25519 key support was added to OpenSSH in version 6.5.\n      36 | "
+ },
+ {
+  "id": "7b4461bc45",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "paramiko/ed25519key.py",
+  "line": 150,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "     144 |                 raise SSHException(\"Invalid key\")\n     145 |             # A copy of the public key, again, ignore.\n     146 |             public = message.get_binary()\n     147 |             key_data = message.get_binary()\n     148 |             # The second half of the key data is yet another copy of the public\n     149 |             # key...\n>>   150 |             signing_key = nacl.signing.SigningKey(key_data[:32])\n     151 |             # Verify that all the public keys are the same...\n     152 |             assert (\n     153 |                 signing_key.verify_key.encode()\n     154 |                 == public\n     155 |                 == public_keys[i]\n     156 |                 == key_data[32:]"
+ },
+ {
+  "id": "cb48ed0a26",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "paramiko/pkey.py",
+  "line": 140,
+  "layer": "source",
+  "claim": {
+   "algorithm": "3DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "     134 |         \"AES-256-CBC\": {\n     135 |             \"cipher\": algorithms.AES,\n     136 |             \"keysize\": 32,\n     137 |             \"blocksize\": 16,\n     138 |             \"mode\": modes.CBC,\n     139 |         },\n>>   140 |         \"DES-EDE3-CBC\": {\n     141 |             \"cipher\": TripleDES,\n     142 |             \"keysize\": 24,\n     143 |             \"blocksize\": 8,\n     144 |             \"mode\": modes.CBC,\n     145 |         },\n     146 |     }"
+ },
+ {
+  "id": "daa816143b",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "paramiko/transport.py",
+  "line": 217,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDH",
+   "parameter": "P-384",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     211 |         \"ecdsa-sha2-nistp521\",\n     212 |         \"rsa-sha2-512\",\n     213 |         \"rsa-sha2-256\",\n     214 |     )\n     215 |     _preferred_kex = (\n     216 |         \"ecdh-sha2-nistp256\",\n>>   217 |         \"ecdh-sha2-nistp384\",\n     218 |         \"ecdh-sha2-nistp521\",\n     219 |         \"diffie-hellman-group16-sha512\",\n     220 |         \"diffie-hellman-group-exchange-sha256\",\n     221 |         \"diffie-hellman-group14-sha256\",\n     222 |     )\n     223 |     if KexCurve25519.is_available():"
+ },
+ {
+  "id": "8e669658c4",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/pkey.py",
+  "line": 221,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     215 |                 name = \"it me\"\n     216 | \n     217 |             assert MyKey.identifiers() == [\"it me\"]\n     218 | \n     219 |         def rsa_is_all_combos_of_cert_and_sha_type(self):\n     220 |             assert RSAKey.identifiers() == [\n>>   221 |                 \"rsa-sha2-256\",\n     222 |                 \"rsa-sha2-256-cert-v01@openssh.com\",\n     223 |                 \"rsa-sha2-512\",\n     224 |                 \"rsa-sha2-512-cert-v01@openssh.com\",\n     225 |                 # Still required for identifying keys-not-algorithms! But now\n     226 |                 # they come last.\n     227 |                 \"ssh-rsa\","
+ },
+ {
+  "id": "c2e0b14979",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/test_client.py",
+  "line": 289,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "     283 |         for attempt, accept in (\n     284 |             (\n     285 |                 [\"rsa\", \"ed25519\"],\n     286 |                 [\"ed25519\"],\n     287 |             ),  # Original test #3 (but s/DSA/Ed25519/)\n     288 |             (\n>>   289 |                 [\"ed25519\", \"rsa\"],\n     290 |                 [\"ed25519\"],\n     291 |             ),  # Ordering matters sometimes, sadly\n     292 |             (\n     293 |                 [\"ed25519\", \"rsa\", \"ecdsa-256\"],\n     294 |                 [\"ed25519\"],\n     295 |             ),  # Try ECDSA but fail"
+ },
+ {
+  "id": "e05161eed4",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/test_pkey.py",
+  "line": 202,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     196 |         assert msg.get_binary() == expected\n     197 |         msg.rewind()\n     198 |         pub = RSAKey(data=key.asbytes())\n     199 |         self.assertTrue(pub.verify_ssh_sig(b\"ice weasels\", msg))\n     200 | \n     201 |     def test_sign_and_verify_rsa_sha2_512(self):\n>>   202 |         self._sign_and_verify_rsa(\"rsa-sha2-512\", SIGNED_RSA_512)\n     203 | \n     204 |     def test_sign_and_verify_rsa_sha2_256(self):\n     205 |         self._sign_and_verify_rsa(\"rsa-sha2-256\", SIGNED_RSA_256)\n     206 | \n     207 |     def test_generate_rsa(self):\n     208 |         key = RSAKey.generate(4096)"
+ },
+ {
+  "id": "cea3209a1a",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/test_pkey.py",
+  "line": 499,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "     493 |         )\n     494 | \n     495 |     def test_ed25519_compare(self):\n     496 |         # verify that the private & public keys compare equal\n     497 |         key = Ed25519Key.from_private_key_file(_support(\"ed25519.key\"))\n     498 |         self.assertEqual(key, key)\n>>   499 |         pub = Ed25519Key(data=key.asbytes())\n     500 |         self.assertTrue(key.can_sign())\n     501 |         self.assertTrue(not pub.can_sign())\n     502 |         self.assertEqual(key, pub)\n     503 | \n     504 |     # No point testing on systems that never exhibited the bug originally\n     505 |     @pytest.mark.skipif("
+ },
+ {
+  "id": "4e339651ec",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/test_transport.py",
+  "line": 184,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     178 |         \"\"\"\n     179 |         verify that we can establish an ssh link with ourselves across the\n     180 |         loopback sockets.  this is hardly \"simple\" but it's simpler than the\n     181 |         later tests. :)\n     182 |         \"\"\"\n     183 |         host_key = RSAKey.from_private_key_file(_support(\"rsa.key\"))\n>>   184 |         public_host_key = RSAKey(data=host_key.asbytes())\n     185 |         self.ts.add_server_key(host_key)\n     186 |         event = threading.Event()\n     187 |         server = NullServer()\n     188 |         self.assertTrue(not event.is_set())\n     189 |         self.assertEqual(None, self.tc.get_username())\n     190 |         self.assertEqual(None, self.ts.get_username())"
+ },
+ {
+  "id": "270dc6df44",
+  "project": "paramiko",
+  "language": "Python",
+  "path": "tests/test_transport.py",
+  "line": 1132,
+  "layer": "source",
+  "claim": {
+   "algorithm": "DH",
+   "parameter": "2048",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "    1126 |         t = Transport(\n    1127 |             sock=Mock(),\n    1128 |             disabled_algorithms={\n    1129 |                 \"ciphers\": [\"aes128-cbc\"],\n    1130 |                 \"macs\": [\"hmac-md5\"],\n    1131 |                 \"keys\": [\"rsa-sha2-256\"],\n>>  1132 |                 \"kex\": [\"diffie-hellman-group14-sha256\"],\n    1133 |                 \"compression\": [\"zlib\"],\n    1134 |             },\n    1135 |         )\n    1136 |         # Enable compression cuz otherwise disabling one option for it makes no\n    1137 |         # sense...\n    1138 |         t.use_compression(True)"
+ },
+ {
+  "id": "2343e4cc08",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "jwt/api_jwk.py",
+  "line": 49,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-521",
+   "used_for": "signature"
+  },
+  "snippet": "      43 |             if kty == \"EC\":\n      44 |                 if crv == \"P-256\" or not crv:\n      45 |                     algorithm = \"ES256\"\n      46 |                 elif crv == \"P-384\":\n      47 |                     algorithm = \"ES384\"\n      48 |                 elif crv == \"P-521\":\n>>    49 |                     algorithm = \"ES512\"\n      50 |                 elif crv == \"secp256k1\":\n      51 |                     algorithm = \"ES256K\"\n      52 |                 else:\n      53 |                     raise InvalidKeyError(f\"Unsupported crv: {crv}\")\n      54 |             elif kty == \"RSA\":\n      55 |                 algorithm = \"RS256\""
+ },
+ {
+  "id": "49efbef1fb",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "jwt/utils.py",
+  "line": 139,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": "     133 | \n     134 | # Based on https://github.com/pyca/cryptography/blob/bcb70852d577b3f490f015378c75cba74986297b/src/cryptography/hazmat/primitives/serialization/ssh.py#L40-L46\n     135 | _SSH_KEY_FORMATS = (\n     136 |     b\"ssh-ed25519\",\n     137 |     b\"ssh-rsa\",\n     138 |     b\"ssh-dss\",\n>>   139 |     b\"ecdsa-sha2-nistp256\",\n     140 |     b\"ecdsa-sha2-nistp384\",\n     141 |     b\"ecdsa-sha2-nistp521\",\n     142 | )\n     143 | \n     144 | \n     145 | def is_ssh_key(key: bytes) -> bool:"
+ },
+ {
+  "id": "e10210031d",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/keys/testkey_ec.priv",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "ECC",
+   "parameter": "P-256",
+   "used_for": null
+  },
+  "snippet": ">>     1 | -----BEGIN PRIVATE KEY-----\n       2 | MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg2nninfu2jMHDwAbn\n       3 | 9oERUhRADS6duQaJEadybLaa0YShRANCAAQfMBxRZKUYEdy5/fLdGI2tYj6kTr50\n       4 | PZPt8jOD23rAR7dhtNpG1ojqopmH0AH5wEXadgk8nLCT4cAPK59Qp9Ek\n       5 | -----END PRIVATE KEY-----\n       6 | "
+ },
+ {
+  "id": "22a158de06",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/keys/testkey_ec.pub",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN PUBLIC KEY-----\n       2 | MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHzAcUWSlGBHcuf3y3RiNrWI+pE6+\n       3 | dD2T7fIzg9t6wEe3YbTaRtaI6qKZh9AB+cBF2nYJPJywk+HADyufUKfRJA==\n       4 | -----END PUBLIC KEY-----\n       5 | "
+ },
+ {
+  "id": "9c2cfc2a96",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jws.py",
+  "line": 827,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     821 |         jws = PyJWS()\n     822 |         jws_algorithms = jws.get_algorithms()\n     823 | \n     824 |         if has_crypto:\n     825 |             assert \"RS256\" in jws_algorithms\n     826 |             assert \"RS384\" in jws_algorithms\n>>   827 |             assert \"RS512\" in jws_algorithms\n     828 |             assert \"PS256\" in jws_algorithms\n     829 |             assert \"PS384\" in jws_algorithms\n     830 |             assert \"PS512\" in jws_algorithms\n     831 | \n     832 |         else:\n     833 |             assert \"RS256\" not in jws_algorithms"
+ },
+ {
+  "id": "0d233f7e3f",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jws.py",
+  "line": 844,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "secp256k1",
+   "used_for": "signature"
+  },
+  "snippet": "     838 |             assert \"PS512\" not in jws_algorithms\n     839 | \n     840 |     @pytest.mark.parametrize(\n     841 |         \"algo,priv_key_file,pub_key_file\",\n     842 |         [\n     843 |             (\"ES256\", \"jwk_ec_key_P-256.json\", \"jwk_ec_pub_P-256.json\"),\n>>   844 |             (\"ES256K\", \"jwk_ec_key_secp256k1.json\", \"jwk_ec_pub_secp256k1.json\"),\n     845 |             (\"ES384\", \"jwk_ec_key_P-384.json\", \"jwk_ec_pub_P-384.json\"),\n     846 |             (\"ES512\", \"jwk_ec_key_P-521.json\", \"jwk_ec_pub_P-521.json\"),\n     847 |         ],\n     848 |     )\n     849 |     @crypto_required\n     850 |     def test_encode_decode_ecdsa_related_algorithms("
+ },
+ {
+  "id": "0e593e0bd9",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jws.py",
+  "line": 1035,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "    1029 |         jws_message = jws.encode(payload, secret, algorithm=\"HS256\")\n    1030 | \n    1031 |         with pytest.raises(DecodeError, match=\"detached_payload.*b64.*false\"):\n    1032 |             jws.decode(\n    1033 |                 jws_message,\n    1034 |                 secret,\n>>  1035 |                 algorithms=[\"HS256\"],\n    1036 |                 detached_payload=b\"different payload\",\n    1037 |             )\n    1038 | \n    1039 |     def test_encode_detached_content_with_b64_header(\n    1040 |         self, jws: PyJWS, payload: bytes\n    1041 |     ) -> None:"
+ },
+ {
+  "id": "83cd7503a1",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jwt.py",
+  "line": 641,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     635 | \n     636 |     def test_raise_exception_token_without_audience(self, jwt: PyJWT) -> None:\n     637 |         payload = {\"some\": \"payload\"}\n     638 |         token = jwt.encode(payload, \"secret\")\n     639 | \n     640 |         with pytest.raises(MissingRequiredClaimError) as exc:\n>>   641 |             jwt.decode(token, \"secret\", audience=\"urn:me\", algorithms=[\"HS256\"])\n     642 | \n     643 |         assert exc.value.claim == \"aud\"\n     644 | \n     645 |     def test_raise_exception_token_with_aud_none_and_without_audience(\n     646 |         self, jwt: PyJWT\n     647 |     ) -> None:"
+ },
+ {
+  "id": "0f515160d5",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jwt.py",
+  "line": 816,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     810 |                 assert isinstance(o, Decimal)\n     811 |                 return \"it worked\"\n     812 | \n     813 |         data = {\"some_decimal\": Decimal(\"2.2\")}\n     814 | \n     815 |         with pytest.raises(TypeError):\n>>   816 |             jwt.encode(data, \"secret\", algorithm=\"HS256\")\n     817 | \n     818 |         token = jwt.encode(data, \"secret\", json_encoder=CustomJSONEncoder)\n     819 |         payload = jwt.decode(token, \"secret\", algorithms=[\"HS256\"])\n     820 | \n     821 |         assert payload == {\"some_decimal\": \"it worked\"}\n     822 | "
+ },
+ {
+  "id": "d8901c93f6",
+  "project": "pyjwt",
+  "language": "Python",
+  "path": "tests/test_api_jwt.py",
+  "line": 1110,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "    1104 | \n    1105 |     def test_encode_decode_with_valid_jti_claim(self, jwt: PyJWT) -> None:\n    1106 |         payload = {\n    1107 |             \"jti\": \"unique-id-456\",\n    1108 |         }\n    1109 |         secret = \"your-256-bit-secret\"\n>>  1110 |         token = jwt.encode(payload, secret, algorithm=\"HS256\")\n    1111 |         decoded = jwt.decode(token, secret, algorithms=[\"HS256\"])\n    1112 | \n    1113 |         assert decoded[\"jti\"] == \"unique-id-456\"\n    1114 | \n    1115 |     def test_decode_missing_jti_when_required_claim(self, jwt: PyJWT) -> None:\n    1116 |         payload = {\"name\": \"Bob\", \"admin\": False}"
+ },
+ {
+  "id": "f79efd510e",
+  "project": "requests",
+  "language": "Python",
+  "path": "src/requests/auth.py",
+  "line": 187,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     181 |             hash_utf8 = md5_utf8\n     182 |         elif _algorithm == \"SHA\":\n     183 | \n     184 |             def sha_utf8(x: str | bytes) -> str:\n     185 |                 if isinstance(x, str):\n     186 |                     x = x.encode(\"utf-8\")\n>>   187 |                 return hashlib.sha1(x, usedforsecurity=False).hexdigest()\n     188 | \n     189 |             hash_utf8 = sha_utf8\n     190 |         elif _algorithm == \"SHA-256\":\n     191 | \n     192 |             def sha256_utf8(x: str | bytes) -> str:\n     193 |                 if isinstance(x, str):"
+ },
+ {
+  "id": "84981acf5b",
+  "project": "requests",
+  "language": "Python",
+  "path": "src/requests/auth.py",
+  "line": 237,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     231 |         ncvalue = f\"{self._thread_local.nonce_count:08x}\"\n     232 |         s = str(self._thread_local.nonce_count).encode(\"utf-8\")\n     233 |         s += nonce.encode(\"utf-8\")\n     234 |         s += time.ctime().encode(\"utf-8\")\n     235 |         s += os.urandom(8)\n     236 | \n>>   237 |         cnonce = hashlib.sha1(s, usedforsecurity=False).hexdigest()[:16]\n     238 |         if _algorithm == \"MD5-SESS\":\n     239 |             HA1 = hash_utf8(f\"{HA1}:{nonce}:{cnonce}\")  # type: ignore[reportConstantRedefinition]  # RFC 2617 terminology\n     240 | \n     241 |         if not qop:\n     242 |             respdig = KD(HA1, f\"{nonce}:{HA2}\")\n     243 |         elif qop == \"auth\" or \"auth\" in qop.split(\",\"):"
+ },
+ {
+  "id": "2cc1b53e53",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/ca/ca-private.key",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": ">>     1 | -----BEGIN PRIVATE KEY-----\n       2 | MIIEuwIBADANBgkqhkiG9w0BAQEFAASCBKUwggShAgEAAoIBAQCfZUh82dF/r9GW\n       3 | 89IN2vqOiMMuikIAO3SEI3+uSGCdWT13C+NnrFJ7XF/D6UGy1mvm8KfhSnapWoAk\n       4 | toyPXSc/GNzJzCwZool7xE+rm/0vbu1XbUcQcqB8nQRLzTChDIGuuD8DHs7bmen1\n       5 | 9sT5kZy0CIqac383cQxR8W1Fs48xEBJfuBBmyl+bz4ugPci96H4DIuAD2QvP2KKg\n       6 | Gqs4yyDPSmf86k9+okOsLMQVwGnHety+TPJawCn2aCXl+rmMTSCH2sUEc81cXaVQ\n       7 | Yxyf6HaqGncCs1O2MzeRbPugEzb5K4ZVM4NYtDMkxrQnZFCALf4XOma1uv5Kh6Qo"
+ },
+ {
+  "id": "845284545b",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/ca/ca.crt",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "sha256WithRSAEncryption",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN CERTIFICATE-----\n       2 | MIIDpDCCAoygAwIBAgIUQt0yyZmppkHKNx4aXRrmD5tvjbswDQYJKoZIhvcNAQEL\n       3 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n       4 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n       5 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMzI5MTM1MTQ1WhcNNDUwMzI0MTM1MTQ1WjBq\n       6 | MQswCQYDVQQGEwJVUzEjMCEGA1UECgwaUHl0aG9uIFNvZnR3YXJlIEZvdW5kYXRp\n       7 | b24xGDAWBgNVBAsMD3B5dGhvbi1yZXF1ZXN0czEcMBoGA1UEAwwTU2VsZi1TaWdu"
+ },
+ {
+  "id": "05591f31ba",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/server/server.pem",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "2048",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN CERTIFICATE-----\n       2 | MIIDpzCCAo+gAwIBAgIUTzbDp+B1umRS0Q7rgefxif9Im4EwDQYJKoZIhvcNAQEL\n       3 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n       4 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n       5 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIyWhcNMjUwMjE3MDAzODIyWjBt\n       6 | MQswCQYDVQQGEwJVUzELMAkGA1UECAwCREUxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0\n       7 | d2FyZSBGb3VuZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxEjAQBgNV"
+ },
+ {
+  "id": "90736d6562",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/server/server.pem",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "sha256WithRSAEncryption",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN CERTIFICATE-----\n       2 | MIIDpzCCAo+gAwIBAgIUTzbDp+B1umRS0Q7rgefxif9Im4EwDQYJKoZIhvcNAQEL\n       3 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n       4 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n       5 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIyWhcNMjUwMjE3MDAzODIyWjBt\n       6 | MQswCQYDVQQGEwJVUzELMAkGA1UECAwCREUxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0\n       7 | d2FyZSBGb3VuZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxEjAQBgNV"
+ },
+ {
+  "id": "58f6c968b9",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/server/server.pem",
+  "line": 23,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "2048",
+   "used_for": "signature"
+  },
+  "snippet": "      17 | bIa0PAecsArlKs5hXJzB7p/hu5CZdvaCButw1jyWQBySCpeJXn3FmGdTkBvhwBHv\n      18 | y6npmBoy/nbLkIRNRcoLbALlfn/0iGWfmDTRblT7vRNWJmZCZCTA/+ILXJ36ItbF\n      19 | 3JCs3ARF6XWORuZs5Y8cNloOy2brAC/4EHnTfOZBQf8cL8CfHlcNa+nbG1j+wVNO\n      20 | 60e/0v9zTxa2wNzdnLBCW4rqJFJ44aGClxat5tWuypv0snA/0xrqIYWTQGXZPVT6\n      21 | rET47dfVbj1QxmW3sAyuy5PskZA9T7pOhcjR\n      22 | -----END CERTIFICATE-----\n>>    23 | -----BEGIN CERTIFICATE-----\n      24 | MIIDlDCCAnygAwIBAgIUG/CTOPIQbH2BI36TyThUChQyR8wwDQYJKoZIhvcNAQEL\n      25 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n      26 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n      27 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIyWhcNNDUwMjEyMDAzODIyWjBq\n      28 | MQswCQYDVQQGEwJVUzEjMCEGA1UECgwaUHl0aG9uIFNvZnR3YXJlIEZvdW5kYXRp\n      29 | b24xGDAWBgNVBAsMD3B5dGhvbi1yZXF1ZXN0czEcMBoGA1UEAwwTU2VsZi1TaWdu"
+ },
+ {
+  "id": "db40ecc9fe",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/expired/server/server.pem",
+  "line": 23,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "sha256WithRSAEncryption",
+   "used_for": "signature"
+  },
+  "snippet": "      17 | bIa0PAecsArlKs5hXJzB7p/hu5CZdvaCButw1jyWQBySCpeJXn3FmGdTkBvhwBHv\n      18 | y6npmBoy/nbLkIRNRcoLbALlfn/0iGWfmDTRblT7vRNWJmZCZCTA/+ILXJ36ItbF\n      19 | 3JCs3ARF6XWORuZs5Y8cNloOy2brAC/4EHnTfOZBQf8cL8CfHlcNa+nbG1j+wVNO\n      20 | 60e/0v9zTxa2wNzdnLBCW4rqJFJ44aGClxat5tWuypv0snA/0xrqIYWTQGXZPVT6\n      21 | rET47dfVbj1QxmW3sAyuy5PskZA9T7pOhcjR\n      22 | -----END CERTIFICATE-----\n>>    23 | -----BEGIN CERTIFICATE-----\n      24 | MIIDlDCCAnygAwIBAgIUG/CTOPIQbH2BI36TyThUChQyR8wwDQYJKoZIhvcNAQEL\n      25 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n      26 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n      27 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIyWhcNNDUwMjEyMDAzODIyWjBq\n      28 | MQswCQYDVQQGEwJVUzEjMCEGA1UECgwaUHl0aG9uIFNvZnR3YXJlIEZvdW5kYXRp\n      29 | b24xGDAWBgNVBAsMD3B5dGhvbi1yZXF1ZXN0czEcMBoGA1UEAwwTU2VsZi1TaWdu"
+ },
+ {
+  "id": "fb1888d607",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/mtls/client/client.pem",
+  "line": 23,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "sha256WithRSAEncryption",
+   "used_for": "signature"
+  },
+  "snippet": "      17 | gcoUspmhmLlgmRMP88lGINMjTsogUubu2j6WF/WuKxAWWvl/hUgK8NzOwOHvByPB\n      18 | lhO/rSNGdOWGlnaW1TVO4kI8w6c6LwzOCpY8WvOZLW+v7duLhKUdhaJMR9X77Tbt\n      19 | ohHkyYm0gV79izaFRpA6mdYoyHOR4gyWAKaj942doU794fT4gqQacRNifl/kUbWI\n      20 | lilktTLyLnmBJgrxHVBxcGe8kwnPafA1k3Gb1w7mY5BSoGKglKjutTfqR3uTjAQb\n      21 | vskS4SGXmsEIjLrXYWFNHyoC3pCBXWhX6Kc=\n      22 | -----END CERTIFICATE-----\n>>    23 | -----BEGIN CERTIFICATE-----\n      24 | MIIDlDCCAnygAwIBAgIUG/CTOPIQbH2BI36TyThUChQyR8wwDQYJKoZIhvcNAQEL\n      25 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n      26 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n      27 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIyWhcNNDUwMjEyMDAzODIyWjBq\n      28 | MQswCQYDVQQGEwJVUzEjMCEGA1UECgwaUHl0aG9uIFNvZnR3YXJlIEZvdW5kYXRp\n      29 | b24xGDAWBgNVBAsMD3B5dGhvbi1yZXF1ZXN0czEcMBoGA1UEAwwTU2VsZi1TaWdu"
+ },
+ {
+  "id": "8b7a99787b",
+  "project": "requests",
+  "language": "Python",
+  "path": "tests/certs/valid/server/server.pem",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "2048",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN CERTIFICATE-----\n       2 | MIIEEDCCAvigAwIBAgIUTzbDp+B1umRS0Q7rgefxif9Im4MwDQYJKoZIhvcNAQEL\n       3 | BQAwajELMAkGA1UEBhMCVVMxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0d2FyZSBGb3Vu\n       4 | ZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxHDAaBgNVBAMME1NlbGYt\n       5 | U2lnbmVkIFJvb3QgQ0EwHhcNMjUwMjE3MDAzODIzWhcNNDQxMTA0MDAzODIzWjBt\n       6 | MQswCQYDVQQGEwJVUzELMAkGA1UECAwCREUxIzAhBgNVBAoMGlB5dGhvbiBTb2Z0\n       7 | d2FyZSBGb3VuZGF0aW9uMRgwFgYDVQQLDA9weXRob24tcmVxdWVzdHMxEjAQBgNV"
+ },
+ {
+  "id": "4a8dea22b6",
+  "project": "django",
+  "language": "Python",
+  "path": "django/contrib/auth/hashers.py",
+  "line": 665,
+  "layer": "source",
+  "claim": {
+   "algorithm": "MD5",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     659 |     \"\"\"\n     660 | \n     661 |     algorithm = \"md5\"\n     662 | \n     663 |     def encode(self, password, salt):\n     664 |         self._check_encode_args(password, salt)\n>>   665 |         hash = hashlib.md5(force_bytes(salt) + force_bytes(password)).hexdigest()\n     666 |         return \"%s$%s$%s\" % (self.algorithm, force_str(salt), hash)\n     667 | \n     668 |     def decode(self, encoded):\n     669 |         algorithm, salt, hash = encoded.split(\"$\", 2)\n     670 |         assert algorithm == self.algorithm\n     671 |         return {"
+ },
+ {
+  "id": "9bbd8e4f84",
+  "project": "django",
+  "language": "Python",
+  "path": "django/core/signing.py",
+  "line": 111,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     105 |             \"The default argument for algorithm in base64_hmac() will change \"\n     106 |             \"from 'sha1' to 'sha256' in Django 2028. Pass an explicit \"\n     107 |             \"algorithm to silence this warning.\",\n     108 |             category=RemovedInDjango2028Warning,\n     109 |             skip_file_prefixes=django_file_prefixes(),\n     110 |         )\n>>   111 |         algorithm = \"sha1\"\n     112 |     return b64_encode(\n     113 |         salted_hmac(salt, value, key, algorithm=algorithm).digest()\n     114 |     ).decode()\n     115 | \n     116 | \n     117 | def _cookie_signer_key(key):"
+ },
+ {
+  "id": "cb9a995288",
+  "project": "django",
+  "language": "Python",
+  "path": "django/template/loaders/cached.py",
+  "line": 96,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      90 |             if matching:\n      91 |                 skip_prefix = self.generate_hash(matching)\n      92 | \n      93 |         return \"-\".join(s for s in (str(template_name), skip_prefix) if s)\n      94 | \n      95 |     def generate_hash(self, values):\n>>    96 |         return hashlib.sha1(\"|\".join(values).encode()).hexdigest()\n      97 | \n      98 |     def reset(self):\n      99 |         \"Empty the template cache.\"\n     100 |         self.get_template_cache.clear()\n     101 | "
+ },
+ {
+  "id": "280c59f268",
+  "project": "django",
+  "language": "Python",
+  "path": "django/test/runner.py",
+  "line": 650,
+  "layer": "source",
+  "claim": {
+   "algorithm": "MD5",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     644 |     the two sets. For example, if items are removed from an original set, the\n     645 |     shuffled order for the new set will be the shuffled order of the original\n     646 |     set restricted to the smaller set.\n     647 |     \"\"\"\n     648 | \n     649 |     # This doesn't need to be cryptographically strong, so use what's fastest.\n>>   650 |     hash_algorithm = \"md5\"\n     651 | \n     652 |     @classmethod\n     653 |     def _hash_text(cls, text):\n     654 |         h = hashlib.new(cls.hash_algorithm, usedforsecurity=False)\n     655 |         h.update(text.encode(\"utf-8\"))\n     656 |         return h.hexdigest()"
+ },
+ {
+  "id": "ab6ee8c188",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/file_uploads/tests.py",
+  "line": 116,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     110 |                 \"file_field1\": file1,\n     111 |                 \"file_field2\": file2,\n     112 |             }\n     113 | \n     114 |             for key in list(post_data):\n     115 |                 try:\n>>   116 |                     post_data[key + \"_hash\"] = hashlib.sha1(\n     117 |                         post_data[key].read()\n     118 |                     ).hexdigest()\n     119 |                     post_data[key].seek(0)\n     120 |                 except AttributeError:\n     121 |                     post_data[key + \"_hash\"] = hashlib.sha1(\n     122 |                         post_data[key].encode()"
+ },
+ {
+  "id": "1a048da0c7",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/file_uploads/tests.py",
+  "line": 121,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     115 |                 try:\n     116 |                     post_data[key + \"_hash\"] = hashlib.sha1(\n     117 |                         post_data[key].read()\n     118 |                     ).hexdigest()\n     119 |                     post_data[key].seek(0)\n     120 |                 except AttributeError:\n>>   121 |                     post_data[key + \"_hash\"] = hashlib.sha1(\n     122 |                         post_data[key].encode()\n     123 |                     ).hexdigest()\n     124 | \n     125 |             response = self.client.post(\"/verify/\", post_data)\n     126 | \n     127 |             self.assertEqual(response.status_code, 200)"
+ },
+ {
+  "id": "f6dab63c0c",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/file_uploads/views.py",
+  "line": 50,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      44 |         if key.endswith(\"_hash\"):\n      45 |             continue\n      46 |         if key + \"_hash\" not in form_data:\n      47 |             continue\n      48 |         submitted_hash = form_data[key + \"_hash\"]\n      49 |         if isinstance(value, UploadedFile):\n>>    50 |             new_hash = hashlib.sha1(value.read()).hexdigest()\n      51 |         else:\n      52 |             new_hash = hashlib.sha1(value.encode()).hexdigest()\n      53 |         if new_hash != submitted_hash:\n      54 |             return HttpResponseServerError()\n      55 | \n      56 |     # Adding large file to the database should succeed"
+ },
+ {
+  "id": "fd342d76a2",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/file_uploads/views.py",
+  "line": 52,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      46 |         if key + \"_hash\" not in form_data:\n      47 |             continue\n      48 |         submitted_hash = form_data[key + \"_hash\"]\n      49 |         if isinstance(value, UploadedFile):\n      50 |             new_hash = hashlib.sha1(value.read()).hexdigest()\n      51 |         else:\n>>    52 |             new_hash = hashlib.sha1(value.encode()).hexdigest()\n      53 |         if new_hash != submitted_hash:\n      54 |             return HttpResponseServerError()\n      55 | \n      56 |     # Adding large file to the database should succeed\n      57 |     largefile = request.FILES[\"file_field2\"]\n      58 |     obj = FileModel()"
+ },
+ {
+  "id": "956ec9b7be",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/signing/tests.py",
+  "line": 57,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA2",
+   "parameter": "SHA512",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      51 |             \"algorithm to silence this warning.\"\n      52 |         )\n      53 |         with self.assertWarnsMessage(RemovedInDjango2028Warning, msg):\n      54 |             signing.base64_hmac(\"salt\", \"value\", \"key\")\n      55 | \n      56 |     def test_custom_algorithm(self):\n>>    57 |         signer = signing.Signer(key=\"predictable-secret\", algorithm=\"sha512\")\n      58 |         self.assertEqual(\n      59 |             signer.signature(\"hello\"),\n      60 |             \"Usf3uVQOZ9m6uPfVonKR-EBXjPe7bjMbp3_Fq8MfsptgkkM1ojidN0BxYaT5HAEN1\"\n      61 |             \"VzO9_jVu7R-VkqknHYNvw\",\n      62 |         )\n      63 | "
+ },
+ {
+  "id": "292e99483f",
+  "project": "django",
+  "language": "Python",
+  "path": "tests/utils_tests/test_crypto.py",
+  "line": 45,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      39 |                 (\"salt\", \"value\"),\n      40 |                 {\"secret\": \"abcdefg\", \"algorithm\": \"sha1\"},\n      41 |                 \"8bbee04ccddfa24772d1423a0ba43bd0c0e24b76\",\n      42 |             ),\n      43 |             (\n      44 |                 (\"salt\", \"value\"),\n>>    45 |                 {\"secret\": \"x\" * hashlib.sha1().block_size, \"algorithm\": \"sha1\"},\n      46 |                 \"bd3749347b412b1b0a9ea65220e55767ac8e96b0\",\n      47 |             ),\n      48 |             (\n      49 |                 (\"salt\", \"value\"),\n      50 |                 # RemovedInDjango2028Warning: Remove the explicit algorithm to\n      51 |                 # test the new default value."
+ },
+ {
+  "id": "e85d497581",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "ecdsa.go",
+  "line": 40,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-384",
+   "used_for": "signature"
+  },
+  "snippet": "      34 | \tSigningMethodES256 = &SigningMethodECDSA{\"ES256\", crypto.SHA256, 32, 256}\n      35 | \tRegisterSigningMethod(SigningMethodES256.Alg(), func() SigningMethod {\n      36 | \t\treturn SigningMethodES256\n      37 | \t})\n      38 | \n      39 | \t// ES384\n>>    40 | \tSigningMethodES384 = &SigningMethodECDSA{\"ES384\", crypto.SHA384, 48, 384}\n      41 | \tRegisterSigningMethod(SigningMethodES384.Alg(), func() SigningMethod {\n      42 | \t\treturn SigningMethodES384\n      43 | \t})\n      44 | \n      45 | \t// ES512\n      46 | \tSigningMethodES512 = &SigningMethodECDSA{\"ES512\", crypto.SHA512, 66, 521}"
+ },
+ {
+  "id": "ea185c91a4",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "ed25519_test.go",
+  "line": 31,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      25 | \t\ttrue,\n      26 | \t},\n      27 | \t{\n      28 | \t\t\"Basic Ed25519\",\n      29 | \t\tmap[string]string{\"private\": \"test/ed25519-private.pem\", \"public\": \"test/ed25519-public.pem\"},\n      30 | \t\t\"eyJhbGciOiJFRDI1NTE5IiwidHlwIjoiSldUIn0.eyJmb28iOiJiYXoifQ.ESuVzZq1cECrt9Od_gLPVG-_6uRP_8Nq-ajx6CtmlDqRJZqdejro2ilkqaQgSL-siE_3JMTUW7UwAorLaTyFCw\",\n>>    31 | \t\t\"EdDSA\",\n      32 | \t\tmap[string]any{\"foo\": \"bar\"},\n      33 | \t\tfalse,\n      34 | \t},\n      35 | }\n      36 | \n      37 | func TestEd25519Verify(t *testing.T) {"
+ },
+ {
+  "id": "7795c66625",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "parser_test.go",
+  "line": 334,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     328 | \t\t\"valid RSA signing method\",\n     329 | \t\t\"\",\n     330 | \t\tdefaultKeyFunc,\n     331 | \t\tjwt.MapClaims{\"foo\": \"bar\"},\n     332 | \t\ttrue,\n     333 | \t\tnil,\n>>   334 | \t\tjwt.NewParser(jwt.WithValidMethods([]string{\"RS256\", \"HS256\"})),\n     335 | \t\tjwt.SigningMethodRS256,\n     336 | \t},\n     337 | \t{\n     338 | \t\t\"ECDSA signing method not accepted\",\n     339 | \t\t\"\",\n     340 | \t\tecdsaKeyFunc,"
+ },
+ {
+  "id": "a7f9b868b5",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "parser_test.go",
+  "line": 354,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": "     348 | \t\t\"valid ECDSA signing method\",\n     349 | \t\t\"\",\n     350 | \t\tecdsaKeyFunc,\n     351 | \t\tjwt.MapClaims{\"foo\": \"bar\"},\n     352 | \t\ttrue,\n     353 | \t\tnil,\n>>   354 | \t\tjwt.NewParser(jwt.WithValidMethods([]string{\"HS256\", \"ES256\"})),\n     355 | \t\tjwt.SigningMethodES256,\n     356 | \t},\n     357 | \t{\n     358 | \t\t\"JSON Number\",\n     359 | \t\t\"\",\n     360 | \t\tdefaultKeyFunc,"
+ },
+ {
+  "id": "5a2cd8b096",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "rsa.go",
+  "line": 65,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      59 | \t\treturn ErrHashUnavailable\n      60 | \t}\n      61 | \thasher := m.Hash.New()\n      62 | \thasher.Write([]byte(signingString))\n      63 | \n      64 | \t// Verify the signature\n>>    65 | \treturn rsa.VerifyPKCS1v15(rsaKey, m.Hash, hasher.Sum(nil), sig)\n      66 | }\n      67 | \n      68 | // Sign implements token signing for the SigningMethod\n      69 | // For this signing method, must be an *rsa.PrivateKey structure.\n      70 | func (m *SigningMethodRSA) Sign(signingString string, key any) ([]byte, error) {\n      71 | \tvar rsaKey *rsa.PrivateKey"
+ },
+ {
+  "id": "360bd0069b",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "rsa_pss.go",
+  "line": 127,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     121 | \t}\n     122 | \n     123 | \thasher := m.Hash.New()\n     124 | \thasher.Write([]byte(signingString))\n     125 | \n     126 | \t// Sign the string and return the encoded bytes\n>>   127 | \tif sigBytes, err := rsa.SignPSS(rand.Reader, rsaKey, m.Hash, hasher.Sum(nil), m.Options); err == nil {\n     128 | \t\treturn sigBytes, nil\n     129 | \t} else {\n     130 | \t\treturn nil, err\n     131 | \t}\n     132 | }\n     133 | "
+ },
+ {
+  "id": "91423b7c23",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "rsa_test.go",
+  "line": 123,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "2048",
+   "used_for": null
+  },
+  "snippet": "     117 | func TestRSAKeyParsing(t *testing.T) {\n     118 | \tkey, _ := os.ReadFile(\"test/sample_key\")\n     119 | \tsecureKey, _ := os.ReadFile(\"test/privateSecure.pem\")\n     120 | \tpubKey, _ := os.ReadFile(\"test/sample_key.pub\")\n     121 | \tbadKey := []byte(\"All your base are belong to key\")\n     122 | \n>>   123 | \trandomKey, err := rsa.GenerateKey(rand.Reader, 2048)\n     124 | \tif err != nil {\n     125 | \t\tt.Errorf(\"Failed to generate RSA private key: %v\", err)\n     126 | \t}\n     127 | \n     128 | \tpublicKeyBytes := x509.MarshalPKCS1PublicKey(&randomKey.PublicKey)\n     129 | \tpkcs1Buffer := new(bytes.Buffer)"
+ },
+ {
+  "id": "2abf28a229",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "rsa_utils.go",
+  "line": 4,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": "       1 | package jwt\n       2 | \n       3 | import (\n>>     4 | \t\"crypto/rsa\"\n       5 | \t\"crypto/x509\"\n       6 | \t\"encoding/pem\"\n       7 | \t\"errors\"\n       8 | )\n       9 | \n      10 | var ("
+ },
+ {
+  "id": "19463bd474",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "test/ec256-private.pem",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "ECC",
+   "parameter": "P-256",
+   "used_for": null
+  },
+  "snippet": ">>     1 | -----BEGIN EC PRIVATE KEY-----\n       2 | MHcCAQEEIAh5qA3rmqQQuu0vbKV/+zouz/y/Iy2pLpIcWUSyImSwoAoGCCqGSM49\n       3 | AwEHoUQDQgAEYD54V/vp+54P9DXarYqx4MPcm+HKRIQzNasYSoRQHQ/6S6Ps8tpM\n       4 | cT+KvIIC8W/e9k0W7Cm72M1P9jU7SLf/vg==\n       5 | -----END EC PRIVATE KEY-----\n       6 | "
+ },
+ {
+  "id": "168e842795",
+  "project": "golang-jwt",
+  "language": "Go",
+  "path": "test/ec256-public.pem",
+  "line": 1,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": ">>     1 | -----BEGIN PUBLIC KEY-----\n       2 | MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYD54V/vp+54P9DXarYqx4MPcm+HK\n       3 | RIQzNasYSoRQHQ/6S6Ps8tpMcT+KvIIC8W/e9k0W7Cm72M1P9jU7SLf/vg==\n       4 | -----END PUBLIC KEY-----\n       5 | "
+ },
+ {
+  "id": "7b2e26637e",
+  "project": "age",
+  "language": "Go",
+  "path": "agessh/agessh_test.go",
+  "line": 102,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": "2048",
+   "used_for": null
+  },
+  "snippet": "      96 | \t}\n      97 | \ttargetIdentity, err := agessh.NewRSAIdentity(targetKey)\n      98 | \tif err != nil {\n      99 | \t\tt.Fatal(err)\n     100 | \t}\n     101 | \n>>   102 | \totherKey, err := rsa.GenerateKey(rand.Reader, 2048)\n     103 | \tif err != nil {\n     104 | \t\tt.Fatal(err)\n     105 | \t}\n     106 | \totherIdentity, err := agessh.NewRSAIdentity(otherKey)\n     107 | \tif err != nil {\n     108 | \t\tt.Fatal(err)"
+ },
+ {
+  "id": "3606a30ca4",
+  "project": "age",
+  "language": "Go",
+  "path": "internal/inspect/inspect_test.go",
+  "line": 66,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HYBRID-KEM",
+   "parameter": "mlkem768x25519-sha256",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      60 | \t\tname        string\n      61 | \t\tstanzaTypes []string\n      62 | \t\twant        string\n      63 | \t}{\n      64 | \t\t{\"postquantum\", []string{\"mlkem768x25519\"}, \"yes\"},\n      65 | \t\t{\"classical\", []string{\"X25519\"}, \"no\"},\n>>    66 | \t\t{\"both\", []string{\"mlkem768x25519\", \"X25519\"}, \"no\"},\n      67 | \t\t{\"unrecognized\", []string{\"example\"}, \"unknown\"},\n      68 | \t\t{\"postquantum and unrecognized\", []string{\"mlkem768x25519\", \"example\"}, \"unknown\"},\n      69 | \t\t{\"unrecognized and postquantum\", []string{\"example\", \"mlkem768x25519\"}, \"unknown\"},\n      70 | \t\t{\"classical and unrecognized\", []string{\"X25519\", \"example\"}, \"no\"},\n      71 | \t\t{\"unrecognized and classical\", []string{\"example\", \"X25519\"}, \"no\"},\n      72 | \t\t{\"postquantum and grease\", []string{\"mlkem768x25519\", \"R7)a-grease\"}, \"yes\"},"
+ },
+ {
+  "id": "74c1b6b5c5",
+  "project": "age",
+  "language": "Go",
+  "path": "internal/inspect/inspect_test.go",
+  "line": 71,
+  "layer": "source",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      65 | \t\t{\"classical\", []string{\"X25519\"}, \"no\"},\n      66 | \t\t{\"both\", []string{\"mlkem768x25519\", \"X25519\"}, \"no\"},\n      67 | \t\t{\"unrecognized\", []string{\"example\"}, \"unknown\"},\n      68 | \t\t{\"postquantum and unrecognized\", []string{\"mlkem768x25519\", \"example\"}, \"unknown\"},\n      69 | \t\t{\"unrecognized and postquantum\", []string{\"example\", \"mlkem768x25519\"}, \"unknown\"},\n      70 | \t\t{\"classical and unrecognized\", []string{\"X25519\", \"example\"}, \"no\"},\n>>    71 | \t\t{\"unrecognized and classical\", []string{\"example\", \"X25519\"}, \"no\"},\n      72 | \t\t{\"postquantum and grease\", []string{\"mlkem768x25519\", \"R7)a-grease\"}, \"yes\"},\n      73 | \t\t{\"grease and postquantum\", []string{\"-grease\", \"mlkem768x25519\"}, \"yes\"},\n      74 | \t\t{\"classical and grease\", []string{\"X25519\", \"R7)a-grease\"}, \"no\"},\n      75 | \t\t{\"unrecognized and grease\", []string{\"example\", \"R7)a-grease\"}, \"unknown\"},\n      76 | \t\t{\"age-plugin-tpm\", []string{\"tpm-ecc\"}, \"no\"},\n      77 | \t\t{\"tlock\", []string{\"tlock\"}, \"no\"},"
+ },
+ {
+  "id": "e9e819d97c",
+  "project": "age",
+  "language": "Go",
+  "path": "internal/inspect/inspect_test.go",
+  "line": 124,
+  "layer": "source",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     118 | \t\treturn n, io.EOF\n     119 | \t}\n     120 | \treturn n, nil\n     121 | }\n     122 | \n     123 | func TestInspectReadAfterEOF(t *testing.T) {\n>>   124 | \tf := buildFile(t, \"X25519\")\n     125 | \tr := &readAfterEOFReader{data: f}\n     126 | \tmd, err := Inspect(r, -1)\n     127 | \tif err != nil {\n     128 | \t\tt.Fatalf(\"Inspect: %v\", err)\n     129 | \t}\n     130 | \tif md.Version != \"age-encryption.org/v1\" {"
+ },
+ {
+  "id": "920821cc97",
+  "project": "age",
+  "language": "Go",
+  "path": "plugin/encode.go",
+  "line": 103,
+  "layer": "source",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      97 | \n      98 | // EncodeHybridRecipient encodes a native MLKEM768-X25519 recipient from a\n      99 | // [crypto/mlkem.EncapsulationKey768] and a [crypto/ecdh.X25519] public key.\n     100 | // It's meant for plugins that implement identities that are compatible with\n     101 | // native recipients.\n     102 | func EncodeHybridRecipient(pq *mlkem.EncapsulationKey768, t *ecdh.PublicKey) (string, error) {\n>>   103 | \tif t.Curve() != ecdh.X25519() {\n     104 | \t\treturn \"\", fmt.Errorf(\"wrong ecdh Curve\")\n     105 | \t}\n     106 | \tpk, err := hpke.NewHybridPublicKey(pq, t)\n     107 | \tif err != nil {\n     108 | \t\treturn \"\", fmt.Errorf(\"failed to create hybrid public key: %v\", err)\n     109 | \t}"
+ },
+ {
+  "id": "b4d058b6bd",
+  "project": "age",
+  "language": "Go",
+  "path": "pq.go",
+  "line": 18,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HYBRID-KEM",
+   "parameter": "mlkem768x25519-sha256",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      12 | \t\"filippo.io/age/internal/bech32\"\n      13 | \t\"filippo.io/age/internal/format\"\n      14 | \t\"filippo.io/hpke\"\n      15 | \t\"golang.org/x/crypto/chacha20poly1305\"\n      16 | )\n      17 | \n>>    18 | const pqLabel = \"age-encryption.org/mlkem768x25519\"\n      19 | \n      20 | // HybridRecipient is the standard age public key. Messages encrypted to\n      21 | // this recipient can be decrypted with the corresponding [HybridIdentity].\n      22 | //\n      23 | // This recipient is safe against future cryptographically-relevant quantum\n      24 | // computers, and can only be used along with other post-quantum recipients."
+ },
+ {
+  "id": "1192a20371",
+  "project": "age",
+  "language": "Go",
+  "path": "pq.go",
+  "line": 144,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HYBRID-KEM",
+   "parameter": "mlkem768x25519-sha256",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     138 | \n     139 | func (i *HybridIdentity) Unwrap(stanzas []*Stanza) ([]byte, error) {\n     140 | \treturn multiUnwrap(i.unwrap, stanzas)\n     141 | }\n     142 | \n     143 | func (i *HybridIdentity) unwrap(block *Stanza) ([]byte, error) {\n>>   144 | \tif block.Type != \"mlkem768x25519\" {\n     145 | \t\treturn nil, ErrIncorrectIdentity\n     146 | \t}\n     147 | \tif len(block.Args) != 1 {\n     148 | \t\treturn nil, errors.New(\"invalid mlkem768x25519 recipient block\")\n     149 | \t}\n     150 | \tenc, err := format.DecodeString(block.Args[0])"
+ },
+ {
+  "id": "b52eb811a8",
+  "project": "age",
+  "language": "Go",
+  "path": "pq.go",
+  "line": 152,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HYBRID-KEM",
+   "parameter": "mlkem768x25519-sha256",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     146 | \t}\n     147 | \tif len(block.Args) != 1 {\n     148 | \t\treturn nil, errors.New(\"invalid mlkem768x25519 recipient block\")\n     149 | \t}\n     150 | \tenc, err := format.DecodeString(block.Args[0])\n     151 | \tif err != nil {\n>>   152 | \t\treturn nil, fmt.Errorf(\"failed to parse mlkem768x25519 recipient: %v\", err)\n     153 | \t}\n     154 | \tif len(block.Body) != fileKeySize+chacha20poly1305.Overhead {\n     155 | \t\treturn nil, errIncorrectCiphertextSize\n     156 | \t}\n     157 | \n     158 | \tr, err := hpke.NewRecipient(enc, i.k, hpke.HKDFSHA256(), hpke.ChaCha20Poly1305(), []byte(pqLabel))"
+ },
+ {
+  "id": "440d073c46",
+  "project": "age",
+  "language": "Go",
+  "path": "x25519.go",
+  "line": 84,
+  "layer": "source",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      78 | \tsharedSecret, err := curve25519.X25519(ephemeral, r.theirPublicKey)\n      79 | \tif err != nil {\n      80 | \t\treturn nil, err\n      81 | \t}\n      82 | \n      83 | \tl := &Stanza{\n>>    84 | \t\tType: \"X25519\",\n      85 | \t\tArgs: []string{format.EncodeToString(ourPublicKey)},\n      86 | \t}\n      87 | \n      88 | \tsalt := make([]byte, 0, len(ourPublicKey)+len(r.theirPublicKey))\n      89 | \tsalt = append(salt, ourPublicKey...)\n      90 | \tsalt = append(salt, r.theirPublicKey...)"
+ },
+ {
+  "id": "ab04ee8e96",
+  "project": "age",
+  "language": "Go",
+  "path": "x25519.go",
+  "line": 182,
+  "layer": "source",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     176 | \t\treturn nil, fmt.Errorf(\"failed to parse X25519 recipient: %v\", err)\n     177 | \t}\n     178 | \tif len(publicKey) != curve25519.PointSize {\n     179 | \t\treturn nil, errors.New(\"invalid X25519 recipient block\")\n     180 | \t}\n     181 | \n>>   182 | \tsharedSecret, err := curve25519.X25519(i.secretKey, publicKey)\n     183 | \tif err != nil {\n     184 | \t\treturn nil, fmt.Errorf(\"invalid X25519 recipient: %v\", err)\n     185 | \t}\n     186 | \n     187 | \tsalt := make([]byte, 0, len(publicKey)+len(i.ourPublicKey))\n     188 | \tsalt = append(salt, publicKey...)"
+ },
+ {
+  "id": "b394163cac",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "api/src/main/java/io/jsonwebtoken/Jwts.java",
+  "line": 752,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     746 |          *     <li>Decrypts the encrypted key ciphertext with the RSA OAEP with SHA-256 and MGF1 key unwrap algorithm,\n     747 |          *     using the JWE recipient's RSA Private Key, producing the decryption key plaintext.</li>\n     748 |          *     <li>Returns the decryption key plaintext as a {@link SecretKey} for JJWT to use to decrypt the entire\n     749 |          *     JWE using the JWE's identified &quot;enc&quot; {@link AeadAlgorithm}. </li>\n     750 |          * </ol>\n     751 |          */\n>>   752 |         public static final KeyAlgorithm<PublicKey, PrivateKey> RSA_OAEP_256 = Jwts.get(REGISTRY, \"RSA-OAEP-256\");\n     753 | \n     754 |         /**\n     755 |          * Key Agreement with {@code ECDH-ES using Concat KDF} as defined by\n     756 |          * <a href=\"https://www.rfc-editor.org/rfc/rfc7518.html#section-4.6\">RFC 7518 (JWA), Section 4.6</a>.\n     757 |          *\n     758 |          * <p>During JWE creation, this algorithm:</p>"
+ },
+ {
+  "id": "b35b157a29",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/JwtsTest.groovy",
+  "line": 689,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     683 |     void testEd25519() {\n     684 |         testEC(Jwts.SIG.EdDSA, TestKeys.forAlgorithm(Jwks.CRV.Ed25519).pair)\n     685 |     }\n     686 | \n     687 |     @Test\n     688 |     void testEd448() {\n>>   689 |         testEC(Jwts.SIG.EdDSA, TestKeys.forAlgorithm(Jwks.CRV.Ed448).pair)\n     690 |     }\n     691 | \n     692 |     @Test\n     693 |     void testES256WithPrivateKeyValidation() {\n     694 |         def alg = Jwts.SIG.ES256\n     695 |         try {"
+ },
+ {
+  "id": "9f0e64e669",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/JwtsTest.groovy",
+  "line": 1204,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "    1198 | \n    1199 |     //Asserts correct/expected behavior discussed in https://github.com/jwtk/jjwt/issues/20\n    1200 |     @Test\n    1201 |     void testForgedTokenWithSwappedHeaderUsingNoneAlgorithm() {\n    1202 | \n    1203 |         //create random signing key for testing:\n>>  1204 |         def alg = Jwts.SIG.HS256\n    1205 |         SecretKey key = alg.key().build()\n    1206 | \n    1207 |         //this is a 'real', valid JWT:\n    1208 |         String compact = Jwts.builder().setSubject(\"Joe\").signWith(key, alg).compact()\n    1209 | \n    1210 |         //Now strip off the signature so we can add it back in later on a forged token:"
+ },
+ {
+  "id": "b211084bc5",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/RFC7797Test.groovy",
+  "line": 283,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     277 | \n     278 |         byte[] payload = Strings.utf8('$.02') // https://datatracker.ietf.org/doc/html/rfc7797#section-4.2\n     279 | \n     280 |         // s is an unencoded-payload JWS\n     281 |         String s = Jwts.builder().signWith(key).content(payload).encodePayload(false).compact()\n     282 | \n>>   283 |         def expectedHeader = [alg: 'HS256', b64: false, crit: ['b64']]\n     284 | \n     285 |         // try to parse it as a 'normal' JWS (without supplying the payload):\n     286 |         try {\n     287 |             Jwts.parser().verifyWith(key).critical().add(DefaultJwsHeader.B64.id).and().build()\n     288 |                     .parseSignedClaims(s) // <-- no payload supplied\n     289 |             fail()"
+ },
+ {
+  "id": "d5f47d48b6",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/DefaultJwtBuilderTest.groovy",
+  "line": 383,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": "     377 |         }\n     378 |     }\n     379 | \n     380 |     @Test\n     381 |     void testSignWithBase64EncodedBytesWithoutHmac() {\n     382 |         try {\n>>   383 |             new DefaultJwtBuilder().signWith(SignatureAlgorithm.ES256, 'foo');\n     384 |             fail()\n     385 |         } catch (IllegalArgumentException iae) {\n     386 |             assertEquals \"Base64-encoded key bytes may only be specified for HMAC signatures.  If using RSA or Elliptic Curve, use the signWith(SignatureAlgorithm, Key) method instead.\", iae.message\n     387 |         }\n     388 | \n     389 |     }"
+ },
+ {
+  "id": "8c52f9ed8f",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/AbstractSecureDigestAlgorithmTest.groovy",
+  "line": 69,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      63 |             assertSame ise, e.getCause()\n      64 |         }\n      65 |     }\n      66 | \n      67 |     @Test\n      68 |     void testVerifyFailsWithExternalException() {\n>>    69 |         def pair = Jwts.SIG.RS256.keyPair().build()\n      70 |         def ise = new IllegalStateException('foo')\n      71 |         def alg = new TestAbstractSecureDigestAlgorithm() {\n      72 |             @Override\n      73 |             protected boolean doVerify(VerifySecureDigestRequest request) throws Exception {\n      74 |                 throw ise\n      75 |             }"
+ },
+ {
+  "id": "220e7d47ea",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/groovy/io/jsonwebtoken/impl/security/TestKeys.groovy",
+  "line": 78,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-521",
+   "used_for": "signature"
+  },
+  "snippet": "      72 | \n      73 |     // =======================================================\n      74 |     // Elliptic Curve Keys & Certificates\n      75 |     // =======================================================\n      76 |     static Bundle ES256 = TestCertificates.readBundle(Jwts.SIG.ES256)\n      77 |     static Bundle ES384 = TestCertificates.readBundle(Jwts.SIG.ES384)\n>>    78 |     static Bundle ES512 = TestCertificates.readBundle(Jwts.SIG.ES512)\n      79 |     static Set<Bundle> EC = Collections.setOf(ES256, ES384, ES512)\n      80 | \n      81 |     static Bundle Ed25519 = TestCertificates.readBundle(Jwks.CRV.Ed25519)\n      82 |     static Bundle Ed448 = TestCertificates.readBundle(Jwks.CRV.Ed448)\n      83 |     // just an alias for Ed448 for now:\n      84 |     static Bundle EdDSA = Ed448"
+ },
+ {
+  "id": "fc835db6a4",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/resources/io/jsonwebtoken/impl/security/RS384.pkcs8.pem",
+  "line": 16,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": "      10 | # Unless required by applicable law or agreed to in writing, software\n      11 | # distributed under the License is distributed on an \"AS IS\" BASIS,\n      12 | # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n      13 | # See the License for the specific language governing permissions and\n      14 | # limitations under the License.\n      15 | #\n>>    16 | -----BEGIN PRIVATE KEY-----\n      17 | MIIG/QIBADANBgkqhkiG9w0BAQEFAASCBucwggbjAgEAAoIBgQCef92orM3JvC0D\n      18 | 6LtY1pw0SN+N4g5adH31btxQd/LzH+9EXL7X+8X31l6vp5eB0reR/DxL9ZItnZBK\n      19 | cMMkAFS1QrS5pqkVpGs6reyKjiUQicWhI0oVrqDRmvPO70/bAxWG+P6T0fwoHyAr\n      20 | HhW7EO8VDBAMXueg893WRFWBg2TmF7XWGxOUAfOKO/zH7UACCOPlEY5W2hFWclBv\n      21 | 1jasf8uumDFUvWr2C2GUJh758lX3ObXRYGE9fOIQi1I4LKAUxNBnMCZJCmkE/hJc\n      22 | SMq4K75vFZ387knJIFY0G4Vb7l89sfdmzdtLWFGcCJwB8S/ZytvCK9Vsf9u7CQRe"
+ },
+ {
+  "id": "62605c66d3",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/resources/io/jsonwebtoken/impl/security/X25519.pkcs8.pem",
+  "line": 16,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "X25519",
+   "parameter": "X25519",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      10 | # Unless required by applicable law or agreed to in writing, software\n      11 | # distributed under the License is distributed on an \"AS IS\" BASIS,\n      12 | # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n      13 | # See the License for the specific language governing permissions and\n      14 | # limitations under the License.\n      15 | #\n>>    16 | -----BEGIN PRIVATE KEY-----\n      17 | MC4CAQAwBQYDK2VuBCIEIECBHYocYAlHkDtyWQC2luStNys0iYQwZ1CrtRZ8kVhk\n      18 | -----END PRIVATE KEY-----\n      19 | "
+ },
+ {
+  "id": "9ea240276e",
+  "project": "jjwt",
+  "language": "Java",
+  "path": "impl/src/test/resources/io/jsonwebtoken/impl/security/X448.crt.pem",
+  "line": 16,
+  "layer": "artifact",
+  "claim": {
+   "algorithm": "X448",
+   "parameter": "X448",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      10 | # Unless required by applicable law or agreed to in writing, software\n      11 | # distributed under the License is distributed on an \"AS IS\" BASIS,\n      12 | # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n      13 | # See the License for the specific language governing permissions and\n      14 | # limitations under the License.\n      15 | #\n>>    16 | -----BEGIN CERTIFICATE-----\n      17 | MIIBzTCCAU0CFFayc15yJtacar3KWzbbJbmr3GueMAUGAytlcTBjMQswCQYDVQQG\n      18 | EwJVUzETMBEGA1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNU2FuIEZyYW5jaXNj\n      19 | bzEYMBYGA1UECgwPanNvbndlYnRva2VuLmlvMQ0wCwYDVQQLDARqand0MCAXDTIz\n      20 | MDgyOTAwMTMwM1oYDzMwMjMwOTA2MDAxMzAzWjBjMQswCQYDVQQGEwJVUzETMBEG\n      21 | A1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNU2FuIEZyYW5jaXNjbzEYMBYGA1UE\n      22 | CgwPanNvbndlYnRva2VuLmlvMQ0wCwYDVQQLDARqand0MEIwBQYDK2VvAzkAXxQl"
+ },
+ {
+  "id": "79c73c1c61",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "sign.js",
+  "line": 16,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      10 | const isString = require('lodash.isstring');\n      11 | const once = require('lodash.once');\n      12 | const { KeyObject, createSecretKey, createPrivateKey } = require('crypto')\n      13 | \n      14 | const SUPPORTED_ALGS = ['RS256', 'RS384', 'RS512', 'ES256', 'ES384', 'ES512', 'HS256', 'HS384', 'HS512', 'none'];\n      15 | if (PS_SUPPORTED) {\n>>    16 |   SUPPORTED_ALGS.splice(3, 0, 'PS256', 'PS384', 'PS512');\n      17 | }\n      18 | \n      19 | const sign_options_schema = {\n      20 |   expiresIn: { isValid: function(value) { return isInteger(value) || (isString(value) && value); }, message: '\"expiresIn\" should be a number of seconds or string representing a timespan' },\n      21 |   notBefore: { isValid: function(value) { return isInteger(value) || (isString(value) && value); }, message: '\"notBefore\" should be a number of seconds or string representing a timespan' },\n      22 |   audience: { isValid: function(value) { return isString(value) || Array.isArray(value); }, message: '\"audience\" must be a string or array' },"
+ },
+ {
+  "id": "b35e530129",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/claim-aud.test.js",
+  "line": 9,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "       3 | const jwt = require('../');\n       4 | const expect = require('chai').expect;\n       5 | const util = require('util');\n       6 | const testUtils = require('./test-utils');\n       7 | \n       8 | function signWithAudience(audience, payload, callback) {\n>>     9 |   const options = {algorithm: 'HS256'};\n      10 |   if (audience !== undefined) {\n      11 |     options.audience = audience;\n      12 |   }\n      13 | \n      14 |   testUtils.signJWTHelper(payload, 'secret', options, callback);\n      15 | }"
+ },
+ {
+  "id": "1556ac4686",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/claim-iat.test.js",
+  "line": 237,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     231 |         expectedError: 'maxAge exceeded',\n     232 |         expectedExpiresAt: 68000,\n     233 |       },\n     234 |     ].forEach((testCase) => {\n     235 |       it(testCase.description, function(done) {\n     236 |         const expectedExpiresAtDate = new Date(testCase.expectedExpiresAt);\n>>   237 |         const token = jwt.sign({}, 'secret', {algorithm: 'HS256'});\n     238 |         fakeClock.tick(testCase.clockAdvance);\n     239 | \n     240 |         verifyWithIssueAt(token, testCase.maxAge, testCase.options, 'secret', (err) => {\n     241 |           testUtils.asyncCheck(done, () => {\n     242 |             expect(err).to.be.instanceOf(jwt.JsonWebTokenError);\n     243 |             expect(err.message).to.equal(testCase.expectedError);"
+ },
+ {
+  "id": "bf56ccaf01",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/claim-iss.test.js",
+  "line": 47,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      41 |         });\n      42 |       });\n      43 |     });\n      44 | \n      45 |     // undefined needs special treatment because {} is not the same as {issuer: undefined}\n      46 |     it('should error with with value undefined', function (done) {\n>>    47 |       testUtils.signJWTHelper({}, 'secret', {issuer: undefined, algorithm: 'HS256'}, (err) => {\n      48 |         testUtils.asyncCheck(done, () => {\n      49 |           expect(err).to.be.instanceOf(Error);\n      50 |           expect(err).to.have.property('message', '\"issuer\" must be a string');\n      51 |         });\n      52 |       });\n      53 |     });"
+ },
+ {
+  "id": "32d913721e",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/claim-sub.tests.js",
+  "line": 47,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HMAC",
+   "parameter": "HS256",
+   "used_for": "hash or MAC"
+  },
+  "snippet": "      41 |         });\n      42 |       });\n      43 |     });\n      44 | \n      45 |     // undefined needs special treatment because {} is not the same as {subject: undefined}\n      46 |     it('should error with with value undefined', function (done) {\n>>    47 |       testUtils.signJWTHelper({}, 'secret', {subject: undefined, algorithm: 'HS256'}, (err) => {\n      48 |         testUtils.asyncCheck(done, () => {\n      49 |           expect(err).to.be.instanceOf(Error);\n      50 |           expect(err).to.have.property('message', '\"subject\" must be a string');\n      51 |         });\n      52 |       });\n      53 |     });"
+ },
+ {
+  "id": "ad6e652f52",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/jwt.asymmetric_signing.tests.js",
+  "line": 179,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     173 |   });\n     174 | \n     175 |   describe('when signing a token with an unsupported private key type', function () {\n     176 |     it('should throw an error', function() {\n     177 |       const obj = { foo: 'bar' };\n     178 |       const key = loadKey('dsa-private.pem');\n>>   179 |       const algorithm = 'RS256';\n     180 | \n     181 |       expect(function() {\n     182 |         jwt.sign(obj, key, { algorithm });\n     183 |       }).to.throw('Unknown key type \"dsa\".');\n     184 |     });\n     185 |   });"
+ },
+ {
+  "id": "e885a7bb7b",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 62,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      56 |       validateAsymmetricKey(null, key);\n      57 |     });\n      58 |   });\n      59 | \n      60 |   describe('when validating a key with an unsupported type', function () {\n      61 |     it('should throw an error', function() {\n>>    62 |       const algorithm = 'RS256';\n      63 |       const key = loadKey('dsa-private.pem');\n      64 |       const expectedErrorMessage = 'Unknown key type \"dsa\".';\n      65 | \n      66 |       expect(function() {\n      67 |         validateAsymmetricKey(algorithm, key);\n      68 |       }).to.throw(expectedErrorMessage);"
+ },
+ {
+  "id": "df3eab67e8",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 76,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-521",
+   "used_for": "signature"
+  },
+  "snippet": "      70 |   });\n      71 | \n      72 |   describe('Elliptic curve algorithms', function () {\n      73 |     const curvesAlgorithms = [\n      74 |       { algorithm: 'ES256', curve: 'prime256v1' },\n      75 |       { algorithm: 'ES384', curve: 'secp384r1' },\n>>    76 |       { algorithm: 'ES512', curve: 'secp521r1' },\n      77 |     ];\n      78 | \n      79 |     const curvesKeys = [\n      80 |       { curve: 'prime256v1', key: loadKey('prime256v1-private.pem') },\n      81 |       { curve: 'secp384r1', key: loadKey('secp384r1-private.pem') },\n      82 |       { curve: 'secp521r1', key: loadKey('secp521r1-private.pem') }"
+ },
+ {
+  "id": "ec64fea105",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/validateAsymmetricKey.tests.js",
+  "line": 82,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-521",
+   "used_for": "signature"
+  },
+  "snippet": "      76 |       { algorithm: 'ES512', curve: 'secp521r1' },\n      77 |     ];\n      78 | \n      79 |     const curvesKeys = [\n      80 |       { curve: 'prime256v1', key: loadKey('prime256v1-private.pem') },\n      81 |       { curve: 'secp384r1', key: loadKey('secp384r1-private.pem') },\n>>    82 |       { curve: 'secp521r1', key: loadKey('secp521r1-private.pem') }\n      83 |     ];\n      84 | \n      85 |     describe('when validating keys generated using Elliptic Curves', function () {\n      86 |       curvesAlgorithms.forEach(function(curveAlgorithm) {\n      87 |         curvesKeys\n      88 |           .forEach((curveKeys) => {"
+ },
+ {
+  "id": "a4f6f36f75",
+  "project": "node-jsonwebtoken",
+  "language": "JS",
+  "path": "test/verify.tests.js",
+  "line": 297,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-256",
+   "used_for": "signature"
+  },
+  "snippet": "     291 | \n     292 |     it('should throw an unknown error if key validation is disabled', function() {\n     293 |       const token = 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXkiOiJsb2FkIiwiaWF0IjoxNjcwMjMwNDE2fQ.7TYP8SB_9Tw1fNIfuG60b4tvoLPpDAVBQpV1oepnuKwjUz8GOw4fRLzclo0Q2YAXisJ3zIYMEFsHpYrflfoZJQ';\n     294 |       const key = fs.readFileSync(path.join(__dirname, 'rsa-public.pem'));\n     295 | \n     296 |       expect(function() {\n>>   297 |         jwt.verify(token, key, { algorithms: ['ES256'], allowInvalidAsymmetricKeyTypes: true });\n     298 |       }).to.not.throw('\"alg\" parameter for \"rsa\" key type must be one of: RS256, PS256, RS384, PS384, RS512, PS512.');\n     299 |     });\n     300 |   });\n     301 | });\n     302 | "
+ },
+ {
+  "id": "76e602bf62",
+  "project": "forge",
+  "language": "JS",
+  "path": "lib/pbe.js",
+  "line": 559,
+  "layer": "source",
+  "claim": {
+   "algorithm": "3DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "     553 |     var cipherFn;\n     554 |     switch(msg.dekInfo.algorithm) {\n     555 |     case 'DES-CBC':\n     556 |       dkLen = 8;\n     557 |       cipherFn = forge.des.createDecryptionCipher;\n     558 |       break;\n>>   559 |     case 'DES-EDE3-CBC':\n     560 |       dkLen = 24;\n     561 |       cipherFn = forge.des.createDecryptionCipher;\n     562 |       break;\n     563 |     case 'AES-128-CBC':\n     564 |       dkLen = 16;\n     565 |       cipherFn = forge.aes.createDecryptionCipher;"
+ },
+ {
+  "id": "12337f5474",
+  "project": "forge",
+  "language": "JS",
+  "path": "lib/rsa.js",
+  "line": 1190,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "    1184 |       options._parseAllDigestBytes = true;\n    1185 |     }\n    1186 |     if(!('_skipPaddingChecks' in options)) {\n    1187 |       options._skipPaddingChecks = false;\n    1188 |     }\n    1189 | \n>>  1190 |     if(scheme === 'RSASSA-PKCS1-V1_5') {\n    1191 |       scheme = {\n    1192 |         verify: function(digest, d) {\n    1193 |           // remove padding\n    1194 |           d = _decodePkcs1_v1_5(d, key, true, undefined, options);\n    1195 |           // d is ASN.1 BER-encoded DigestInfo\n    1196 |           var obj = asn1.fromDer(d, {"
+ },
+ {
+  "id": "620a6f20c6",
+  "project": "forge",
+  "language": "JS",
+  "path": "lib/x509.js",
+  "line": 712,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     706 |     case 'md5WithRSAEncryption':\n     707 |       return forge.md.md5.create();\n     708 |     case 'sha256WithRSAEncryption':\n     709 |       return forge.md.sha256.create();\n     710 |     case 'sha384WithRSAEncryption':\n     711 |       return forge.md.sha384.create();\n>>   712 |     case 'sha512WithRSAEncryption':\n     713 |       return forge.md.sha512.create();\n     714 |     case 'RSASSA-PSS':\n     715 |       return forge.md.sha256.create();\n     716 |     default:\n     717 |       var error = new Error(\n     718 |         'Could not compute ' + options.type + ' digest. ' +"
+ },
+ {
+  "id": "aef2053e5d",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/legacy/common.js",
+  "line": 452,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "     446 |    });\n     447 | \n     448 |    addTest('sha-1 empty', function(task, test)\n     449 |    {\n     450 |       var expect = 'da39a3ee5e6b4b0d3255bfef95601890afd80709';\n     451 |       test.expect.html(expect);\n>>   452 |       var md = forge.md.sha1.create();\n     453 |       test.result.html(md.digest().toHex());\n     454 |       test.check();\n     455 |    });\n     456 | \n     457 |    addTest('sha-1 \"abc\"', function(task, test)\n     458 |    {"
+ },
+ {
+  "id": "8b324e0c1f",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/legacy/common.js",
+  "line": 1513,
+  "layer": "source",
+  "claim": {
+   "algorithm": "SHA1",
+   "parameter": null,
+   "used_for": "hash or MAC"
+  },
+  "snippet": "    1507 |          try\n    1508 |          {\n    1509 |             var privateKey = forge.pki.privateKeyFromPem(_privateKey);\n    1510 |             var publicKey = forge.pki.publicKeyFromPem(_publicKey);\n    1511 | \n    1512 |             // do sign\n>>  1513 |             var md = forge.md.sha1.create();\n    1514 |             md.update('0123456789abcdef');\n    1515 |             var st = +new Date();\n    1516 |             var signature = privateKey.sign(md);\n    1517 |             var et = +new Date();\n    1518 |             //forge.log.debug(cat, 'sign time', (et - st) + 'ms');\n    1519 | "
+ },
+ {
+  "id": "50c85babbe",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/pocs/ghsa-3cc4-3294-vgjf.js",
+  "line": 27,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": "      21 |   {name: 'basicConstraints', cA: true},\n      22 |   {name: 'keyUsage', keyCertSign: true, cRLSign: true}\n      23 | ]);\n      24 | rootCert.sign(rootKeys.privateKey, forge.md.sha256.create());\n      25 | \n      26 | // Step 2: Create intermediate CA with nameConstraints (permitted: .example.com only)\n>>    27 | const interKeys = pki.rsa.generateKeyPair(2048);\n      28 | const interCert = pki.createCertificate();\n      29 | interCert.publicKey = interKeys.publicKey;\n      30 | interCert.serialNumber = '02';\n      31 | interCert.validity.notBefore = new Date();\n      32 | interCert.validity.notAfter = new Date();\n      33 | interCert.validity.notAfter.setFullYear(interCert.validity.notAfter.getFullYear() + 5);"
+ },
+ {
+  "id": "5e10f24294",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/unit/des.js",
+  "line": 27,
+  "layer": "source",
+  "claim": {
+   "algorithm": "DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "      21 |     // OpenSSL equivalent:\n      22 |     // openssl enc -d -des-ecb -K a1c06b381adf3651 -nosalt\n      23 |     it('should des-ecb decrypt: b705ffcf3dff06b3', function() {\n      24 |       var key = new UTIL.createBuffer(\n      25 |         UTIL.hexToBytes('a1c06b381adf3651'));\n      26 | \n>>    27 |       var decipher = CIPHER.createDecipher('DES-ECB', key);\n      28 |       decipher.start();\n      29 |       decipher.update(UTIL.createBuffer(UTIL.hexToBytes('b705ffcf3dff06b3')));\n      30 |       decipher.finish();\n      31 |       ASSERT.equal(decipher.output.getBytes(), 'foobar');\n      32 |     });\n      33 | "
+ },
+ {
+  "id": "2b8532d89f",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/unit/des.js",
+  "line": 218,
+  "layer": "source",
+  "claim": {
+   "algorithm": "3DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "     212 |     it('should 3des-cbc decrypt \"209225f7687ca0b2\", restart, and decrypt \"57156174c48dfc37293831bf192a6742,,\"', function() {\n     213 |       var key = new UTIL.createBuffer(\n     214 |         UTIL.hexToBytes('a1c06b381adf36517e84575552777779da5e3d9f994b05b5'));\n     215 |       var iv = new UTIL.createBuffer(\n     216 |         UTIL.hexToBytes('818bcf76efc59662'));\n     217 | \n>>   218 |       var decipher = CIPHER.createDecipher('3DES-CBC', key);\n     219 |       decipher.start({iv: iv.copy()});\n     220 |       decipher.update(UTIL.createBuffer(UTIL.hexToBytes('209225f7687ca0b2')));\n     221 |       decipher.finish();\n     222 |       ASSERT.equal(decipher.output.getBytes(), 'foobar');\n     223 | \n     224 |       decipher.start({iv: iv.copy()});"
+ },
+ {
+  "id": "865ba2742f",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/unit/pkcs12.js",
+  "line": 280,
+  "layer": "source",
+  "claim": {
+   "algorithm": "3DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "     274 |       // the ID byte repeated, independent of the password and salt.\n     275 |       var password = 'victim-password';\n     276 | \n     277 |       function _createPfx() {\n     278 |         var privateKey = PKI.privateKeyFromPem(_data.privateKey);\n     279 |         return PKCS12.toPkcs12Asn1(\n>>   280 |           privateKey, _data.certificate, password, {algorithm: '3des'});\n     281 |       }\n     282 | \n     283 |       // replace the MAC with one computed without the password, using the\n     284 |       // constant MAC key a 0-iteration KDF yields (0x03 repeated 20 times)\n     285 |       function _forgeMac(pfx, iterations) {\n     286 |         var authSafe = pfx.value[1].value[1].value[0].value;"
+ },
+ {
+  "id": "ac76caf562",
+  "project": "forge",
+  "language": "JS",
+  "path": "tests/unit/rsa.js",
+  "line": 407,
+  "layer": "source",
+  "claim": {
+   "algorithm": "AES",
+   "parameter": "AES-128",
+   "used_for": "cipher"
+  },
+  "snippet": "     401 |           });\n     402 |         });\n     403 |       });\n     404 |     })();\n     405 | \n     406 |     (function() {\n>>   407 |       var algorithms = ['aes128', 'aes192', 'aes256', '3des', 'des'];\n     408 |       algorithms.forEach(function(algorithm) {\n     409 |         it('should legacy (OpenSSL style) encrypt and decrypt private key with ' + algorithm, function() {\n     410 |           var privateKey = PKI.privateKeyFromPem(_pem.privateKey);\n     411 |           var encryptedPem = PKI.encryptRsaPrivateKey(\n     412 |              privateKey, 'password', {algorithm: algorithm, legacy: true});\n     413 |           privateKey = PKI.decryptRsaPrivateKey(encryptedPem, 'password');"
+ },
+ {
+  "id": "8f32933083",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "Cargo.toml",
+  "line": 42,
+  "layer": "dependency",
+  "claim": {
+   "algorithm": "ECC",
+   "parameter": "P-384",
+   "used_for": null
+  },
+  "snippet": "      36 | aws-lc-rs = { version = \"1.15.0\", optional = true }\n      37 | \n      38 | # \"rust_crypto\" feature\n      39 | ed25519-dalek = { version = \"3\", optional = true, features = [\"pkcs8\"] }\n      40 | hmac = { version = \"0.13\", optional = true }\n      41 | p256 = { version = \"0.14\", optional = true, features = [\"ecdsa\"] }\n>>    42 | p384 = { version = \"0.14\", optional = true, features = [\"ecdsa\"] }\n      43 | rsa = { version = \"0.10\", optional = true, features = [\"getrandom\", \"pkcs1v15\"] }\n      44 | sha2 = { version = \"0.11\", optional = true, features = [\"oid\"] }\n      45 | zeroize = { version = \"1.8.2\", features = [\"derive\"] }\n      46 | \n      47 | [target.'cfg(target_arch = \"wasm32\")'.dependencies]\n      48 | js-sys = \"0.3\""
+ },
+ {
+  "id": "0463577d6f",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "Cargo.toml",
+  "line": 43,
+  "layer": "dependency",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": "      37 | \n      38 | # \"rust_crypto\" feature\n      39 | ed25519-dalek = { version = \"3\", optional = true, features = [\"pkcs8\"] }\n      40 | hmac = { version = \"0.13\", optional = true }\n      41 | p256 = { version = \"0.14\", optional = true, features = [\"ecdsa\"] }\n      42 | p384 = { version = \"0.14\", optional = true, features = [\"ecdsa\"] }\n>>    43 | rsa = { version = \"0.10\", optional = true, features = [\"getrandom\", \"pkcs1v15\"] }\n      44 | sha2 = { version = \"0.11\", optional = true, features = [\"oid\"] }\n      45 | zeroize = { version = \"1.8.2\", features = [\"derive\"] }\n      46 | \n      47 | [target.'cfg(target_arch = \"wasm32\")'.dependencies]\n      48 | js-sys = \"0.3\"\n      49 | getrandom = \"0.4\""
+ },
+ {
+  "id": "0a13bc1bd3",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "examples/ed25519.rs",
+  "line": 47,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "      41 |         encoding_key: EncodingKey,\n      42 |         decoding_key: DecodingKey,\n      43 |     }\n      44 | \n      45 |     impl Jot {\n      46 |         fn new() -> Jot {\n>>    47 |             let signing_key = SigningKey::generate(&mut rand::rng());\n      48 |             let pkcs8 = signing_key.to_pkcs8_der().unwrap();\n      49 |             let pkcs8 = pkcs8.as_bytes();\n      50 |             // The `to_pkcs8_der` includes the public key, the first 48 bits are the private key.\n      51 |             let pkcs8 = &pkcs8[..48];\n      52 |             let encoding_key = EncodingKey::from_ed_der(&pkcs8);\n      53 | "
+ },
+ {
+  "id": "08fa0a468a",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/algorithms.rs",
+  "line": 90,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "      84 |             \"RS256\" => Ok(Algorithm::RS256),\n      85 |             \"RS384\" => Ok(Algorithm::RS384),\n      86 |             \"PS256\" => Ok(Algorithm::PS256),\n      87 |             \"PS384\" => Ok(Algorithm::PS384),\n      88 |             \"PS512\" => Ok(Algorithm::PS512),\n      89 |             \"RS512\" => Ok(Algorithm::RS512),\n>>    90 |             \"EdDSA\" => Ok(Algorithm::EdDSA),\n      91 |             _ => Err(ErrorKind::InvalidAlgorithmName.into()),\n      92 |         }\n      93 |     }\n      94 | }\n      95 | \n      96 | impl Algorithm {"
+ },
+ {
+  "id": "f817b2e4bd",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/crypto/aws_lc/mod.rs",
+  "line": 5,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "       1 | use aws_lc_rs::{\n       2 |     digest,\n       3 |     signature::{\n       4 |         self as aws_sig, ECDSA_P256_SHA256_FIXED_SIGNING, ECDSA_P384_SHA384_FIXED_SIGNING,\n>>     5 |         EcdsaKeyPair, Ed25519KeyPair, KeyPair,\n       6 |     },\n       7 | };\n       8 | \n       9 | use crate::{\n      10 |     Algorithm, DecodingKey, EncodingKey,\n      11 |     crypto::{CryptoProvider, JwtSigner, JwtVerifier, KeyUtils},"
+ },
+ {
+  "id": "1ad1fd9fde",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/crypto/rust_crypto/ecdsa.rs",
+  "line": 12,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-384",
+   "used_for": "signature"
+  },
+  "snippet": "       6 | use crate::errors::{ErrorKind, Result, new_error};\n       7 | use crate::{Algorithm, DecodingKey, EncodingKey};\n       8 | use p256::ecdsa::{\n       9 |     Signature as Signature256, SigningKey as SigningKey256, VerifyingKey as VerifyingKey256,\n      10 | };\n      11 | use p256::pkcs8::DecodePrivateKey;\n>>    12 | use p384::ecdsa::{\n      13 |     Signature as Signature384, SigningKey as SigningKey384, VerifyingKey as VerifyingKey384,\n      14 | };\n      15 | use signature::{Error, Signer, Verifier};\n      16 | \n      17 | macro_rules! define_ecdsa_signer {\n      18 |     ($name:ident, $alg:expr, $signing_key:ty) => {"
+ },
+ {
+  "id": "ef36a14ed4",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/jwk.rs",
+  "line": 188,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     182 |     EdDSA,\n     183 | \n     184 |     /// RSAES-PKCS1-V1_5\n     185 |     RSA1_5,\n     186 | \n     187 |     /// RSAES-OAEP using SHA-1\n>>   188 |     #[serde(rename = \"RSA-OAEP\")]\n     189 |     RSA_OAEP,\n     190 | \n     191 |     /// RSAES-OAEP-256 using SHA-2\n     192 |     #[serde(rename = \"RSA-OAEP-256\")]\n     193 |     RSA_OAEP_256,\n     194 | "
+ },
+ {
+  "id": "a11ab06346",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/jwk.rs",
+  "line": 208,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-384",
+   "used_for": "signature"
+  },
+  "snippet": "     202 |     fn from_str(s: &str) -> errors::Result<Self> {\n     203 |         match s {\n     204 |             \"HS256\" => Ok(KeyAlgorithm::HS256),\n     205 |             \"HS384\" => Ok(KeyAlgorithm::HS384),\n     206 |             \"HS512\" => Ok(KeyAlgorithm::HS512),\n     207 |             \"ES256\" => Ok(KeyAlgorithm::ES256),\n>>   208 |             \"ES384\" => Ok(KeyAlgorithm::ES384),\n     209 |             \"RS256\" => Ok(KeyAlgorithm::RS256),\n     210 |             \"RS384\" => Ok(KeyAlgorithm::RS384),\n     211 |             \"PS256\" => Ok(KeyAlgorithm::PS256),\n     212 |             \"PS384\" => Ok(KeyAlgorithm::PS384),\n     213 |             \"PS512\" => Ok(KeyAlgorithm::PS512),\n     214 |             \"RS512\" => Ok(KeyAlgorithm::RS512),"
+ },
+ {
+  "id": "1709e536a9",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "src/jwk.rs",
+  "line": 209,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     203 |         match s {\n     204 |             \"HS256\" => Ok(KeyAlgorithm::HS256),\n     205 |             \"HS384\" => Ok(KeyAlgorithm::HS384),\n     206 |             \"HS512\" => Ok(KeyAlgorithm::HS512),\n     207 |             \"ES256\" => Ok(KeyAlgorithm::ES256),\n     208 |             \"ES384\" => Ok(KeyAlgorithm::ES384),\n>>   209 |             \"RS256\" => Ok(KeyAlgorithm::RS256),\n     210 |             \"RS384\" => Ok(KeyAlgorithm::RS384),\n     211 |             \"PS256\" => Ok(KeyAlgorithm::PS256),\n     212 |             \"PS384\" => Ok(KeyAlgorithm::PS384),\n     213 |             \"PS512\" => Ok(KeyAlgorithm::PS512),\n     214 |             \"RS512\" => Ok(KeyAlgorithm::RS512),\n     215 |             \"EdDSA\" => Ok(KeyAlgorithm::EdDSA),"
+ },
+ {
+  "id": "78bf189e2b",
+  "project": "rust-jsonwebtoken",
+  "language": "Rust",
+  "path": "tests/rsa/mod.rs",
+  "line": 190,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     184 |     };\n     185 |     let jwk:Jwk = serde_json::from_value(json!({\n     186 |         \"kty\": \"RSA\",\n     187 |         \"n\": \"yRE6rHuNR0QbHO3H3Kt2pOKGVhQqGZXInOduQNxXzuKlvQTLUTv4l4sggh5_CYYi_cvI-SXVT9kPWSKXxJXBXd_4LkvcPuUakBoAkfh-eiFVMh2VrUyWyj3MFl0HTVF9KwRXLAcwkREiS3npThHRyIxuy0ZMeZfxVL5arMhw1SRELB8HoGfG_AtH89BIE9jDBHZ9dLelK9a184zAf8LwoPLxvJb3Il5nnc\n     188 |         \"e\": \"AQAB\",\n     189 |         \"kid\": \"rsa01\",\n>>   190 |         \"alg\": \"RS256\",\n     191 |         \"use\": \"sig\"\n     192 |     })).unwrap();\n     193 | \n     194 |     let encrypted = encode(\n     195 |         &Header::new(Algorithm::RS256),\n     196 |         &my_claims,"
+ },
+ {
+  "id": "b34801bca9",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/common-algo.c",
+  "line": 165,
+  "layer": "source",
+  "claim": {
+   "algorithm": "3DES",
+   "parameter": null,
+   "used_for": "cipher"
+  },
+  "snippet": "     159 | \n     160 | #if DROPBEAR_3DES\n     161 | #if DROPBEAR_ENABLE_CTR_MODE\n     162 | \t{\"3des-ctr\", 0, &dropbear_3des, 1, &dropbear_mode_ctr},\n     163 | #endif\n     164 | #if DROPBEAR_ENABLE_CBC_MODE\n>>   165 | \t{\"3des-cbc\", 0, &dropbear_3des, 1, &dropbear_mode_cbc},\n     166 | #endif\n     167 | #endif /* DROPBEAR_3DES */\n     168 | \n     169 | #if DROPBEAR_ENABLE_CBC_MODE\n     170 | #endif /* DROPBEAR_ENABLE_CBC_MODE */\n     171 | \t{NULL, 0, NULL, 0, NULL}"
+ },
+ {
+  "id": "b1c1f6835d",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/common-algo.c",
+  "line": 214,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "     208 | };\n     209 | \n     210 | algo_type sigalgs[] = {\n     211 | #if DROPBEAR_ED25519\n     212 | \t{\"ssh-ed25519\", DROPBEAR_SIGNATURE_ED25519, NULL, 1, NULL},\n     213 | #if DROPBEAR_SK_ED25519\n>>   214 | \t{\"sk-ssh-ed25519@openssh.com\", DROPBEAR_SIGNATURE_SK_ED25519, NULL, 1, NULL},\n     215 | #endif\n     216 | #endif\n     217 | #if DROPBEAR_ECDSA\n     218 | #if DROPBEAR_ECC_256\n     219 | \t{\"ecdsa-sha2-nistp256\", DROPBEAR_SIGNATURE_ECDSA_NISTP256, NULL, 1, NULL},\n     220 | #endif"
+ },
+ {
+  "id": "59855dc4d1",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/common-algo.c",
+  "line": 222,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ECDSA",
+   "parameter": "P-384",
+   "used_for": "signature"
+  },
+  "snippet": "     216 | #endif\n     217 | #if DROPBEAR_ECDSA\n     218 | #if DROPBEAR_ECC_256\n     219 | \t{\"ecdsa-sha2-nistp256\", DROPBEAR_SIGNATURE_ECDSA_NISTP256, NULL, 1, NULL},\n     220 | #endif\n     221 | #if DROPBEAR_ECC_384\n>>   222 | \t{\"ecdsa-sha2-nistp384\", DROPBEAR_SIGNATURE_ECDSA_NISTP384, NULL, 1, NULL},\n     223 | #endif\n     224 | #if DROPBEAR_ECC_521\n     225 | \t{\"ecdsa-sha2-nistp521\", DROPBEAR_SIGNATURE_ECDSA_NISTP521, NULL, 1, NULL},\n     226 | #endif\n     227 | #if DROPBEAR_SK_ECDSA\n     228 | \t{\"sk-ecdsa-sha2-nistp256@openssh.com\", DROPBEAR_SIGNATURE_SK_ECDSA_NISTP256, NULL, 1, NULL},"
+ },
+ {
+  "id": "88c8683d1f",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/common-algo.c",
+  "line": 240,
+  "layer": "source",
+  "claim": {
+   "algorithm": "DSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     234 | #endif\n     235 | #if DROPBEAR_RSA_SHA1\n     236 | \t{\"ssh-rsa\", DROPBEAR_SIGNATURE_RSA_SHA1, NULL, 1, NULL},\n     237 | #endif\n     238 | #endif\n     239 | #if DROPBEAR_DSS\n>>   240 | \t{\"ssh-dss\", DROPBEAR_SIGNATURE_DSS, NULL, 1, NULL},\n     241 | #endif\n     242 | \t{NULL, 0, NULL, 0, NULL}\n     243 | };\n     244 | \n     245 | #if DROPBEAR_DH_GROUP1\n     246 | static const struct dropbear_kex kex_dh_group1 = {DROPBEAR_KEX_NORMAL_DH, dh_p_1, DH_P_1_LEN, NULL, &sha1_desc };"
+ },
+ {
+  "id": "17cc9143a7",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/common-algo.c",
+  "line": 310,
+  "layer": "source",
+  "claim": {
+   "algorithm": "HYBRID-KEM",
+   "parameter": "sntrup761x25519-sha512",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "     304 | \n     305 | \n     306 | /* data == NULL for non-kex algorithm identifiers */\n     307 | algo_type sshkex[] = {\n     308 | #if DROPBEAR_SNTRUP761\n     309 | \t{\"sntrup761x25519-sha512\", 0, &kex_sntrup761, 1, NULL},\n>>   310 | \t{\"sntrup761x25519-sha512@openssh.com\", 0, &kex_sntrup761, 1, NULL},\n     311 | #endif\n     312 | #if DROPBEAR_MLKEM768\n     313 | \t{\"mlkem768x25519-sha256\", 0, &kex_mlkem768, 1, NULL},\n     314 | #endif\n     315 | #if DROPBEAR_CURVE25519\n     316 | \t{\"curve25519-sha256\", 0, &kex_curve25519, 1, NULL},"
+ },
+ {
+  "id": "e45751497c",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/keyimport.c",
+  "line": 669,
+  "layer": "source",
+  "claim": {
+   "algorithm": "RSA",
+   "parameter": null,
+   "used_for": "signature"
+  },
+  "snippet": "     663 | \t\tbuf_putstring(blobbuf, \"ssh-dss\", 7);\n     664 | \t\tretkey->type = DROPBEAR_SIGNKEY_DSS;\n     665 | \t} \n     666 | #endif\n     667 | #if DROPBEAR_RSA\n     668 | \tif (key->type == OSSH_RSA) {\n>>   669 | \t\tbuf_putstring(blobbuf, \"ssh-rsa\", 7);\n     670 | \t\tretkey->type = DROPBEAR_SIGNKEY_RSA;\n     671 | \t}\n     672 | #endif\n     673 | \n     674 | \tfor (i = 0; i < num_integers; i++) {\n     675 | \t\tret = ber_read_id_len(p, key->keyblob+key->keyblob_len-p,"
+ },
+ {
+  "id": "88c82f2360",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/mlkem768.c",
+  "line": 54,
+  "layer": "source",
+  "claim": {
+   "algorithm": "ML-KEM",
+   "parameter": "ML-KEM-768",
+   "used_for": "key exchange / key encryption"
+  },
+  "snippet": "      48 | \n      49 | #pragma GCC diagnostic push\n      50 | #pragma GCC diagnostic ignored \"-Wunused-parameter\"\n      51 | #include \"libcrux_mlkem768_sha3.h\"\n      52 | #pragma GCC diagnostic pop\n      53 | \n>>    54 | #include \"mlkem768.h\"\n      55 | #include \"dbrandom.h\"\n      56 | \n      57 | int\n      58 | crypto_kem_mlkem768_keypair(unsigned char *pk, unsigned char *sk)\n      59 | {\n      60 | \tunsigned char rnd[LIBCRUX_ML_KEM_KEY_PAIR_PRNG_LEN];"
+ },
+ {
+  "id": "013426737a",
+  "project": "dropbear",
+  "language": "C",
+  "path": "src/ssh.h",
+  "line": 118,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "     112 | \n     113 | /* public/signature key types */\n     114 | #define SSH_SIGNKEY_DSS \"ssh-dss\"\n     115 | #define SSH_SIGNKEY_DSS_LEN 7\n     116 | #define SSH_SIGNKEY_RSA \"ssh-rsa\"\n     117 | #define SSH_SIGNKEY_RSA_LEN 7\n>>   118 | #define SSH_SIGNKEY_ED25519 \"ssh-ed25519\"\n     119 | #define SSH_SIGNKEY_ED25519_LEN 11\n     120 | /* signature type */\n     121 | #define SSH_SIGNATURE_RSA_SHA256 \"rsa-sha2-256\"\n     122 | \n     123 | /* Agent commands. These aren't part of the spec, and are defined\n     124 |  * only on the openssh implementation. */"
+ },
+ {
+  "id": "190ffd444f",
+  "project": "dropbear",
+  "language": "C",
+  "path": "test/requirements.txt",
+  "line": 9,
+  "layer": "dependency",
+  "claim": {
+   "algorithm": "LIB",
+   "parameter": null,
+   "used_for": null
+  },
+  "snippet": "       3 | packaging==24.1\n       4 | pluggy==1.5.0\n       5 | psutil==6.0.0\n       6 | pyparsing==2.4.7\n       7 | pytest==8.3.2\n       8 | toml==0.10.2\n>>     9 | asyncssh==2.17.0\n      10 | "
+ },
+ {
+  "id": "3c03ebdfd7",
+  "project": "dropbear",
+  "language": "C",
+  "path": "test/test_dropbearconvert.py",
+  "line": 31,
+  "layer": "source",
+  "claim": {
+   "algorithm": "EdDSA",
+   "parameter": "Ed25519",
+   "used_for": "signature"
+  },
+  "snippet": "      25 | \topt = request.config.option\n      26 | \tkt, keybits = parse_keytype(keytype)\n      27 | \n      28 | \tif kt == 'dss' and keyformat is None:\n      29 | \t\tpytest.skip(\"dss doesn't support openssh format\")\n      30 | \n>>    31 | \tif kt == 'ed25519' and keyformat == \"PEM\":\n      32 | \t\t# openssh 10.3 PEM fails, earlier is silently ignored\n      33 | \t\tpytest.skip(\"ed25519 doesn't support PEM format\")\n      34 | \n      35 | \tos_kt = kt\n      36 | \tif os_kt == 'dss':\n      37 | \t\t# OpenSSH calls it 'dsa', Dropbear calls it 'dss'"
+ }
+]

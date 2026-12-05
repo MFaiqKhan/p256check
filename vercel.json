@@ -1,0 +1,4 @@
+{
+  "functions": { "api/check.py": { "maxDuration": 30 } },
+  "outputDirectory": "docs"
+}

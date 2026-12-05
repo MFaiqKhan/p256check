@@ -1,0 +1,215 @@
+{
+ "overall": [
+  104,
+  110
+ ],
+ "code_only": [
+  39,
+  41
+ ],
+ "param": [
+  57,
+  57
+ ],
+ "role": [
+  93,
+  93
+ ],
+ "unclear": 0,
+ "by_project": {
+  "paramiko": [
+   9,
+   10
+  ],
+  "pyjwt": [
+   9,
+   10
+  ],
+  "requests": [
+   10,
+   10
+  ],
+  "django": [
+   10,
+   10
+  ],
+  "golang-jwt": [
+   10,
+   10
+  ],
+  "age": [
+   6,
+   10
+  ],
+  "jjwt": [
+   10,
+   10
+  ],
+  "node-jsonwebtoken": [
+   10,
+   10
+  ],
+  "forge": [
+   10,
+   10
+  ],
+  "rust-jsonwebtoken": [
+   10,
+   10
+  ],
+  "dropbear": [
+   10,
+   10
+  ]
+ },
+ "by_layer": {
+  "source": [
+   86,
+   92
+  ],
+  "artifact": [
+   15,
+   15
+  ],
+  "dependency": [
+   3,
+   3
+  ]
+ },
+ "by_family": {
+  "EdDSA": [
+   12,
+   12
+  ],
+  "3DES": [
+   5,
+   5
+  ],
+  "ECDH": [
+   1,
+   1
+  ],
+  "RSA": [
+   32,
+   32
+  ],
+  "DH": [
+   0,
+   1
+  ],
+  "ECDSA": [
+   14,
+   15
+  ],
+  "ECC": [
+   3,
+   3
+  ],
+  "HMAC": [
+   10,
+   10
+  ],
+  "SHA1": [
+   11,
+   11
+  ],
+  "MD5": [
+   2,
+   2
+  ],
+  "SHA2": [
+   1,
+   1
+  ],
+  "HYBRID-KEM": [
+   3,
+   5
+  ],
+  "X25519": [
+   4,
+   6
+  ],
+  "X448": [
+   1,
+   1
+  ],
+  "DES": [
+   1,
+   1
+  ],
+  "AES": [
+   1,
+   1
+  ],
+  "DSA": [
+   1,
+   1
+  ],
+  "ML-KEM": [
+   1,
+   1
+  ],
+  "LIB": [
+   1,
+   1
+  ]
+ },
+ "wrong": [
+  {
+   "id": "270dc6df44",
+   "project": "paramiko",
+   "path": "tests/test_transport.py",
+   "line": 1132,
+   "family": "DH",
+   "reason": "diffie-hellman-group14-sha256 is listed in disabled_algorithms (explicitly disabled in this test)."
+  },
+  {
+   "id": "49efbef1fb",
+   "project": "pyjwt",
+   "path": "jwt/utils.py",
+   "line": 139,
+   "family": "ECDSA",
+   "reason": "SSH key-prefix list used only by is_ssh_key to reject asymmetric keys as HMAC secrets; no ECDSA use."
+  },
+  {
+   "id": "3606a30ca4",
+   "project": "age",
+   "path": "internal/inspect/inspect_test.go",
+   "line": 66,
+   "family": "HYBRID-KEM",
+   "reason": "Inspector test feeds fake stanza type names with no key material; no ML-KEM/X25519 operation."
+  },
+  {
+   "id": "74c1b6b5c5",
+   "project": "age",
+   "path": "internal/inspect/inspect_test.go",
+   "line": 71,
+   "family": "X25519",
+   "reason": "Inspector test with fake stanza type strings; no X25519 operation."
+  },
+  {
+   "id": "e9e819d97c",
+   "project": "age",
+   "path": "internal/inspect/inspect_test.go",
+   "line": 124,
+   "family": "X25519",
+   "reason": "buildFile writes a header with a keyless 'X25519' stanza type label only; no X25519 operation."
+  },
+  {
+   "id": "b52eb811a8",
+   "project": "age",
+   "path": "pq.go",
+   "line": 152,
+   "family": "HYBRID-KEM",
+   "reason": "Error-message text naming mlkem768x25519."
+  }
+ ],
+ "weighted": {
+  "precision": 0.94,
+  "ci95": [
+   0.887,
+   0.994
+  ],
+  "population": 1782
+ }
+}

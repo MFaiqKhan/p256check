@@ -1,0 +1,1874 @@
+{
+ "positives": [
+  {
+   "file": "src/python/auth/tokens.py",
+   "line": 8,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/python/auth/tokens.py",
+   "line": 9,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/python/auth/tokens.py",
+   "line": 9,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/python/crypto/keygen.py",
+   "line": 11,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 3072
+  },
+  {
+   "file": "src/python/crypto/keygen.py",
+   "line": 17,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/python/crypto/keygen.py",
+   "line": 23,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/python/crypto/keygen.py",
+   "line": 27,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/python/net/pairing.py",
+   "line": 18,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/python/net/pairing.py",
+   "line": 20,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/python/net/pairing.py",
+   "line": 30,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 10,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 39,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 43,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 11,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 16,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 22,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 27,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 33,
+   "algorithm": "RC4",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/python/pq/kem_client.py",
+   "line": 4,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/python/pq/kem_client.py",
+   "line": 5,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/python/ops/provision.py",
+   "line": 10,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 4096
+  },
+  {
+   "file": "src/python/legacy/records_exchange.py",
+   "line": 10,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/python/legacy/records_exchange.py",
+   "line": 19,
+   "algorithm": "DSA",
+   "role": "signature",
+   "param": 2048
+  },
+  {
+   "file": "src/python/legacy/records_exchange.py",
+   "line": 24,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 14,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 18,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 22,
+   "algorithm": "X448",
+   "role": "key-exchange",
+   "param": "X448"
+  },
+  {
+   "file": "src/js/api/auth.js",
+   "line": 11,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/js/api/auth.js",
+   "line": 19,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/js/crypto/keys.js",
+   "line": 6,
+   "algorithm": "RSA",
+   "role": "unknown",
+   "param": 4096
+  },
+  {
+   "file": "src/js/crypto/keys.js",
+   "line": 13,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/js/crypto/keys.js",
+   "line": 23,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/js/crypto/keys.js",
+   "line": 29,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/js/crypto/keys.js",
+   "line": 29,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 5,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 10,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 13,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 21,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 26,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-384"
+  },
+  {
+   "file": "src/js/webcrypto/e2e.ts",
+   "line": 1,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/js/webcrypto/e2e.ts",
+   "line": 5,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/js/webcrypto/e2e.ts",
+   "line": 16,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/js/webcrypto/e2e.ts",
+   "line": 20,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/js/webcrypto/e2e.ts",
+   "line": 24,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/js/webcrypto/wrap.js",
+   "line": 2,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": 3072
+  },
+  {
+   "file": "src/js/webcrypto/wrap.js",
+   "line": 13,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/js/webcrypto/wrap.js",
+   "line": 17,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/js/webcrypto/wrap.js",
+   "line": 21,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/webcrypto/wrap.js",
+   "line": 26,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/js/forge/certs.js",
+   "line": 6,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 2048
+  },
+  {
+   "file": "src/js/forge/certs.js",
+   "line": 20,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/forge/certs.js",
+   "line": 27,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/js/wallet/secp.ts",
+   "line": 11,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "secp256k1"
+  },
+  {
+   "file": "src/js/wallet/secp.ts",
+   "line": 12,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "secp256k1"
+  },
+  {
+   "file": "src/js/wallet/secp.ts",
+   "line": 17,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "secp256k1"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 7,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 8,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 13,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 14,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 15,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 20,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/java/com/example/auth/TokenSigner.java",
+   "line": 10,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/java/com/example/auth/TokenSigner.java",
+   "line": 11,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/auth/TokenSigner.java",
+   "line": 16,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/java/com/example/partner/LegacyCrypto.java",
+   "line": 14,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/partner/LegacyCrypto.java",
+   "line": 14,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/partner/LegacyCrypto.java",
+   "line": 15,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/partner/LegacyCrypto.java",
+   "line": 20,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/vault/KeyWrapService.java",
+   "line": 13,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/vault/KeyWrapService.java",
+   "line": 16,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": 3072
+  },
+  {
+   "file": "src/java/com/example/pq/PqKem.java",
+   "line": 15,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/java/com/example/pq/PqKem.java",
+   "line": 16,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/java/com/example/pq/PqKem.java",
+   "line": 23,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/pq/PqKem.java",
+   "line": 29,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/release/ReleaseSigner.java",
+   "line": 11,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/java/com/example/release/ReleaseSigner.java",
+   "line": 12,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/java/com/example/release/ReleaseSigner.java",
+   "line": 18,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/java/com/example/firmware/RootOfTrust.java",
+   "line": 21,
+   "algorithm": "SLH-DSA",
+   "role": "signature",
+   "param": "SLH-DSA-SHA2-128s"
+  },
+  {
+   "file": "src/java/com/example/firmware/RootOfTrust.java",
+   "line": 22,
+   "algorithm": "SLH-DSA",
+   "role": "signature",
+   "param": "SLH-DSA-SHA2-128s"
+  },
+  {
+   "file": "src/java/com/example/firmware/RootOfTrust.java",
+   "line": 27,
+   "algorithm": "SLH-DSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 17,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 18,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 23,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 30,
+   "algorithm": "RSA",
+   "role": "unknown",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 31,
+   "algorithm": "RSA",
+   "role": "unknown",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/mesh/BcPrimitives.java",
+   "line": 36,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 16,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 17,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 22,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 29,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-521"
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 30,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-521"
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 35,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/java/com/example/mesh/Agreement.java",
+   "line": 42,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/go/signer/rsa.go",
+   "line": 14,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 2048
+  },
+  {
+   "file": "src/go/signer/rsa.go",
+   "line": 19,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/go/signer/rsa.go",
+   "line": 23,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/go/device/ecdsa.go",
+   "line": 10,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/go/device/ecdsa.go",
+   "line": 13,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/go/device/ecdsa.go",
+   "line": 18,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/go/device/ecdsa.go",
+   "line": 23,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/go/kex/ephemeral.go",
+   "line": 11,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/go/kex/ephemeral.go",
+   "line": 13,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/go/pq/kem.go",
+   "line": 10,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/go/pq/kem.go",
+   "line": 22,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 11,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "X25519MLKEM768"
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 12,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 13,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 16,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 16,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 17,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 17,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 18,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/go/server/tls.go",
+   "line": 18,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/go/legacy/checksum.go",
+   "line": 15,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/go/legacy/checksum.go",
+   "line": 20,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/go/legacy/checksum.go",
+   "line": 28,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/go/legacy/checksum.go",
+   "line": 32,
+   "algorithm": "RC4",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/go/keys/ed25519.go",
+   "line": 16,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/go/keys/ed25519.go",
+   "line": 24,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/go/keys/ed25519.go",
+   "line": 28,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 6,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "X25519MLKEM768"
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 6,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 6,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 7,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 7,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/tls_server.c",
+   "line": 7,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 11,
+   "algorithm": "RSA",
+   "role": "unknown",
+   "param": 3072
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 24,
+   "algorithm": "RSA",
+   "role": "unknown",
+   "param": 4096
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 29,
+   "algorithm": "ECDSA",
+   "role": "unknown",
+   "param": "P-384"
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 34,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 40,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/c/keygen.c",
+   "line": 42,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 2048
+  },
+  {
+   "file": "src/c/pq_kem.c",
+   "line": 13,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/c/pq_sign.c",
+   "line": 3,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/c/pq_sign.c",
+   "line": 4,
+   "algorithm": "SLH-DSA",
+   "role": "signature",
+   "param": "SLH-DSA-SHA2-128s"
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 12,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 14,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 24,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 29,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 30,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/c/legacy_keys.c",
+   "line": 39,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/c/digests.c",
+   "line": 6,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/c/digests.c",
+   "line": 15,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/c/digests.c",
+   "line": 23,
+   "algorithm": "RC4",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/c/digests.c",
+   "line": 25,
+   "algorithm": "DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/c/digests.c",
+   "line": 27,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/rust/license.rs",
+   "line": 10,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 2048
+  },
+  {
+   "file": "src/rust/license.rs",
+   "line": 19,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/rust/attest.rs",
+   "line": 12,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/rust/attest.rs",
+   "line": 29,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/rust/node_identity.rs",
+   "line": 7,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/rust/node_identity.rs",
+   "line": 19,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/rust/ring_keys.rs",
+   "line": 7,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/rust/ring_keys.rs",
+   "line": 12,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/rust/ring_keys.rs",
+   "line": 17,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/rust/ring_keys.rs",
+   "line": 23,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/rust/ring_keys.rs",
+   "line": 27,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/rust/kem.rs",
+   "line": 8,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/rust/kem.rs",
+   "line": 21,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/rust/sync.rs",
+   "line": 6,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/rust/sync.rs",
+   "line": 11,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Signing/DocumentSigner.cs",
+   "line": 9,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": 3072
+  },
+  {
+   "file": "src/csharp/Signing/DocumentSigner.cs",
+   "line": 12,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Signing/DocumentSigner.cs",
+   "line": 15,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Signing/DocumentSigner.cs",
+   "line": 18,
+   "algorithm": "RSA",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Ecc/EcKeys.cs",
+   "line": 7,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-384"
+  },
+  {
+   "file": "src/csharp/Ecc/EcKeys.cs",
+   "line": 14,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/csharp/Ecc/EcKeys.cs",
+   "line": 15,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/csharp/Legacy/LegacyFormats.cs",
+   "line": 9,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Legacy/LegacyFormats.cs",
+   "line": 13,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Legacy/LegacyFormats.cs",
+   "line": 19,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/csharp/Legacy/LegacyFormats.cs",
+   "line": 26,
+   "algorithm": "DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/csharp/PostQuantum/PqKeys.cs",
+   "line": 10,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-768"
+  },
+  {
+   "file": "src/csharp/PostQuantum/PqKeys.cs",
+   "line": 15,
+   "algorithm": "ML-KEM",
+   "role": "key-exchange",
+   "param": "ML-KEM-1024"
+  },
+  {
+   "file": "src/csharp/PostQuantum/PqKeys.cs",
+   "line": 21,
+   "algorithm": "ML-DSA",
+   "role": "signature",
+   "param": "ML-DSA-65"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 6,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "mlkem768x25519-sha256"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 6,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "sntrup761x25519-sha512"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 6,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 6,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 7,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 7,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 8,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 8,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 2,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "mlkem768x25519-sha256"
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 2,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 3,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 3,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 9,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 1024
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 9,
+   "algorithm": "SHA1",
+   "role": "hash",
+   "param": null
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 10,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 11,
+   "algorithm": "DSA",
+   "role": "signature",
+   "param": 1024
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 12,
+   "algorithm": "3DES",
+   "role": "cipher",
+   "param": null
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 11,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "X25519MLKEM768"
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 11,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 11,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-384"
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 11,
+   "algorithm": "HYBRID-KEM",
+   "role": "key-exchange",
+   "param": "X25519MLKEM768"
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 11,
+   "algorithm": "X25519",
+   "role": "key-exchange",
+   "param": "X25519"
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 11,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": "P-256"
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 11,
+   "algorithm": "DH",
+   "role": "key-exchange",
+   "param": 3072
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 12,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": "Ed25519"
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 12,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/openssl.cnf",
+   "line": 12,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 8,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 9,
+   "algorithm": "ECDSA",
+   "role": "signature",
+   "param": "P-256"
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 9,
+   "algorithm": "EdDSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/application.properties",
+   "line": 6,
+   "algorithm": "ECDH",
+   "role": "key-exchange",
+   "param": null
+  },
+  {
+   "file": "src/config/application.properties",
+   "line": 6,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/application.properties",
+   "line": 7,
+   "algorithm": "RSA",
+   "role": "signature",
+   "param": null
+  },
+  {
+   "file": "src/config/application.properties",
+   "line": 8,
+   "algorithm": "MD5",
+   "role": "hash",
+   "param": null
+  }
+ ],
+ "negatives": [
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 3,
+   "note": "MD5 in docstring history note"
+  },
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 29,
+   "note": "md5 in a log message"
+  },
+  {
+   "file": "src/python/storage/blobs.py",
+   "line": 34,
+   "note": "md5 in a URL path"
+  },
+  {
+   "file": "src/python/legacy/vault_crypto.py",
+   "line": 32,
+   "note": "RC4 named in a docstring"
+  },
+  {
+   "file": "src/python/ops/provision.py",
+   "line": 25,
+   "note": "algorithms named only to disable them"
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 3,
+   "note": "RSA in a docstring"
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 13,
+   "note": "commented-out RSA key generation"
+  },
+  {
+   "file": "src/python/tools/rotate_keys.py",
+   "line": 26,
+   "note": "algorithm names in CLI help text"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 4,
+   "note": "PRESSURE identifier"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 5,
+   "note": "EC = electrical conductivity register"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 6,
+   "note": "UNIVERSAL contains 'RSA'"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 13,
+   "note": "ec field = electrical conductivity"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 20,
+   "note": "ec variable"
+  },
+  {
+   "file": "src/python/greenhouse/sensors.py",
+   "line": 24,
+   "note": "ec in a function name"
+  },
+  {
+   "file": "src/python/accounts/views.py",
+   "line": 8,
+   "note": "sign_up is a view name"
+  },
+  {
+   "file": "src/python/accounts/views.py",
+   "line": 9,
+   "note": "signature in a docstring"
+  },
+  {
+   "file": "src/python/accounts/views.py",
+   "line": 13,
+   "note": "form field called signature"
+  },
+  {
+   "file": "src/python/migrations/versions/0042_drop_password_md5.py",
+   "line": 14,
+   "note": "column name contains md5"
+  },
+  {
+   "file": "src/python/migrations/versions/0042_drop_password_md5.py",
+   "line": 18,
+   "note": "column name contains md5"
+  },
+  {
+   "file": "src/python/tests/test_token_service.py",
+   "line": 3,
+   "note": "algorithm names in a docstring"
+  },
+  {
+   "file": "src/python/tests/test_token_service.py",
+   "line": 20,
+   "note": "RSA in a test name, verifier is mocked"
+  },
+  {
+   "file": "src/python/tests/test_token_service.py",
+   "line": 32,
+   "note": "sign_up in a test name"
+  },
+  {
+   "file": "src/js/legacy/hashing.js",
+   "line": 3,
+   "note": "MD5 in a comment"
+  },
+  {
+   "file": "src/js/pq/handshake.ts",
+   "line": 5,
+   "note": "algorithm names in a comment"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 4,
+   "note": "RSA in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 5,
+   "note": "MD5 in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 6,
+   "note": "ECDSA in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 9,
+   "note": "RSA in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 10,
+   "note": "MD5 in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 11,
+   "note": "ECDSA in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 14,
+   "note": "RSA in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 15,
+   "note": "MD5 in an i18n string"
+  },
+  {
+   "file": "src/js/i18n/errors.js",
+   "line": 16,
+   "note": "ECDSA in an i18n string"
+  },
+  {
+   "file": "src/js/test/webhook.test.js",
+   "line": 5,
+   "note": "ECDSA in a test description, verifier mocked"
+  },
+  {
+   "file": "src/js/test/webhook.test.js",
+   "line": 6,
+   "note": "ES256 in a test description"
+  },
+  {
+   "file": "src/js/test/webhook.test.js",
+   "line": 11,
+   "note": "MD5 in a test description"
+  },
+  {
+   "file": "src/js/test/webhook.test.js",
+   "line": 13,
+   "note": "md5 prefix in test data"
+  },
+  {
+   "file": "src/js/sports/teams.js",
+   "line": 3,
+   "note": "RSA = FIFA code for South Africa"
+  },
+  {
+   "file": "src/js/sports/teams.js",
+   "line": 21,
+   "note": "RSA country code in a comment"
+  },
+  {
+   "file": "src/js/sports/teams.js",
+   "line": 22,
+   "note": "DESC prefix (looks like DES)"
+  },
+  {
+   "file": "src/java/com/example/pq/PqKem.java",
+   "line": 10,
+   "note": "ML-KEM in a Javadoc comment"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 13,
+   "note": "RC4 = release candidate 4"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 16,
+   "note": "algorithm in a test display name, verifier mocked"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 25,
+   "note": "Md5 in a test method name"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 27,
+   "note": "header name string"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 31,
+   "note": "universal/traversal contain 'rsa'"
+  },
+  {
+   "file": "src/java/com/example/billing/PartnerClientTest.java",
+   "line": 33,
+   "note": "DES_MOINES office name"
+  },
+  {
+   "file": "src/go/keys/ed25519.go",
+   "line": 8,
+   "note": "RSA in a TODO comment"
+  },
+  {
+   "file": "src/go/gitstats/log.go",
+   "line": 11,
+   "note": "SHA1 in a comment"
+  },
+  {
+   "file": "src/go/gitstats/log.go",
+   "line": 13,
+   "note": "struct field named SHA1 (git object id)"
+  },
+  {
+   "file": "src/go/gitstats/log.go",
+   "line": 28,
+   "note": "SHA1 field assignment"
+  },
+  {
+   "file": "src/c/ec_backlight.c",
+   "line": 11,
+   "note": "EC_KEY = embedded-controller keyboard register"
+  },
+  {
+   "file": "src/c/ec_backlight.c",
+   "line": 12,
+   "note": "EC_KEY = embedded-controller keyboard register"
+  },
+  {
+   "file": "src/c/ec_backlight.c",
+   "line": 13,
+   "note": "DSA acronym unrelated to signatures"
+  },
+  {
+   "file": "src/c/ec_backlight.c",
+   "line": 36,
+   "note": "EC_KEY register read"
+  },
+  {
+   "file": "src/rust/sync.rs",
+   "line": 3,
+   "note": "MD5 in a doc comment"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 7,
+   "note": "struct field named rsa (a count)"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 8,
+   "note": "struct field named ecdsa (a count)"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 9,
+   "note": "struct field named md5 (a count)"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 17,
+   "note": "RSA in report text"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 18,
+   "note": "ECDSA in report text"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 19,
+   "note": "MD5 in report text"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 20,
+   "note": "ML-KEM in report text"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 29,
+   "note": "rsa in a test name"
+  },
+  {
+   "file": "src/rust/report.rs",
+   "line": 31,
+   "note": "RSA in a test assertion string"
+  },
+  {
+   "file": "src/csharp/PostQuantum/PqKeys.cs",
+   "line": 20,
+   "note": "ML-DSA in an exception message"
+  },
+  {
+   "file": "src/csharp/Telemetry/PressureMonitor.cs",
+   "line": 8,
+   "note": "ECDsa in a doc comment"
+  },
+  {
+   "file": "src/csharp/Telemetry/PressureMonitor.cs",
+   "line": 12,
+   "note": "PRESSURE identifier"
+  },
+  {
+   "file": "src/csharp/Telemetry/PressureMonitor.cs",
+   "line": 22,
+   "note": "DES in a product line name"
+  },
+  {
+   "file": "src/csharp/Telemetry/PressureMonitor.cs",
+   "line": 27,
+   "note": "ec variable (conductivity)"
+  },
+  {
+   "file": "src/csharp/Telemetry/PressureMonitor.cs",
+   "line": 29,
+   "note": "MD5 in a log message"
+  },
+  {
+   "file": "src/config/sshd_config",
+   "line": 2,
+   "note": "algorithm names in a comment"
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 7,
+   "note": "algorithm names in a comment"
+  },
+  {
+   "file": "src/config/ssh_config",
+   "line": 17,
+   "note": "algorithm name in a comment"
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 2,
+   "note": "algorithm names in a comment"
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 16,
+   "note": "md5 in a comment"
+  },
+  {
+   "file": "src/config/nginx.conf",
+   "line": 20,
+   "note": "md5 in a URL path"
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 3,
+   "note": "md5 in a URL"
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 13,
+   "note": "MD5 in a comment"
+  },
+  {
+   "file": "src/config/app.yaml",
+   "line": 19,
+   "note": "ec = electrical conductivity"
+  },
+  {
+   "file": "src/config/application.properties",
+   "line": 9,
+   "note": "RC4 = release candidate 4"
+  }
+ ]
+}
