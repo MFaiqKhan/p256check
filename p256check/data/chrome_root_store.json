@@ -1,7 +1,7 @@
 {
 "source": "https://chromium.googlesource.com/chromium/src/+/main/net/data/ssl/chrome_root_store/",
 "version_major": 45,
-"fetched": "2026-12-05T21:23:34Z",
+"fetched": "2026-12-05T21:39:15Z",
 "anchors": [
 {
 "sha256": "55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066",

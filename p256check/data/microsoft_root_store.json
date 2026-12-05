@@ -1,7 +1,7 @@
 {
 "source": "https://ccadb.my.salesforce-sites.com/microsoft/IncludedCACertificateReportForMSFTCSV",
 "certs_from": "http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/<SHA-1>.crt",
-"fetched": "2026-12-05T21:24:02Z",
+"fetched": "2026-12-05T21:39:20Z",
 "anchors": [
 {
 "sha256": "8ac552ad577e37ad2c6808d72aa331d6a96b4b3febff34ce9bc0578e08055ec3",
