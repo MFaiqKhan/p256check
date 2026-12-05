@@ -4,7 +4,7 @@ window.P256CHECK = {
   // Empty: the checker answers from the daily scoreboard and shows the one-line command for other hosts.
   api: "",
   // Public repository, used for links and the install line.
-  repo: "",
+  repo: "https://github.com/MFaiqKhan/p256check",
   // Form for bulk checks and renewal alerts (Tally, Google Forms, a GitHub issue template ...).
   alertUrl: "",
   // Package name for the install lines.
