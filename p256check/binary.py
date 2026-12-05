@@ -233,6 +233,26 @@ _RUST_CRATE = re.compile(rb"(?:index\.crates\.io-[0-9a-f]+|crates\.io-[0-9a-f]+|
 _PRINTABLE = re.compile(rb"[\x21-\x7e]{4,120}")
 _OPENSSL_VER = re.compile(rb"OpenSSL (\d+\.\d+\.\d+[a-z]?)")
 
+
+def _plausible_name(s: str, ends_cleanly: bool) -> bool:
+    """A bare string in a compiled file counts as an algorithm name only if it looks like one.
+
+    Random bytes (compressed data, images, keys) hold many short printable runs: in 2 MB of noise
+    about 3% of samples had a run such as "lmS-", "HsS_", "rsA/", "Des3" or "SHA1" that the name
+    rules accept; 1,000 more samples still gave 2 at five characters ("LMs-A", "MldSA"). Real names
+    never end in a separator, and short ones (under 8 characters) end with the C string terminator
+    (or a space, in messages); the 4-character ones (SHA1, ecdh, X448, 3DES) are also in one case.
+    Real names often mix cases (EdDSA, brainpoolP256r1, SLH-DSA-SHA2-128f), so case is checked only at 4.
+    """
+    if s[-1] in "-_./+@" or not re.fullmatch(r"[\w@.+/-]+", s):
+        return False
+    if len(s) < 8 and not ends_cleanly:
+        return False
+    if len(s) == 4:
+        letters = "".join(c for c in s if c.isalpha())
+        return letters.islower() or letters.isupper()
+    return True
+
 LIB_NAME = re.compile(r"(?:^|/)lib(?:crypto|ssl|gnutls|nettle|hogweed|gcrypt|sodium|oqs|mbedcrypto|mbedtls|wolfssl"
                       r"|botan|nss3|freebl|softokn|aws-lc)", re.I)
 
@@ -303,7 +323,7 @@ def scan_binary(path: str, data: bytes) -> list[Finding]:
                 add(fam, None, f"symbol {s}", role)
                 break
         else:
-            if len(s) <= 40 and re.fullmatch(r"[\w@.+/-]+", s):
+            if len(s) <= 40 and _plausible_name(s, data[m.end():m.end() + 1] in (b"\0", b" ")):
                 for h in classify(s, strict=True):
                     if h.family in ("AES", "ChaCha20", "SHA2", "SHA3", "HMAC"):
                         continue

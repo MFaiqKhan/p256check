@@ -46,7 +46,8 @@ def split_files():
 
 
 def evaluate(split="all", tol_loose=2):
-    labels = json.load(open(os.path.join(CORPUS, "labels.json")))
+    with open(os.path.join(CORPUS, "labels.json")) as fh:
+        labels = json.load(fh)
     which = split_files()
     keep = lambda f: split == "all" or which.get(f) == split
     findings, _ = scan_path(os.path.join(CORPUS, "src"))

@@ -259,7 +259,19 @@ class Binary(unittest.TestCase):
         self.assertIn("ML-DSA", {f.family for f in binary.scan_binary("app", blob)})
 
     def test_random_bytes_find_nothing(self):
-        self.assertEqual(binary.scan_binary("app", os.urandom(2_000_000)), [])
+        # Fixed seeds, so the result never depends on luck. Before the fix these eight seeds (of
+        # 0-299) gave a false name: HsS_, lmS-, HSs_, Des3, k256, dHX+, rsA/, SHA1.
+        import random
+        for seed in (45, 65, 77, 116, 157, 251, 278, 294):
+            with self.subTest(seed=seed):
+                self.assertEqual(binary.scan_binary("app", random.Random(seed).randbytes(2_000_000)), [])
+
+    def test_short_strings_need_one_case_and_a_clean_end(self):
+        names = lambda blob: {f.family for f in binary.scan_binary("app", blob)}
+        self.assertEqual(names(b"\x01lms_\x02\x01HsS_\x03\x01rsA/\x05\x01dHX+\x06\x01Des3\x00"), set())
+        self.assertEqual(names(b"\x01SHA1\x07"), set())               # no terminator: noise
+        self.assertEqual(names(b"\x00SHA1\x00\x00ecdh\x00\x00X448 x"), {"SHA1", "ECDH", "X448"})
+        self.assertEqual(names(b"\x00brainpoolP256r1\x00\x00EdDSA\x00"), {"ECC", "EdDSA"})
 
     @unittest.skipUnless(os.path.exists("/usr/lib/libcrypto.so.3"), "needs a system libcrypto")
     def test_system_libcrypto_is_capability(self):

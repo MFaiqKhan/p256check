@@ -50,7 +50,9 @@ def pin(size: int):
 
 def read_list(path=LIST):
     meta, rows = "", []
-    for line in open(path):
+    with open(path) as fh:
+        lines = fh.read().splitlines()
+    for line in lines:
         if line.startswith("#"):
             meta = line[1:].strip()
         elif line.strip():
