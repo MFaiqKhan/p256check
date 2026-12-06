@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:39:24Z",
+ "generated": "2026-12-06T00:33:06Z",
  "cutoff": "2027-03-15",
  "rule": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
  "store_version": 45,
@@ -25,7 +25,7 @@
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 1
   }
  },
- "changes_since": null,
+ "changes_since": "2026-12-05",
  "changes": [],
  "groups": [
   {
@@ -82,7 +82,124 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-14",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-12",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "openai.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "godaddy.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "amazon.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "digicert.com",
+       "godaddy.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com"
+      ],
+      "wild": [
+       "letsencrypt.org",
+       "sectigo.com",
+       "pki.goog",
+       "digicert.com",
+       "amazon.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-12, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at openai.com allows only amazon.com, digicert.com, godaddy.com, letsencrypt.org, pki.goog, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "chatgpt.com",
@@ -135,7 +252,48 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-18",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-16",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-16, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.openai.com",
@@ -188,7 +346,124 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-01",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "openai.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "godaddy.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "amazon.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "digicert.com",
+       "godaddy.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com"
+      ],
+      "wild": [
+       "letsencrypt.org",
+       "sectigo.com",
+       "pki.goog",
+       "digicert.com",
+       "amazon.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-01, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at openai.com allows only amazon.com, digicert.com, godaddy.com, letsencrypt.org, pki.goog, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "anthropic.com",
@@ -244,7 +519,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR1 (Let's Encrypt)",
+      "expires": "2027-02-01",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "claude.ai",
@@ -300,7 +592,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-08",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR1 (Let's Encrypt)",
+      "expires": "2027-02-06",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.anthropic.com",
@@ -353,7 +662,112 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-19",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-17",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "api.anthropic.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR1 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-17, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at api.anthropic.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "x.ai",
@@ -406,7 +820,141 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-05",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-03-05",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "x.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:caa-reports@x.ai"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-03-05, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at x.ai allows only amazon.com, comodoca.com, digicert.com, globalsign.com, letsencrypt.org, pki.goog, sectigo.com, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=31536000"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "grok.com",
@@ -459,7 +1007,123 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-13",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-11",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "grok.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:caa-reports@x.ai"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-11, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at grok.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": false,
+      "raw": "max-age=31536000; includeSubDomains"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.x.ai",
@@ -512,7 +1176,141 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-02",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-03-02",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "x.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:caa-reports@x.ai"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-03-02, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at x.ai allows only amazon.com, comodoca.com, digicert.com, globalsign.com, letsencrypt.org, pki.goog, sectigo.com, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=31536000"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "gemini.google.com",
@@ -565,7 +1363,57 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "google.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at google.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "generativelanguage.googleapis.com",
@@ -618,7 +1466,57 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "googleapis.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at googleapis.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "mistral.ai",
@@ -671,7 +1569,118 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-09",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-07",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "mistral.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-07, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at mistral.ai allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 15552000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=15552000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.mistral.ai",
@@ -724,7 +1733,118 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-21",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-19",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "mistral.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-19, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at mistral.ai allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 15552000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=15552000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "huggingface.co",
@@ -773,7 +1893,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-08-14",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "openrouter.ai",
@@ -826,7 +1954,48 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-04",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-03-04",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-03-04, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 63072000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=63072000"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "perplexity.ai",
@@ -879,7 +2048,159 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-02",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-03-02",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "perplexity.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:security@perplexity.ai"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "godaddy.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "godaddy.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "godaddy.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ],
+      "wild": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "godaddy.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-03-02, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at perplexity.ai allows only amazon.com, comodoca.com, digicert.com, godaddy.com, letsencrypt.org, pki.goog, sectigo.com, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "cohere.com",
@@ -935,7 +2256,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-24",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.cohere.com",
@@ -991,7 +2320,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-18",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "together.ai",
@@ -1044,7 +2381,118 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-28",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "together.ai",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR1 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at together.ai allows only amazon.com, comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "groq.com",
@@ -1100,7 +2548,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-05",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.groq.com",
@@ -1153,7 +2609,129 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-04",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-02",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "groq.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:security@groq.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-02, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at groq.com allows only amazon.com, comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 15552000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=15552000"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "deepseek.com",
@@ -1202,7 +2780,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-29",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "api.deepseek.com",
@@ -1251,7 +2837,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-11",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "replicate.com",
@@ -1304,7 +2898,48 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-30",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-28",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-28, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 15552000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=15552000"
+     },
+     "checked_at": "2026-12-06T00:33:02Z"
     },
     {
      "host": "elevenlabs.io",
@@ -1353,7 +2988,15 @@
       "p256_ca": [],
       "root": "GTS Root R1 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-21",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "stability.ai",
@@ -1409,7 +3052,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-08",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "midjourney.com",
@@ -1462,7 +3113,43 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-23",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-21",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "openssl"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-21, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "character.ai",
@@ -1515,7 +3202,43 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-03-03",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-03-03, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "cursor.com",
@@ -1571,7 +3294,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-27",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     }
    ]
   },
@@ -1629,7 +3360,99 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-30",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-4096",
+      "issuer": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+      "expires": "2027-02-27",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "github.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       }
+      ],
+      "issuers": [
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ],
+      "wild": [
+       "digicert.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-27, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at github.com allows only digicert.com, globalsign.com, letsencrypt.org, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Sectigo had published no plan for its P-256 intermediates (E36, E40) as of 6 December 2026. Its RSA chains are not affected: ask for an RSA certificate, or ask Sectigo for an ECDSA chain without a P-256 key.",
+       "source": null
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubdomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "api.github.com",
@@ -1682,7 +3505,99 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-28",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-4096",
+      "issuer": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+      "expires": "2027-01-05",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "github.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       }
+      ],
+      "issuers": [
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ],
+      "wild": [
+       "digicert.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-25, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at github.com allows only digicert.com, globalsign.com, letsencrypt.org, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Sectigo had published no plan for its P-256 intermediates (E36, E40) as of 6 December 2026. Its RSA chains are not affected: ask for an RSA certificate, or ask Sectigo for an ECDSA chain without a P-256 key.",
+       "source": null
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubdomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "gitlab.com",
@@ -1731,7 +3646,15 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-26",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "bitbucket.org",
@@ -1791,7 +3714,106 @@
       ],
       "root": "Amazon Root CA 3"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-08",
+     "worst": "blocked",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "Amazon RSA 2048 S24",
+      "expires": "2027-05-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "bitbucket.org",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:root@bitbucket.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       }
+      ],
+      "issuers": [
+       "amazon.com",
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org"
+      ],
+      "wild": [
+       "amazon.com",
+       "digicert.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (Amazon RSA 2048 S24) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "deadline",
+       "text": "Replace the certificate before 23 February 2027 (Windows): it stays valid past the cutoff, so its normal renewal comes too late."
+      },
+      {
+       "kind": "windows",
+       "text": "Windows removes trust in Amazon Root CA 3 (a P-256 root) on 23 February 2027, 20 days before Chrome: programs that use Windows' own certificate checks fail first."
+      },
+      {
+       "kind": "hsts",
+       "text": "HSTS is on, so browsers show no 'proceed anyway' link: if the certificate is not replaced in time the site is unreachable, not just warned about."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at bitbucket.org allows only amazon.com, digicert.com, globalsign.com, letsencrypt.org. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "AWS Certificate Manager picks the intermediate itself and lets no one choose it. An RSA certificate (key algorithm RSA_2048) comes from Amazon's RSA intermediates, which no rule affects. AWS had said nothing about this rule as of 6 December 2026.",
+       "source": "https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate-characteristics.html"
+      }
+     ],
+     "hsts": {
+      "max_age": 63072000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=63072000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "npmjs.com",
@@ -1844,7 +3866,130 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-09",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-07",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "npmjs.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "sectigo.com",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-07, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at npmjs.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, sectigo.com, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "registry.npmjs.org",
@@ -1897,7 +4042,113 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-22",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-20",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "npmjs.org",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-20, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at npmjs.org allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "pypi.org",
@@ -1949,7 +4200,15 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2025-12-28",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "files.pythonhosted.org",
@@ -1998,7 +4257,15 @@
       "p256_ca": [],
       "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-25",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "crates.io",
@@ -2050,7 +4317,15 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-01-15",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "hub.docker.com",
@@ -2106,7 +4381,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-01",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR2 (Let's Encrypt)",
+      "expires": "2027-01-30",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "stackoverflow.com",
@@ -2162,7 +4454,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-04",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR2 (Let's Encrypt)",
+      "expires": "2027-03-04",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "vercel.com",
@@ -2218,7 +4527,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-27",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "netlify.com",
@@ -2270,7 +4587,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-02-06",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "supabase.com",
@@ -2326,7 +4651,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-12",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "fly.io",
@@ -2382,7 +4715,16 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-01",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": null,
+      "error": "server alert 49"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "render.com",
@@ -2435,7 +4777,98 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-17",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-15",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "render.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:security@render.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       }
+      ],
+      "issuers": [
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog"
+      ],
+      "wild": [
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR1 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-15, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at render.com allows only digicert.com, letsencrypt.org, pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "heroku.com",
@@ -2491,7 +4924,15 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-08",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "go.dev",
@@ -2540,7 +4981,15 @@
       "p256_ca": [],
       "root": "GTS Root R1 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-11",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "proxy.golang.org",
@@ -2593,7 +5042,63 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "golang.org",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "letsencrypt.org",
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at golang.org allows only letsencrypt.org, pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "rubygems.org",
@@ -2645,7 +5150,15 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-02-05",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     }
    ]
   },
@@ -2699,7 +5212,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-08-19",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "console.aws.amazon.com",
@@ -2748,7 +5269,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-20",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "cloud.google.com",
@@ -2801,7 +5330,62 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "google.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at google.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=31536000"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "console.cloud.google.com",
@@ -2854,7 +5438,62 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "google.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at google.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": false,
+      "preload": false,
+      "raw": "max-age=31536000"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "azure.microsoft.com",
@@ -2913,7 +5552,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-16",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "portal.azure.com",
@@ -2972,7 +5619,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-28",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "cloudflare.com",
@@ -3025,7 +5680,123 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-01",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "cloudflare.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:tls-abuse@cloudflare.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-01, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at cloudflare.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 15780000,
+      "include_subdomains": true,
+      "preload": false,
+      "raw": "max-age=15780000; includeSubDomains"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "dash.cloudflare.com",
@@ -3078,7 +5849,123 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-15",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-13",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "cloudflare.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:tls-abuse@cloudflare.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-13, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at cloudflare.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 86400,
+      "include_subdomains": true,
+      "preload": false,
+      "raw": "max-age=86400; includeSubDomains"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "digitalocean.com",
@@ -3131,7 +6018,136 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-09",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-07",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "digitalocean.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:security@digitalocean.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "awstrust.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
+       }
+      ],
+      "issuers": [
+       "awstrust.com",
+       "comodoca.com",
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ],
+      "wild": [
+       "comodoca.com",
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-07, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at digitalocean.com allows only awstrust.com, comodoca.com, digicert.com, globalsign.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "akamai.com",
@@ -3183,7 +6199,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-04",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2027-04-20",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "fastly.com",
@@ -3232,7 +6265,15 @@
       "p256_ca": [],
       "root": "Starfield Root Certificate Authority - G2 (Starfield Technologies, Inc.)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-03",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "oracle.com",
@@ -3284,7 +6325,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-20",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "ibm.com",
@@ -3336,7 +6385,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-09",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2027-04-25",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "hetzner.com",
@@ -3388,7 +6454,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-07-15",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "ovhcloud.com",
@@ -3444,7 +6518,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-30",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-4096",
+      "issuer": "YR1 (Let's Encrypt)",
+      "expires": "2026-12-30",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     }
    ]
   },
@@ -3502,7 +6593,57 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "google.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at google.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "youtube.com",
@@ -3555,7 +6696,62 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR2 (Google Trust Services)",
+      "expires": "2027-01-26",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "youtube.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       }
+      ],
+      "issuers": [
+       "pki.goog"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR2 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-26, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at youtube.com allows only pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:03Z"
     },
     {
      "host": "facebook.com",
@@ -3607,7 +6803,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-14",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2026-12-13",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "instagram.com",
@@ -3659,7 +6872,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-14",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2026-12-13",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "whatsapp.com",
@@ -3711,7 +6941,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-14",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2026-12-13",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "x.com",
@@ -3767,7 +7014,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-13",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "linkedin.com",
@@ -3819,7 +7074,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-22",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "reddit.com",
@@ -3871,7 +7134,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-08-21",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "wikipedia.org",
@@ -3927,7 +7198,15 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-04",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "amazon.com",
@@ -3979,7 +7258,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-09-20",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "apple.com",
@@ -4035,7 +7322,64 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-16",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "Apple Public EV Server RSA CA 1 - G1 (Apple Inc.)",
+      "expires": "2027-02-11",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "apple.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:contact_pki@apple.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.apple.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.apple.com"
+       }
+      ],
+      "issuers": [
+       "pki.apple.com"
+      ],
+      "wild": [
+       "pki.apple.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (Apple Public EV Server RSA CA 1 - G1 (Apple Inc.)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-09, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at apple.com allows only pki.apple.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "microsoft.com",
@@ -4094,7 +7438,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-10-22",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "netflix.com",
@@ -4146,7 +7498,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-02-18",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2027-01-06",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "tiktok.com",
@@ -4198,7 +7567,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-11-20",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "bing.com",
@@ -4257,7 +7634,16 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:23Z"
+     "leaf_issued": "2026-12-01",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": null,
+      "error": "[Errno 104] Connection reset by peer"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     }
    ]
   },
@@ -4318,7 +7704,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-07",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "zoom.us",
@@ -4370,7 +7764,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-14",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "notion.so",
@@ -4423,7 +7825,47 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-11",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-10",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR1 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-10, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "figma.com",
@@ -4472,7 +7914,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 4"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-12-04",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "atlassian.com",
@@ -4521,7 +7971,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-07-27",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "salesforce.com",
@@ -4573,7 +8031,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-09-23",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "stripe.com",
@@ -4622,7 +8088,24 @@
       "p256_ca": [],
       "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-23",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert G5 TLS RSA4096 SHA384 2021 CA1 (DigiCert, Inc.)",
+      "expires": "2027-05-09",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "api.stripe.com",
@@ -4674,7 +8157,15 @@
       "p256_ca": [],
       "root": "DigiCert Assured ID Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-02",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "paypal.com",
@@ -4726,7 +8217,15 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-09-24",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "shopify.com",
@@ -4779,7 +8278,42 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-08",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-06",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (WR1 (Google Trust Services)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-06, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": null,
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "dropbox.com",
@@ -4828,7 +8362,15 @@
       "p256_ca": [],
       "root": "DigiCert TLS ECC P384 Root G5 (DigiCert, Inc.)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-05",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "discord.com",
@@ -4881,7 +8423,48 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-27",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-01-25",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-25, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "okta.com",
@@ -4930,7 +8513,15 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-04",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "auth0.com",
@@ -4986,7 +8577,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-13",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR2 (Let's Encrypt)",
+      "expires": "2027-02-11",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "twilio.com",
@@ -5035,7 +8643,16 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-28",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": null,
+      "error": "server alert 0"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     }
    ]
   },
@@ -5093,7 +8710,93 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-10",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "WR1 (Google Trust Services)",
+      "expires": "2027-02-08",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "fbi.gov",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "entrust.net"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       }
+      ],
+      "issuers": [
+       "entrust.net",
+       "pki.goog",
+       "sectigo.com",
+       "amazon.com",
+       "letsencrypt.org",
+       "digicert.com"
+      ],
+      "wild": null
+     },
+     "advice": [
+      {
+       "kind": "cloudflare",
+       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
+       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-02-08, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at fbi.gov allows only entrust.net, pki.goog, sectigo.com, amazon.com, letsencrypt.org, digicert.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
+       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubDomains; preload"
+     },
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "cisa.gov",
@@ -5145,7 +8848,24 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G3 (DigiCert Inc)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-08-17",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
+      "expires": "2027-03-03",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "nsa.gov",
@@ -5201,7 +8921,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "nist.gov",
@@ -5257,7 +8985,24 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-12-04",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-2048",
+      "issuer": "YR1 (Let's Encrypt)",
+      "expires": "2027-03-04",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "whitehouse.gov",
@@ -5313,7 +9058,15 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-05",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "login.gov",
@@ -5369,7 +9122,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-03",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "irs.gov",
@@ -5418,7 +9179,15 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-11-19",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "usa.gov",
@@ -5474,7 +9243,15 @@
       "p256_ca": [],
       "root": "ISRG Root X1 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-06",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:05Z"
     },
     {
      "host": "nasa.gov",
@@ -5530,7 +9307,15 @@
       "p256_ca": [],
       "root": "ISRG Root X2 (Internet Security Research Group)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-10-12",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "rsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "gov.uk",
@@ -5582,7 +9367,15 @@
       "p256_ca": [],
       "root": "GlobalSign"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2025-11-26",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "canada.ca",
@@ -5631,7 +9424,15 @@
       "p256_ca": [],
       "root": "Sectigo Public Server Authentication Root R46 (Sectigo Limited)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-01-14",
+     "worst": "ok",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:04Z"
     },
     {
      "host": "europa.eu",
@@ -5680,7 +9481,15 @@
       "p256_ca": [],
       "root": "GlobalSign Root R46 (GlobalSign nv-sa)"
      },
-     "checked_at": "2026-12-05T21:39:24Z"
+     "leaf_issued": "2026-08-11",
+     "worst": "ok",
+     "p384_key_exchange": true,
+     "other_cert": {
+      "kind": "ecdsa",
+      "present": false
+     },
+     "advice": [],
+     "checked_at": "2026-12-06T00:33:05Z"
     }
    ]
   }
