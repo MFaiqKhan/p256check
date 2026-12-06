@@ -63,7 +63,7 @@ def handle(query: str, client: str) -> tuple[int, dict]:
     if not _busy.acquire(timeout=20):
         return 503, {"error": "busy; try again shortly"}
     try:
-        body = p256.row(p256.check(host, timeout=6.0, public_only=True))
+        body = p256.row(p256.check(host, timeout=6.0, public_only=True, extras=True))
     except p256.CheckError as e:
         return 200, {"host": host, "status": "error", "error": str(e)}
     except Exception as e:  # a malformed certificate must not take the service down

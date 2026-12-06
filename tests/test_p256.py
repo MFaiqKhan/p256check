@@ -20,6 +20,8 @@ from p256check import p256  # noqa: E402
 HAVE_OPENSSL = shutil.which("openssl") is not None
 KEYS = {"P-256": ["-algorithm", "EC", "-pkeyopt", "ec_paramgen_curve:P-256"],
         "P-384": ["-algorithm", "EC", "-pkeyopt", "ec_paramgen_curve:P-384"],
+        "P-521": ["-algorithm", "EC", "-pkeyopt", "ec_paramgen_curve:P-521"],
+        "Ed25519": ["-algorithm", "ED25519"],
         "RSA": ["-algorithm", "RSA", "-pkeyopt", "rsa_keygen_bits:2048"]}
 
 
@@ -40,11 +42,14 @@ class PKI:
         return name
 
     def cert(self, cn, key, issuer=None, ca=True, not_after="20300101000000Z", not_before="20260101000000Z",
-             aia=None):
-        """issuer: (cert_name, key_name) or None for self-signed. Returns DER bytes and the PEM file name."""
+             aia=None, ski="hash", digest=None, sigopt=(), basic=True):
+        """issuer: (cert_name, key_name) or None for self-signed. Returns DER bytes and the PEM file name.
+        ski: 'hash' or a hex value (to forge a key identifier); digest/sigopt: signature options;
+        basic=False leaves out basicConstraints."""
         name = f"c{self.n}"
         self.n += 1
-        ext = [f"basicConstraints=critical,CA:{'TRUE' if ca else 'FALSE'}", "subjectKeyIdentifier=hash"]
+        ext = ([f"basicConstraints=critical,CA:{'TRUE' if ca else 'FALSE'}"] if basic else []) + \
+            [f"subjectKeyIdentifier={ski if ski == 'hash' else ':'.join(ski[i:i + 2] for i in range(0, len(ski), 2))}"]
         if issuer:
             ext.append("authorityKeyIdentifier=keyid:always")
         if aia:
@@ -56,8 +61,9 @@ class PKI:
         self.run("req", "-new", "-key", f"{key}.key", "-subj", f"/CN={cn}", "-out", f"{name}.csr")
         sign = (["-signkey", f"{key}.key"] if not issuer
                 else ["-CA", f"{issuer[0]}.pem", "-CAkey", f"{issuer[1]}.key", "-set_serial", str(1000 + self.n)])
-        self.run("x509", "-req", "-in", f"{name}.csr", *sign, "-extfile", f"{name}.ext", "-not_before", not_before,
-                 "-not_after", not_after, "-out", f"{name}.pem")
+        extra = ([f"-{digest}"] if digest else []) + [x for o in sigopt for x in ("-sigopt", o)]
+        self.run("x509", "-req", "-in", f"{name}.csr", *sign, *extra, "-extfile", f"{name}.ext", "-not_before",
+                 not_before, "-not_after", not_after, "-out", f"{name}.pem")
         self.run("x509", "-in", f"{name}.pem", "-outform", "DER", "-out", f"{name}.der")
         with open(os.path.join(self.dir, f"{name}.der"), "rb") as fh:
             return fh.read(), name

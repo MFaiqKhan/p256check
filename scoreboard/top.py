@@ -7,8 +7,12 @@ The list is pinned on purpose: day-to-day changes then come from certificates, n
 ranking. For each domain the apex is tried first, then www. One TLS handshake reads the chain;
 a second offers only ML-KEM groups. Missing intermediates come from AIA, as in `p256check HOST`.
 
-Writes docs/data/top.json (summary plus one compact row per domain) and adds one entry per day to
-docs/data/top_history.json (counts, and one status letter per domain in list order).
+For every site at risk, one more TLS 1.2 handshake asks for a certificate of the other kind (RSA next
+to ECDSA): many servers hold both, and a safe second certificate is the quickest fix.
+
+Writes docs/data/top.json (summary plus one compact row per domain), docs/data/top.csv and
+docs/data/summary.json (for citing and downloading), and adds one entry per day to
+docs/data/top_history.json (counts, counts per P-256 CA, and one status letter per domain in list order).
 Status letters: B blocked, R renewal at risk, A depends on path, O not affected, N no root, X no answer.
 """
 from __future__ import annotations
@@ -24,7 +28,7 @@ from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
-from p256check import p256  # noqa: E402
+from p256check import advice, p256  # noqa: E402
 
 LIST = os.path.join(HERE, "top.txt")
 OUT = os.path.join(os.path.dirname(HERE), "docs", "data")
@@ -61,25 +65,45 @@ def read_list(path=LIST):
     return meta, rows
 
 
+RULE_DAY = "2026-12-03"          # Chrome's announcement: a P-256 chain issued since then was issued knowingly
+OTHER = {"ok": "S", "blocked": "B", "renewal-at-risk": "R", "alt-path": "A"}   # S = safe second certificate
+
+
 def one(dom: str, timeout: float, chrome, ms):
     errs = []
     for host in (dom, "www." + dom):
         try:
             r = p256.check(host, timeout, public_only=True, store=chrome, ms_store=ms)
-            return host, r
         except p256.CheckError as e:
             errs.append(str(e))
+            continue
+        if p256.worst(r) in p256.AT_RISK:
+            try:
+                r["other_cert"] = p256.other_cert(host, 443, r["ip"], r["leaf"], chrome, ms,
+                                                  lambda u: p256.http_get(u, True), timeout)
+            except Exception as e:      # never lose the main verdict over the extra probe
+                r["other_cert"] = {"error": str(e)}
+        return host, r
     return None, errs[-1]
 
 
 def compact(rank, dom, host, r):
+    """[rank, domain, host_if_www, chrome, edge, windows, p256_ca, leaf_expires, pq, leaf_issued, other, cdn]
+    other: S safe second certificate, B/R/A an at-risk one, - none, ? unknown, null not probed.
+    cdn: 'cf' for a Cloudflare Universal certificate (Cloudflare picks its CA), else null."""
     if host is None:
-        return [rank, dom, None, "X", "X", "X", None, None, None]
+        return [rank, dom, None, "X", "X", "X", None, None, None, None, None, None]
     ms = r.get("microsoft") or {}
     ca = (r.get("p256_ca") or ms.get("edge", {}).get("p256_ca") or [None])[0]
+    oc = r.get("other_cert")
+    other = None if oc is None else (OTHER.get(oc.get("worst"), "?") if oc.get("present") else
+                                     "-" if oc.get("present") is False else "?")
+    cf = bool(ca) and ("Cloudflare TLS Issuing" in ca or
+                       (advice.on_cloudflare(r.get("ip")) and ca.startswith(("WE1 ", "WE2 "))))
     return [rank, dom, None if host == dom else host, CODE[r["status"]],
             CODE[ms.get("edge", {}).get("status", "error")], CODE[ms.get("windows", {}).get("status", "error")],
-            ca, r["leaf"]["not_after"], (r.get("key_exchange") or {}).get("pq")]
+            ca, r["leaf"]["not_after"], (r.get("key_exchange") or {}).get("pq"), r["leaf"].get("not_before"),
+            other, "cf" if cf else None]
 
 
 def tally(rows, col):
@@ -102,10 +126,15 @@ def scan(workers: int, timeout: float, limit: int | None, out_dir: str):
     seconds = round(time.time() - t0)
     now = datetime.now(timezone.utc)
     ok = [r for r in rows if r[3] != "X"]
-    by_ca = {}
+    by_ca, by_ca_status, since = {}, {}, {}
     for r in rows:
         if r[3] in "BRA" and r[6]:
             by_ca[r[6]] = by_ca.get(r[6], 0) + 1
+            st = by_ca_status.setdefault(r[6], {})
+            st[r[3]] = st.get(r[3], 0) + 1
+        if r[3] == "B" and r[9] and r[9] >= RULE_DAY:
+            since[r[6]] = since.get(r[6], 0) + 1
+    risk = [r for r in ok if r[3] in "BR"]
     bands = {}
     for lo, hi in ((1, 1000), (1001, 10000), (10001, 100000), (100001, 1000000)):
         sel = [r for r in ok if lo <= r[0] <= hi]
@@ -115,6 +144,16 @@ def scan(workers: int, timeout: float, limit: int | None, out_dir: str):
                "chrome": tally(ok, 3), "edge": tally(ok, 4), "windows": tally(ok, 5),
                "p256_ca": sum(r[3] in "BR" for r in ok), "windows_p256_root": sum(r[5] in "BR" for r in ok),
                "pq": sum(bool(r[8]) for r in ok), "by_p256_ca": dict(sorted(by_ca.items(), key=lambda kv: -kv[1])),
+               "by_p256_ca_status": by_ca_status,
+               "blocked_issued_since_rule": {"since": RULE_DAY, "total": sum(since.values()),
+                                             "by_ca": dict(sorted(since.items(), key=lambda kv: -kv[1]))},
+               "second_cert": {"at_risk": len(risk), "safe": sum(r[10] == "S" for r in risk),
+                               # outside Cloudflare's Universal SSL a safe second certificate is a fix in the
+                               # operator's hands (stop serving the ECDSA one); Cloudflare serves ECDSA first
+                               "safe_operator_fixable": sum(r[10] == "S" and r[11] != "cf" for r in risk),
+                               "at_risk_too": sum(r[10] in ("B", "R", "A") for r in risk),
+                               "none": sum(r[10] == "-" for r in risk), "unknown": sum(r[10] in ("?", None) for r in risk)},
+               "cloudflare_universal": sum(r[11] == "cf" for r in risk),
                "by_rank": bands, "seconds": seconds}
 
     os.makedirs(out_dir, exist_ok=True)
@@ -141,22 +180,43 @@ def scan(workers: int, timeout: float, limit: int | None, out_dir: str):
         history = [h for h in history if h["date"] != day] + [
             {"date": day, "list": meta, "answered": len(ok), "p256_ca": summary["p256_ca"],
              "windows_p256_root": summary["windows_p256_root"], "blocked": summary["chrome"].get("blocked", 0),
-             "pq": summary["pq"], "chrome": chrome_s, "windows": win_s}]
+             "pq": summary["pq"], "by_ca": summary["by_p256_ca"],
+             "blocked_since_rule": summary["blocked_issued_since_rule"]["total"], "chrome": chrome_s, "windows": win_s}]
     doc = {"generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "list": meta, "cutoff": p256.CUTOFF.strftime("%Y-%m-%d"),
            "windows_cutoff": p256.WINDOWS_CUTOFF.strftime("%Y-%m-%d"), "chrome_store_version": chrome.version,
            "microsoft_store_fetched": ms.fetched, "summary": summary,
            "changes_since": prev["date"] if prev else None, "changes": changes,
-           "columns": ["rank", "domain", "host_if_www", "chrome", "edge", "windows", "p256_ca", "leaf_expires", "pq"],
-           "rows": rows}
+           "columns": COLUMNS, "rows": rows}
     name = "top.json" if not limit else f"top-sample-{limit}.json"
     with open(os.path.join(out_dir, name), "w") as fh:
         json.dump(doc, fh, separators=(",", ":"))
     if not limit:
         with open(hist_path, "w") as fh:
             json.dump(history, fh, separators=(",", ":"))
+        write_exports(doc, out_dir)
     print(json.dumps(summary, indent=1))
     for c in changes[:50]:
         print(f"changed: #{c['rank']} {c['domain']} ({c['for']}) {c['from']} -> {c['to']}")
+
+
+COLUMNS = ["rank", "domain", "host_if_www", "chrome", "edge", "windows", "p256_ca", "leaf_expires", "pq",
+           "leaf_issued", "second_cert", "cdn"]
+
+
+def write_exports(doc: dict, out_dir: str):
+    """top.csv (one line per domain, statuses spelled out) and summary.json (the numbers to cite)."""
+    import csv
+    with open(os.path.join(out_dir, "top.csv"), "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(COLUMNS)
+        for r in doc["rows"]:
+            r = list(r) + [None] * (len(COLUMNS) - len(r))
+            w.writerow([NAME.get(x, x) if i in (3, 4, 5) else ("" if x is None else x) for i, x in enumerate(r)])
+    with open(os.path.join(out_dir, "summary.json"), "w") as fh:
+        json.dump({k: doc[k] for k in ("generated", "list", "cutoff", "windows_cutoff", "chrome_store_version",
+                                       "microsoft_store_fetched", "summary", "changes_since", "changes")}
+                  | {"rows_in": "top.json / top.csv", "statuses": {v: k for k, v in CODE.items() if k != "no-root"},
+                     "rule": p256.ANNOUNCEMENT}, fh, indent=1)
 
 
 def main(argv=None):

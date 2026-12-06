@@ -36,13 +36,13 @@ jobs:
         run: python scoreboard/scan.py
       - name: Survey the pinned top 10,000
         run: python scoreboard/top.py scan --workers 32
-      - name: Draw the README card
+      - name: Draw the README card and the link preview (PNG through the runner's Chrome)
         run: python scoreboard/card.py
       - name: Commit the new data
         run: |
           git config user.name "scoreboard-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/card.svg p256check/data/chrome_root_store.json p256check/data/microsoft_root_store.json
+          git add docs/data docs/card.svg docs/social.svg docs/social.png docs/index.html p256check/data/chrome_root_store.json p256check/data/microsoft_root_store.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "scoreboard: $(date -u +%Y-%m-%d)"
           git pull --rebase origin master   # in case someone pushed during the scan

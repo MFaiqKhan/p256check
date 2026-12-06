@@ -13,12 +13,13 @@ p256check builds the path from your site to a Chrome root and to a Microsoft roo
 post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA), with a CycloneDX 1.6 CBOM.
 
 ```
-uvx p256check example.com                       # Chrome, Edge and Windows P-256 rules + ML-KEM key exchange
+uvx p256check example.com                       # Chrome, Edge and Windows P-256 rules, what to do, ML-KEM
+uvx p256check example.com --subdomains          # every host name of the domain in Certificate Transparency
 uvx p256check scan --domain example.com --ssh example.com .   # everything: TLS, JWKS, DNSSEC, SSH, this repo
 claude mcp add p256check -- uvx p256check mcp   # let a coding agent check and draft the fixes
 ```
 
-No dependencies: Python 3.13+, standard library only. Live scoreboard of ~100 major sites and a daily survey of
+No dependencies: Python 3.10+, standard library only. Live scoreboard of ~100 major sites and a daily survey of
 the Tranco top 10,000: `docs/` (GitHub Pages).
 
 ## The 15 March check
@@ -33,7 +34,19 @@ bitbucket.org:443  BLOCKED FROM 15 MARCH 2027
   Edge: blocked from 15 March 2027: P-256 CA key in the chain (Amazon ECDSA 256 S17, Amazon Root CA 3) and the certificate is valid until 2027-05-26
   Windows: blocked from 23 February 2027: P-256 root (Amazon Root CA 3) and the certificate is valid until 2027-05-26
   site key: ECDSA P-256 (not covered by the 15 March rule; a 256-bit curve the 2 Dec 2026 NSA advisory flags)
+  RSA certificate too: RSA-2048 from Amazon RSA 2048 S24, expires 2027-05-26: not affected
+  HSTS: on (max-age 2 years, includeSubDomains, preload): a certificate error here has no click-through, so a blocked chain is an outage
+  CAA at bitbucket.org: only amazon.com (Amazon), digicert.com (DigiCert), globalsign.com (GlobalSign), letsencrypt.org (Let's Encrypt) may issue
   key exchange: X25519MLKEM768 (post-quantum hybrid)
+  P-384 key exchange: accepted (Firefox will prefer it to X25519 and P-256 when ML-KEM is not available; Mozilla, 3 Dec 2026)
+  note: Chrome (153+) accepts no certificates from Amazon Root CA 3 logged after 2027-09-14
+  what to do:
+    - This server already has an RSA certificate (Amazon RSA 2048 S24) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain.
+    - Replace the certificate before 23 February 2027 (Windows): it stays valid past the cutoff, so its normal renewal comes too late.
+    - Windows removes trust in Amazon Root CA 3 (a P-256 root) on 23 February 2027, 20 days before Chrome: programs that use Windows' own certificate checks fail first.
+    - HSTS is on, so browsers show no 'proceed anyway' link: if the certificate is not replaced in time the site is unreachable, not just warned about.
+    - CAA at bitbucket.org allows only amazon.com, digicert.com, globalsign.com, letsencrypt.org. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails.
+    - AWS Certificate Manager picks the intermediate itself and lets no one choose it. An RSA certificate (key algorithm RSA_2048) comes from Amazon's RSA intermediates, which no rule affects. AWS had said nothing about this rule as of 6 December 2026. (https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate-characteristics.html)
 ```
 
 | Status | Meaning |
@@ -50,16 +63,65 @@ CCADB report and Microsoft's own download point (`tools/update_ms_root_store.py`
 
 How: the certificates the server sends, missing intermediates from the AIA URL, and the trust anchors of the
 Chrome Root Store bundled from Chromium's source (`tools/update_root_store.py`; version 45 has 95 roots, 3 of
-them P-256, as Google's announcement says). Chrome's "no new certificates after" dates for roots are reported
-as notes. Exit code 1 when a site is blocked or at risk (for CI), 2 on a connection error.
+them P-256, as Google's announcement says). Each link of a path is checked like a verifier does: names and key
+identifiers match, the issuer's key verifies the signature (pure Python: RSA PKCS#1 v1.5 and PSS, ECDSA P-256,
+P-384, P-521; all 322 bundled roots verify), and an intermediate must be a CA (`CA:TRUE`) and within its dates.
+A certificate that only *looks* like the issuer is not used. Chrome's "no new certificates after" dates for
+roots are reported as notes.
+
+Beyond the verdicts (skip them with `--quick`):
+
+- **The other certificate.** Many servers hold an ECDSA and an RSA certificate and pick one per client. A TLS
+  1.2 handshake that offers only RSA (or only ECDSA) cipher suites reads the other one in clear text; its chain
+  gets its own verdicts. If it is safe, the quickest fix is to stop serving the ECDSA certificate.
+- **HSTS** (read only for sites at risk): with it, browsers show no "proceed anyway" link, so a blocked chain is
+  an outage (RFC 6797 section 12.1).
+- **CAA** (sites at risk): which CAs the domain's DNS lets issue; moving to another CA fails until CAA lists it.
+- **What to do**: steps built from these measurements, plus what the CA itself has published (Google Trust
+  Services, ZeroSSL, AWS, Cloudflare's Universal SSL), each with its source link.
+- **P-384 key exchange**: Firefox will prefer it to X25519 and P-256 when ML-KEM is not available
+  ([Mozilla, 3 Dec 2026](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)).
+
+Exit codes, for CI:
+
+| Code | When |
+|---|---|
+| 0 | nothing at the `--fail-on` level |
+| 1 | blocked (Chrome, Edge or Windows) |
+| 3 | renewal at risk or depends on path, only with `--fail-on at-risk` |
+| 2 | a host could not be checked, or bad arguments |
+
+`--fail-on blocked` is the default, so a site whose managed certificate will simply renew does not fail a
+build; `--fail-on at-risk` is stricter, `--fail-on never` (or `--exit-zero`) reports only.
+
+### Every host name of a domain
+
+```
+$ p256check mozilla.org --subdomains
+mozilla.org: 236 host names in Certificate Transparency (certspotter; crt.sh did not answer (Bad Gateway), so the list may be incomplete), checked 236: 228 answered on port 443, 6 not in DNS, 2 no TLS answer
+  RENEWAL AT RISK   blog.mozilla.org              WE1, certificate to 2027-02-10; also has a safe RSA certificate
+  RENEWAL AT RISK   blog.nightly.mozilla.org      WE1, certificate to 2027-02-10; also has a safe RSA certificate
+  RENEWAL AT RISK   blog.rally.mozilla.org        WE1, certificate to 2027-02-11; also has a safe RSA certificate
+  RENEWAL AT RISK   builders.mozilla.org          WE1, certificate to 2027-02-07; also has a safe RSA certificate
+  ... (9 more, all WE1)
+  NOT AFFECTED      215 hosts: mozilla.org, www.mozilla.org, accounts.mozilla.org, addons.mozilla.org, ads-img.mozilla.org, ads.mozilla.org ...
+```
+
+The apex can pass while other names sit behind another CDN or CA: here mozilla.org and www pass, and 13 blog and project sites (on one other host) are at risk (6 Dec 2026). `--subdomains` asks both free
+Certificate Transparency searches at once (crt.sh and Cert Spotter; neither is complete alone) for names in
+certificates valid today, then checks each name (8 at a time; `--max-hosts`, default 100). Names that are not
+in DNS or do not answer on 443 are counted, not failed. The domain is sent to those two services. Cert Spotter
+allows about 10 anonymous requests an hour (one per 100 certificates, at most 5 per domain); `CERTSPOTTER_API_KEY` (free account) raises it.
 
 Checked against OpenSSL's own path building and signature verification on the same roots, 106 major sites:
 verdict, CA names, CA keys and site key agree on 106 of 106 (`tests/eval_chrome_p256.py`,
 `tests/real/RESULTS.md`).
 
-Limits: one connection from one place (a CDN can serve other chains elsewhere); a server with both RSA and
-ECDSA certificates shows the one a modern client gets; signatures are not verified by p256check itself
-(certificates are linked by name and key identifier).
+Limits: one connection from one place (a CDN can serve other chains elsewhere). The other-certificate probe
+uses TLS 1.2; for a server that speaks only TLS 1.3 it asks the `openssl` tool, and says "not determined"
+without it. Ed25519 and other rare signature algorithms are linked by name only (said in a note). Revocation
+is not checked. On Python 3.10 to 3.12 the chain the server sends is read with the same TLS 1.2 handshake (or
+`openssl`), used only when it returns the same site certificate.
 
 ### Coding agents
 
@@ -141,7 +203,7 @@ Findings in tests, vendored folders and crypto libraries are listed apart and do
 - Draft Kyber and ML-KEM share NTT constants, so in binaries the constants alone cannot tell them apart. Names and OIDs can.
 - In a statically linked binary that embeds OpenSSL (Node, for example), everything OpenSSL supports shows up. It is marked as library capability.
 - Not compared head to head with PQCA CBOMkit or the commercial scanners yet.
-- Probes: SSH host key sizes need `ssh-keyscan`; without it only the offered algorithm names are listed. The TLS chain needs Python 3.13+ (`get_unverified_chain`); older versions read the leaf only. DNSSEC trusts the resolver's answer (it does not validate signatures). Identical keys on one endpoint are shown once (two RSA-2048 JWKS keys are one row; the probe summary lists them all).
+- Probes: SSH host key sizes need `ssh-keyscan`; without it only the offered algorithm names are listed. The TLS chain is read with `get_unverified_chain` on Python 3.13+, and with a TLS 1.2 handshake (or the `openssl` tool) on 3.10 to 3.12. DNSSEC trusts the resolver's answer (it does not validate signatures). Identical keys on one endpoint are shown once (two RSA-2048 JWKS keys are one row; the probe summary lists them all).
 - The `dec2026` profile encodes one reading of a disputed advisory. Use `--profile pqc` for the earlier quantum-only view.
 
 ## Accuracy on real projects and servers (2026-12-04/05)

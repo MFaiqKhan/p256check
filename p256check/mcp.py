@@ -21,13 +21,21 @@ SUPPORTED = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
 
 TOOLS = [
     {"name": "chrome_p256_check",
-     "description": "Check whether Chrome will block a site's certificate chain on 15 March 2027 (Chrome Root "
-                    "Program rule: any CA certificate with an ECDSA P-256 key). Builds the path to a Chrome Root "
-                    "Store root (fetching missing intermediates), reads every CA key on it, and reports the site "
-                    "key and whether the server accepts an ML-KEM (post-quantum) key exchange.",
+     "description": "Check whether Chrome and Edge (15 March 2027: any CA certificate with an ECDSA P-256 key) "
+                    "or Windows (23 February 2027: P-256 roots) will stop trusting a site's certificate chain. "
+                    "Builds the path to a trusted root (fetching missing intermediates, checking signatures), reads "
+                    "every CA key on it, looks for a second certificate of the other kind (RSA next to ECDSA), "
+                    "reads HSTS and CAA for sites at risk, and returns concrete steps ('advice') that cite the "
+                    "CA's own notices. With subdomains=true, also checks every host name under each domain found "
+                    "in Certificate Transparency logs.",
      "inputSchema": {"type": "object", "properties": {
          "hosts": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 50,
-                   "description": "host names, optionally host:port"}}, "required": ["hosts"]}},
+                   "description": "host names, optionally host:port"},
+         "subdomains": {"type": "boolean", "description": "treat each host as a domain and check every name "
+                        "under it from Certificate Transparency (crt.sh, Cert Spotter)"},
+         "max_hosts": {"type": "integer", "minimum": 1, "maximum": 300,
+                       "description": "with subdomains: names checked per domain (default 100)"}},
+         "required": ["hosts"]}},
     {"name": "scan_code",
      "description": "Inventory the cryptography in a local folder, file, archive (.jar .whl .zip .tgz) or binary: "
                     "source code in many languages, dependencies, keys and certificates, config files and compiled "
@@ -68,9 +76,22 @@ def tool_chrome_p256_check(args):
     if isinstance(hosts, str):
         hosts = [hosts]
     out, text = [], []
+    if args.get("subdomains"):
+        import argparse
+        from .__main__ import render_subdomains, subdomain_report
+        opts = argparse.Namespace(ct_source="auto", max_hosts=int(args.get("max_hosts") or 100), timeout=6.0,
+                                  no_pq=True, quick=False, workers=8)
+        for h in hosts[:10]:
+            rep = subdomain_report(h, opts)
+            text.append(render_subdomains(rep))
+            out.append({k: v for k, v in rep.items() if k != "results"} | {"results": [
+                p256.row(r) | {"port": r["port"]} if "status" in r else {"host": r.get("target"), "status": "error",
+                                                                         "error": r.get("error")}
+                for r in rep["results"]]})
+        return "\n\n".join(text), {"domains": out}
     for h in hosts[:50]:
         try:
-            r = p256.check(h)
+            r = p256.check(h, extras=True)
             out.append(p256.row(r) | {"port": r["port"]})
             text.append(p256.render(r))
         except p256.CheckError as e:

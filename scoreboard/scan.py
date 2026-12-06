@@ -43,7 +43,7 @@ def one(host, timeout):
     last = None
     for attempt in range(2):
         try:
-            return p256.row(p256.check(host, timeout, public_only=True))
+            return p256.row(p256.check(host, timeout, public_only=True, extras=True))
         except p256.CheckError as e:
             last = str(e)
             time.sleep(2)
