@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="2,042 of 8,258 top sites chain through a P-256 CA">
-<title>Chrome P-256 CA cutoff: 2,042 of 8,258 top sites chain through a P-256 CA (2026-12-06)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="2,045 of 8,251 top sites chain through a P-256 CA">
+<title>Chrome P-256 CA cutoff: 2,045 of 8,251 top sites chain through a P-256 CA (2026-12-06)</title>
 <rect x="1" y="1" width="1198" height="418" fill="#fdfcf8" stroke="#d9d6cf" stroke-width="2"/>
 <text x="48" y="72" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="34" font-weight="700" fill="#1a1a1a" text-anchor="start">Chrome and Edge distrust P-256 CAs: 99 days left</text>
 <text x="48" y="108" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="21" font-weight="400" fill="#6b6b6b" text-anchor="start">15 March 2027. Windows drops P-256 roots on 23 February 2027.</text>
-<text x="48" y="222" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="76" font-weight="700" fill="#a3161a" text-anchor="start">2,042</text>
-<text x="48" y="260" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">of 8,258 top-10,000 sites</text>
-<text x="48" y="287" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">chain through a P-256 CA (24.7%)</text>
+<text x="48" y="222" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="76" font-weight="700" fill="#a3161a" text-anchor="start">2,045</text>
+<text x="48" y="260" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">of 8,251 top-10,000 sites</text>
+<text x="48" y="287" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">chain through a P-256 CA (24.8%)</text>
 <text x="440" y="222" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="76" font-weight="700" fill="#a3161a" text-anchor="start">26</text>
 <text x="440" y="260" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">already hold a certificate</text>
 <text x="440" y="287" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">valid past 15 March: blocked</text>
@@ -14,5 +14,5 @@
 <text x="820" y="287" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="20" font-weight="400" fill="#6b6b6b" text-anchor="start">Windows drops on 23 February</text>
 <line x1="48" y1="336" x2="1152" y2="336" stroke="#d9d6cf" stroke-width="2"/>
 <text x="48" y="378" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start">Updated 2026-12-06 · Tranco top 10,000 · 96% issued by Google Trust Services · mfaiqkhan.github.io/p256check</text>
-<path d="M1020.0,86.0 L1150.0,86.0" fill="none" stroke="#a3161a" stroke-width="3" stroke-linejoin="round"/><circle cx="1150.0" cy="86.0" r="5" fill="#a3161a"/><text x="1150" y="112" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="end">share since 5 Dec</text>
+<path d="M1020.0,86.0 L1150.0,83.4" fill="none" stroke="#a3161a" stroke-width="3" stroke-linejoin="round"/><circle cx="1150.0" cy="83.4" r="5" fill="#a3161a"/><text x="1150" y="112" font-family="Charter, 'Iowan Old Style', 'Palatino Linotype', Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="end">share since 5 Dec</text>
 </svg>
