@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:56:30Z",
+ "generated": "2026-12-10T22:40:25Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,29 +7,29 @@
  "microsoft_store_fetched": "2026-12-06T00:32:59Z",
  "summary": {
   "domains": 10000,
-  "answered": 8243,
-  "no_answer": 1757,
+  "answered": 8244,
+  "no_answer": 1756,
   "chrome": {
    "renewal-at-risk": 2007,
-   "ok": 6167,
+   "ok": 6169,
    "no-chrome-root": 42,
-   "blocked": 27
+   "blocked": 26
   },
   "edge": {
    "renewal-at-risk": 2007,
-   "ok": 6176,
+   "ok": 6178,
    "no-microsoft-root": 33,
-   "blocked": 27
+   "blocked": 26
   },
   "windows": {
-   "ok": 8193,
+   "ok": 8195,
    "no-microsoft-root": 33,
-   "blocked": 14,
+   "blocked": 13,
    "renewal-at-risk": 3
   },
-  "p256_ca": 2034,
-  "windows_p256_root": 17,
-  "pq": 5291,
+  "p256_ca": 2033,
+  "windows_p256_root": 16,
+  "pq": 5307,
   "by_p256_ca": {
    "WE1 (Google Trust Services)": 1795,
    "WE2 (Google Trust Services)": 168,
@@ -41,11 +41,11 @@
    "Amazon ECDSA 256 M01": 7,
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 2,
    "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 2,
-   "Amazon ECDSA 256 S17": 2,
    "InCommon ECC OV SSL CA 3 (InCommon, LLC)": 2,
    "Sectigo Public Server Authentication CA EV E36 (Sectigo Limited)": 1,
    "Amazon ECDSA 256 S18": 1,
-   "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": 1
+   "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": 1,
+   "Amazon ECDSA 256 S17": 1
   },
   "by_p256_ca_status": {
    "WE2 (Google Trust Services)": {
@@ -89,13 +89,13 @@
    "Amazon ECDSA 256 S18": {
     "B": 1
    },
-   "Amazon ECDSA 256 S17": {
-    "B": 2
-   },
    "InCommon ECC OV SSL CA 3 (InCommon, LLC)": {
     "R": 2
    },
    "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": {
+    "B": 1
+   },
+   "Amazon ECDSA 256 S17": {
     "B": 1
    }
   },
@@ -108,9 +108,9 @@
    }
   },
   "second_cert": {
-   "at_risk": 2034,
-   "safe": 1626,
-   "safe_operator_fixable": 290,
+   "at_risk": 2033,
+   "safe": 1625,
+   "safe_operator_fixable": 289,
    "at_risk_too": 0,
    "none": 407,
    "unknown": 1
@@ -118,21 +118,21 @@
   "cloudflare_universal": 1701,
   "by_rank": {
    "1-1000": {
-    "answered": 768,
+    "answered": 769,
     "p256_ca": 146
    },
    "1001-10000": {
     "answered": 7475,
-    "p256_ca": 1888
+    "p256_ca": 1887
    }
   },
   "seconds": 229
  },
- "changes_since": "2026-12-08",
+ "changes_since": "2026-12-09",
  "changes": [
   {
-   "rank": 482,
-   "domain": "mzstatic.com",
+   "rank": 481,
+   "domain": "ietf.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
@@ -142,168 +142,64 @@
    "rank": 512,
    "domain": "shop.app",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 805,
-   "domain": "recaptcha.net",
-   "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
-   "ca": "WE2 (Google Trust Services)"
+   "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 1293,
-   "domain": "litnet.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 1841,
-   "domain": "cloudfunctions.net",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE2 (Google Trust Services)"
-  },
-  {
-   "rank": 2216,
-   "domain": "truecaller.com",
+   "rank": 1995,
+   "domain": "udemy.com",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 2221,
-   "domain": "ssrn.com",
+   "rank": 2096,
+   "domain": "bitbucket.org",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 2314,
-   "domain": "feedburner.com",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE2 (Google Trust Services)"
-  },
-  {
-   "rank": 3061,
-   "domain": "aarp.org",
-   "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
-   "ca": null
-  },
-  {
-   "rank": 3328,
-   "domain": "chrome.com",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE2 (Google Trust Services)"
-  },
-  {
-   "rank": 5173,
-   "domain": "buffalo.edu",
-   "for": "chrome",
-   "from": "renewal-at-risk",
+   "from": "blocked",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5966,
-   "domain": "pp.ru",
-   "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
-   "ca": null
-  },
-  {
-   "rank": 5966,
-   "domain": "pp.ru",
+   "rank": 2096,
+   "domain": "bitbucket.org",
    "for": "windows",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "blocked",
+   "to": "ok",
    "ca": null
   },
   {
-   "rank": 7050,
-   "domain": "clamav.net",
+   "rank": 6096,
+   "domain": "codecademy.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7083,
+   "domain": "pfizer.com",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 7282,
-   "domain": "nestle.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7890,
-   "domain": "slickdeals.net",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 7982,
-   "domain": "shop.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8523,
-   "domain": "your.org",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "blocked",
-   "ca": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
-  },
-  {
-   "rank": 8929,
-   "domain": "pixocial.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9036,
-   "domain": "google.org",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE2 (Google Trust Services)"
   },
   {
    "rank": 9710,
    "domain": "resheba.top",
    "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "no-chrome-root",
+   "to": "ok",
    "ca": null
   },
   {
    "rank": 9710,
    "domain": "resheba.top",
    "for": "windows",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "no-chrome-root",
+   "to": "ok",
    "ca": null
   }
  ],
