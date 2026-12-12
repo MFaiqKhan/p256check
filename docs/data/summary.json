@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:28:55Z",
+ "generated": "2026-12-12T22:11:36Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,43 +7,42 @@
  "microsoft_store_fetched": "2026-12-06T00:32:59Z",
  "summary": {
   "domains": 10000,
-  "answered": 8232,
-  "no_answer": 1768,
+  "answered": 8223,
+  "no_answer": 1777,
   "chrome": {
    "renewal-at-risk": 2006,
-   "ok": 6160,
-   "no-chrome-root": 43,
-   "blocked": 23
+   "ok": 6154,
+   "no-chrome-root": 41,
+   "blocked": 22
   },
   "edge": {
    "renewal-at-risk": 2006,
-   "ok": 6169,
-   "no-microsoft-root": 34,
-   "blocked": 23
+   "ok": 6163,
+   "no-microsoft-root": 32,
+   "blocked": 22
   },
   "windows": {
-   "ok": 8186,
-   "no-microsoft-root": 34,
-   "blocked": 10,
+   "ok": 8180,
+   "no-microsoft-root": 32,
+   "blocked": 9,
    "renewal-at-risk": 2
   },
-  "p256_ca": 2029,
-  "windows_p256_root": 12,
-  "pq": 5316,
+  "p256_ca": 2028,
+  "windows_p256_root": 11,
+  "pq": 5327,
   "by_p256_ca": {
    "WE1 (Google Trust Services)": 1794,
    "WE2 (Google Trust Services)": 168,
-   "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 15,
+   "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 16,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 11,
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 11,
    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": 9,
    "Amazon ECDSA 256 M01": 6,
-   "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 3,
    "Amazon ECDSA 256 M04": 3,
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 2,
+   "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 2,
    "InCommon ECC OV SSL CA 3 (InCommon, LLC)": 2,
    "Sectigo Public Server Authentication CA EV E36 (Sectigo Limited)": 1,
-   "Amazon ECDSA 256 S18": 1,
    "Amazon ECDSA 256 S14": 1,
    "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": 1,
    "Amazon ECDSA 256 S17": 1
@@ -63,7 +62,7 @@
     "B": 2
    },
    "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": {
-    "R": 3
+    "R": 2
    },
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": {
     "R": 8,
@@ -74,7 +73,7 @@
    },
    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": {
     "B": 9,
-    "R": 6
+    "R": 7
    },
    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": {
     "R": 9
@@ -82,9 +81,6 @@
    "Amazon ECDSA 256 M01": {
     "R": 4,
     "B": 2
-   },
-   "Amazon ECDSA 256 S18": {
-    "B": 1
    },
    "Amazon ECDSA 256 M04": {
     "B": 3
@@ -104,73 +100,64 @@
   },
   "blocked_issued_since_rule": {
    "since": "2026-12-03",
-   "total": 3,
+   "total": 2,
    "by_ca": {
-    "Amazon ECDSA 256 S18": 1,
     "Amazon ECDSA 256 S14": 1,
     "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 1
    }
   },
   "second_cert": {
-   "at_risk": 2029,
+   "at_risk": 2028,
    "safe": 1623,
-   "safe_operator_fixable": 288,
+   "safe_operator_fixable": 287,
    "at_risk_too": 0,
-   "none": 405,
+   "none": 404,
    "unknown": 1
   },
   "cloudflare_universal": 1699,
   "by_rank": {
    "1-1000": {
-    "answered": 768,
-    "p256_ca": 146
+    "answered": 766,
+    "p256_ca": 144
    },
    "1001-10000": {
-    "answered": 7464,
-    "p256_ca": 1883
+    "answered": 7457,
+    "p256_ca": 1884
    }
   },
-  "seconds": 198
+  "seconds": 264
  },
- "changes_since": "2026-12-10",
+ "changes_since": "2026-12-11",
  "changes": [
-  {
-   "rank": 481,
-   "domain": "ietf.org",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
   {
    "rank": 482,
    "domain": "mzstatic.com",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "Apple Public Server ECC CA 1 - G1 (Apple Inc.)"
-  },
-  {
-   "rank": 828,
-   "domain": "statuspage.io",
-   "for": "chrome",
-   "from": "blocked",
+   "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 828,
-   "domain": "statuspage.io",
-   "for": "windows",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 956,
-   "domain": "perplexity.ai",
+   "rank": 512,
+   "domain": "shop.app",
    "for": "chrome",
    "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 1143,
+   "domain": "siemens.com",
+   "for": "chrome",
+   "from": "blocked",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 1143,
+   "domain": "siemens.com",
+   "for": "windows",
+   "from": "blocked",
    "to": "ok",
    "ca": null
   },
@@ -178,153 +165,73 @@
    "rank": 1445,
    "domain": "ptt.cc",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 2221,
-   "domain": "ssrn.com",
+   "rank": 2523,
+   "domain": "jimdofree.com",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 3041,
-   "domain": "stspg-customer.com",
+   "rank": 2575,
+   "domain": "coe.int",
    "for": "chrome",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3041,
-   "domain": "stspg-customer.com",
-   "for": "windows",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3495,
-   "domain": "opsgenie.com",
-   "for": "chrome",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3495,
-   "domain": "opsgenie.com",
-   "for": "windows",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3760,
-   "domain": "atl-paas.net",
-   "for": "chrome",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3760,
-   "domain": "atl-paas.net",
-   "for": "windows",
-   "from": "blocked",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 4213,
-   "domain": "virtualmin.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "blocked",
-   "ca": "Amazon ECDSA 256 S14"
-  },
-  {
-   "rank": 4213,
-   "domain": "virtualmin.com",
-   "for": "windows",
-   "from": "renewal-at-risk",
-   "to": "blocked",
-   "ca": "Amazon ECDSA 256 S14"
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
   },
   {
    "rank": 4315,
    "domain": "gmarket.co.kr",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 5972,
-   "domain": "outlookindia.com",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 7050,
-   "domain": "clamav.net",
-   "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 7548,
-   "domain": "linear.app",
+   "rank": 6362,
+   "domain": "academy.com",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)"
   },
   {
-   "rank": 7763,
-   "domain": "vsco.co",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9428,
-   "domain": "speechify.com",
+   "rank": 6794,
+   "domain": "alberta.ca",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 8568,
+   "domain": "komiku.org",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
    "rank": 9495,
    "domain": "genesisedu.net",
    "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "no-chrome-root",
+   "to": "ok",
    "ca": null
   },
   {
    "rank": 9495,
    "domain": "genesisedu.net",
    "for": "windows",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "no-chrome-root",
+   "to": "ok",
    "ca": null
-  },
-  {
-   "rank": 9573,
-   "domain": "pantip.com",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)"
   }
  ],
  "rows_in": "top.json / top.csv",
