@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:21:48Z",
+ "generated": "2026-12-16T17:16:14Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,31 +7,31 @@
  "microsoft_store_fetched": "2026-12-06T00:32:59Z",
  "summary": {
   "domains": 10000,
-  "answered": 8248,
-  "no_answer": 1752,
+  "answered": 8249,
+  "no_answer": 1751,
   "chrome": {
-   "ok": 6351,
-   "renewal-at-risk": 1833,
+   "ok": 6355,
+   "renewal-at-risk": 1830,
    "no-chrome-root": 41,
    "blocked": 23
   },
   "edge": {
-   "ok": 6359,
-   "renewal-at-risk": 1833,
+   "ok": 6363,
+   "renewal-at-risk": 1830,
    "no-microsoft-root": 33,
    "blocked": 23
   },
   "windows": {
-   "ok": 8203,
+   "ok": 8204,
    "no-microsoft-root": 33,
    "blocked": 10,
    "renewal-at-risk": 2
   },
-  "p256_ca": 1856,
+  "p256_ca": 1853,
   "windows_p256_root": 12,
-  "pq": 5363,
+  "pq": 5368,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 1791,
+   "WE1 (Google Trust Services)": 1788,
    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 15,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 11,
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 11,
@@ -49,7 +49,7 @@
   },
   "by_p256_ca_status": {
    "WE1 (Google Trust Services)": {
-    "R": 1791
+    "R": 1788
    },
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": {
     "R": 2
@@ -108,35 +108,35 @@
    }
   },
   "second_cert": {
-   "at_risk": 1856,
-   "safe": 1453,
-   "safe_operator_fixable": 122,
+   "at_risk": 1853,
+   "safe": 1451,
+   "safe_operator_fixable": 120,
    "at_risk_too": 0,
-   "none": 402,
+   "none": 401,
    "unknown": 1
   },
-  "cloudflare_universal": 1693,
+  "cloudflare_universal": 1692,
   "by_rank": {
    "1-1000": {
-    "answered": 768,
-    "p256_ca": 102
+    "answered": 769,
+    "p256_ca": 101
    },
    "1001-10000": {
     "answered": 7480,
-    "p256_ca": 1754
+    "p256_ca": 1752
    }
   },
-  "seconds": 247
+  "seconds": 260
  },
  "changes_since": "2026-12-15",
  "changes": [
   {
-   "rank": 512,
-   "domain": "shop.app",
+   "rank": 1445,
+   "domain": "ptt.cc",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
    "rank": 2185,
@@ -179,36 +179,28 @@
    "ca": null
   },
   {
-   "rank": 5966,
-   "domain": "pp.ru",
-   "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
-   "ca": null
-  },
-  {
-   "rank": 5966,
-   "domain": "pp.ru",
-   "for": "windows",
-   "from": "ok",
-   "to": "no-chrome-root",
-   "ca": null
-  },
-  {
-   "rank": 7050,
-   "domain": "clamav.net",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
    "rank": 7312,
    "domain": "sportinglife.com",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 7548,
+   "domain": "linear.app",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 7982,
+   "domain": "shop.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
    "rank": 8147,
@@ -221,6 +213,30 @@
   {
    "rank": 9173,
    "domain": "doramy.club",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9435,
+   "domain": "chochox.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9631,
+   "domain": "gamemania.co.ke",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 9802,
+   "domain": "vercomicsporno.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
