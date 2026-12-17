@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:16:14Z",
+ "generated": "2026-12-17T13:02:33Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,32 +7,32 @@
  "microsoft_store_fetched": "2026-12-06T00:32:59Z",
  "summary": {
   "domains": 10000,
-  "answered": 8249,
-  "no_answer": 1751,
+  "answered": 8246,
+  "no_answer": 1754,
   "chrome": {
-   "ok": 6355,
-   "renewal-at-risk": 1830,
+   "ok": 6349,
+   "renewal-at-risk": 1833,
    "no-chrome-root": 41,
    "blocked": 23
   },
   "edge": {
-   "ok": 6363,
-   "renewal-at-risk": 1830,
+   "ok": 6357,
+   "renewal-at-risk": 1833,
    "no-microsoft-root": 33,
    "blocked": 23
   },
   "windows": {
-   "ok": 8204,
+   "ok": 8201,
    "no-microsoft-root": 33,
    "blocked": 10,
    "renewal-at-risk": 2
   },
-  "p256_ca": 1853,
+  "p256_ca": 1856,
   "windows_p256_root": 12,
-  "pq": 5368,
+  "pq": 5366,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 1788,
-   "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 15,
+   "WE1 (Google Trust Services)": 1792,
+   "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 14,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 11,
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 11,
    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": 8,
@@ -49,7 +49,7 @@
   },
   "by_p256_ca_status": {
    "WE1 (Google Trust Services)": {
-    "R": 1788
+    "R": 1792
    },
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": {
     "R": 2
@@ -70,7 +70,7 @@
    },
    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": {
     "B": 9,
-    "R": 6
+    "R": 5
    },
    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": {
     "R": 8
@@ -108,139 +108,115 @@
    }
   },
   "second_cert": {
-   "at_risk": 1853,
-   "safe": 1451,
-   "safe_operator_fixable": 120,
+   "at_risk": 1856,
+   "safe": 1454,
+   "safe_operator_fixable": 122,
    "at_risk_too": 0,
    "none": 401,
    "unknown": 1
   },
-  "cloudflare_universal": 1692,
+  "cloudflare_universal": 1694,
   "by_rank": {
    "1-1000": {
-    "answered": 769,
-    "p256_ca": 101
+    "answered": 770,
+    "p256_ca": 102
    },
    "1001-10000": {
-    "answered": 7480,
-    "p256_ca": 1752
+    "answered": 7476,
+    "p256_ca": 1754
    }
   },
-  "seconds": 260
+  "seconds": 242
  },
- "changes_since": "2026-12-15",
+ "changes_since": "2026-12-16",
  "changes": [
+  {
+   "rank": 512,
+   "domain": "shop.app",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
   {
    "rank": 1445,
    "domain": "ptt.cc",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 2185,
-   "domain": "themeisle.com",
+   "rank": 3602,
+   "domain": "avg.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2323,
-   "domain": "check24.de",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 3258,
-   "domain": "tagesspiegel.de",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 4027,
-   "domain": "kobo.com",
+   "rank": 5316,
+   "domain": "on3.com",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 5743,
-   "domain": "webstaurantstore.com",
+   "rank": 5795,
+   "domain": "beehiiv.com",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 5966,
+   "domain": "pp.ru",
+   "for": "chrome",
+   "from": "ok",
+   "to": "no-chrome-root",
+   "ca": null
+  },
+  {
+   "rank": 5966,
+   "domain": "pp.ru",
+   "for": "windows",
+   "from": "ok",
+   "to": "no-chrome-root",
+   "ca": null
+  },
+  {
+   "rank": 6637,
+   "domain": "make.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
-  },
-  {
-   "rank": 7312,
-   "domain": "sportinglife.com",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 7548,
-   "domain": "linear.app",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
   },
   {
    "rank": 7982,
    "domain": "shop.com",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8147,
-   "domain": "toomics.com",
-   "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 9173,
-   "domain": "doramy.club",
+   "rank": 8426,
+   "domain": "metacritic.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9435,
-   "domain": "chochox.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9631,
-   "domain": "gamemania.co.ke",
+   "rank": 8929,
+   "domain": "pixocial.com",
    "for": "chrome",
    "from": "ok",
    "to": "renewal-at-risk",
    "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 9802,
-   "domain": "vercomicsporno.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
   }
  ],
  "rows_in": "top.json / top.csv",
