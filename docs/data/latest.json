@@ -1,30 +1,36 @@
 {
- "generated": "2026-12-18T12:40:35Z",
+ "generated": "2026-12-19T11:59:41Z",
  "cutoff": "2027-03-15",
  "rule": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
  "store_version": 45,
  "summary": {
   "checked": 106,
   "errors": 0,
-  "p256_ca": 28,
+  "p256_ca": 27,
   "blocked": 0,
-  "renewal_at_risk": 28,
+  "renewal_at_risk": 27,
   "alt_path": 0,
-  "ok": 78,
+  "ok": 79,
   "no_chrome_root": 0,
-  "edge_p256_ca": 28,
+  "edge_p256_ca": 27,
   "windows_p256_root": 0,
   "windows_blocked": 0,
-  "pq": 92,
+  "pq": 93,
   "site_key_p256": 55,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 25,
+   "WE1 (Google Trust Services)": 24,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 2,
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 1
   }
  },
- "changes_since": "2026-12-17",
- "changes": [],
+ "changes_since": "2026-12-18",
+ "changes": [
+  {
+   "host": "api.mistral.ai",
+   "from": "renewal-at-risk",
+   "to": "ok"
+  }
+ ],
  "groups": [
   {
    "name": "AI labs and APIs",
@@ -101,6 +107,11 @@
       "records": [
        {
         "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
         "tag": "issue",
         "value": "amazon.com"
        },
@@ -148,11 +159,6 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "amazon.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
        }
       ],
       "issuers": [
@@ -164,11 +170,11 @@
        "sectigo.com"
       ],
       "wild": [
+       "letsencrypt.org",
        "sectigo.com",
        "pki.goog",
        "digicert.com",
-       "amazon.com",
-       "letsencrypt.org"
+       "amazon.com"
       ]
      },
      "advice": [
@@ -197,7 +203,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "chatgpt.com",
@@ -291,7 +297,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.openai.com",
@@ -365,33 +371,8 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issue",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "amazon.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
         "tag": "issuewild",
         "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "sectigo.com"
        },
        {
         "flags": 0,
@@ -417,22 +398,47 @@
         "flags": 0,
         "tag": "issue",
         "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "amazon.com"
        }
       ],
       "issuers": [
-       "sectigo.com",
        "amazon.com",
        "digicert.com",
        "godaddy.com",
        "letsencrypt.org",
-       "pki.goog"
-      ],
-      "wild": [
-       "amazon.com",
-       "digicert.com",
-       "letsencrypt.org",
        "pki.goog",
        "sectigo.com"
+      ],
+      "wild": [
+       "letsencrypt.org",
+       "sectigo.com",
+       "pki.goog",
+       "digicert.com",
+       "amazon.com"
       ]
      },
      "advice": [
@@ -447,7 +453,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at openai.com allows only sectigo.com, amazon.com, digicert.com, godaddy.com, letsencrypt.org, pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at openai.com allows only amazon.com, digicert.com, godaddy.com, letsencrypt.org, pki.goog, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -461,7 +467,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "anthropic.com",
@@ -534,7 +540,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "claude.ai",
@@ -607,7 +613,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.anthropic.com",
@@ -682,6 +688,16 @@
        {
         "flags": 0,
         "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
         "value": "letsencrypt.org"
        },
        {
@@ -698,24 +714,14 @@
         "flags": 0,
         "tag": "issuewild",
         "value": ";"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "digicert.com; cansignhttpexchanges=yes"
        }
       ],
       "issuers": [
+       "comodoca.com",
+       "digicert.com",
        "letsencrypt.org",
        "pki.goog",
-       "ssl.com",
-       "comodoca.com",
-       "digicert.com"
+       "ssl.com"
       ],
       "wild": [
        ""
@@ -732,7 +738,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at api.anthropic.com allows only letsencrypt.org, pki.goog, ssl.com, comodoca.com, digicert.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at api.anthropic.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -741,7 +747,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "x.ai",
@@ -815,6 +821,11 @@
       "records": [
        {
         "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:caa-reports@x.ai"
+       },
+       {
+        "flags": 0,
         "tag": "issue",
         "value": "amazon.com"
        },
@@ -877,11 +888,6 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "iodef",
-        "value": "mailto:caa-reports@x.ai"
        }
       ],
       "issuers": [
@@ -928,7 +934,7 @@
       "preload": false,
       "raw": "max-age=31536000"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "grok.com",
@@ -1002,11 +1008,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:caa-reports@x.ai"
        },
@@ -1054,6 +1055,11 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
        }
       ],
       "issuers": [
@@ -1064,11 +1070,11 @@
        "ssl.com"
       ],
       "wild": [
-       "ssl.com",
        "comodoca.com",
        "digicert.com",
        "letsencrypt.org",
-       "pki.goog"
+       "pki.goog",
+       "ssl.com"
       ]
      },
      "advice": [
@@ -1097,7 +1103,7 @@
       "preload": false,
       "raw": "max-age=31536000; includeSubDomains"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.x.ai",
@@ -1171,31 +1177,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:caa-reports@x.ai"
        },
@@ -1237,6 +1218,31 @@
        {
         "flags": 0,
         "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
         "value": "ssl.com"
        }
       ],
@@ -1284,7 +1290,7 @@
       "preload": false,
       "raw": "max-age=31536000"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "gemini.google.com",
@@ -1350,7 +1356,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "generativelanguage.googleapis.com",
@@ -1416,7 +1422,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "mistral.ai",
@@ -1490,52 +1496,52 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
+        "tag": "issue",
         "value": "comodoca.com"
        },
        {
         "flags": 0,
-        "tag": "issuewild",
+        "tag": "issue",
         "value": "digicert.com; cansignhttpexchanges=yes"
        },
        {
         "flags": 0,
-        "tag": "issuewild",
+        "tag": "issue",
         "value": "letsencrypt.org"
        },
        {
         "flags": 0,
-        "tag": "issuewild",
+        "tag": "issue",
         "value": "pki.goog; cansignhttpexchanges=yes"
        },
        {
         "flags": 0,
-        "tag": "issuewild",
+        "tag": "issue",
         "value": "ssl.com"
        },
        {
         "flags": 0,
-        "tag": "issue",
+        "tag": "issuewild",
         "value": "comodoca.com"
        },
        {
         "flags": 0,
-        "tag": "issue",
+        "tag": "issuewild",
         "value": "digicert.com; cansignhttpexchanges=yes"
        },
        {
         "flags": 0,
-        "tag": "issue",
+        "tag": "issuewild",
         "value": "letsencrypt.org"
        },
        {
         "flags": 0,
-        "tag": "issue",
+        "tag": "issuewild",
         "value": "pki.goog; cansignhttpexchanges=yes"
        },
        {
         "flags": 0,
-        "tag": "issue",
+        "tag": "issuewild",
         "value": "ssl.com"
        }
       ],
@@ -1580,15 +1586,13 @@
       "preload": true,
       "raw": "max-age=15552000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.mistral.ai",
-     "status": "renewal-at-risk",
-     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-19, before 15 March 2027: its replacement must come from a CA without a P-256 key",
-     "p256_ca": [
-      "WE1 (Google Trust Services)"
-     ],
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
      "path": [
       {
        "name": "api.mistral.ai",
@@ -1598,10 +1602,10 @@
        "source": "served"
       },
       {
-       "name": "WE1 (Google Trust Services)",
-       "key": "ECDSA P-256",
+       "name": "WE6 (Google Trust Services)",
+       "key": "ECDSA P-384",
        "role": "intermediate",
-       "p256": true,
+       "p256": false,
        "source": "served"
       },
       {
@@ -1612,19 +1616,17 @@
        "source": "chrome-root-store"
       }
      ],
-     "issuer": "WE1 (Google Trust Services)",
-     "leaf_expires": "2027-01-19",
+     "issuer": "WE6 (Google Trust Services)",
+     "leaf_expires": "2027-02-17",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
      "pq_group": "X25519MLKEM768",
      "notes": [],
      "edge": {
-      "status": "renewal-at-risk",
-      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-01-19, before 15 March 2027: its replacement must avoid it",
-      "p256_ca": [
-       "WE1 (Google Trust Services)"
-      ],
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
      "windows": {
@@ -1633,8 +1635,8 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-10-21",
-     "worst": "renewal-at-risk",
+     "leaf_issued": "2026-12-19",
+     "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
       "kind": "rsa",
@@ -1643,108 +1645,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-01-19",
+      "expires": "2027-03-19",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
-     "caa": {
-      "at": "mistral.ai",
-      "records": [
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "comodoca.com"
-       }
-      ],
-      "issuers": [
-       "digicert.com",
-       "letsencrypt.org",
-       "pki.goog",
-       "ssl.com",
-       "comodoca.com"
-      ],
-      "wild": [
-       "comodoca.com",
-       "digicert.com",
-       "letsencrypt.org",
-       "pki.goog",
-       "ssl.com"
-      ]
-     },
-     "advice": [
-      {
-       "kind": "cloudflare",
-       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
-       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
-      },
-      {
-       "kind": "renewal",
-       "text": "This certificate expires 2027-01-19, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
-      },
-      {
-       "kind": "caa",
-       "text": "CAA at mistral.ai allows only digicert.com, letsencrypt.org, pki.goog, ssl.com, comodoca.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
-      },
-      {
-       "kind": "ca",
-       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
-       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
-      }
-     ],
-     "hsts": {
-      "max_age": 15552000,
-      "include_subdomains": true,
-      "preload": true,
-      "raw": "max-age=15552000; includeSubDomains; preload"
-     },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "advice": [],
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "huggingface.co",
@@ -1801,7 +1709,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "openrouter.ai",
@@ -1895,7 +1803,7 @@
       "preload": false,
       "raw": "max-age=63072000; includeSubDomains"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "perplexity.ai",
@@ -1968,7 +1876,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "cohere.com",
@@ -2032,7 +1940,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.cohere.com",
@@ -2096,7 +2004,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "together.ai",
@@ -2171,66 +2079,66 @@
        {
         "flags": 0,
         "tag": "issue",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
         "value": "amazon.com"
        },
        {
         "flags": 0,
         "tag": "issue",
         "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
        }
       ],
       "issuers": [
+       "amazon.com",
+       "comodoca.com",
        "digicert.com",
        "letsencrypt.org",
        "pki.goog",
-       "ssl.com",
-       "amazon.com",
-       "comodoca.com"
+       "ssl.com"
       ],
       "wild": [
        "comodoca.com",
@@ -2251,7 +2159,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at together.ai allows only digicert.com, letsencrypt.org, pki.goog, ssl.com, amazon.com, comodoca.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at together.ai allows only amazon.com, comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -2260,7 +2168,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "groq.com",
@@ -2324,7 +2232,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "api.groq.com",
@@ -2398,41 +2306,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:security@groq.com"
        },
@@ -2455,15 +2328,50 @@
         "flags": 0,
         "tag": "issue",
         "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
        }
       ],
       "issuers": [
-       "pki.goog",
-       "ssl.com",
        "amazon.com",
        "comodoca.com",
        "digicert.com",
-       "letsencrypt.org"
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
       ],
       "wild": [
        "comodoca.com",
@@ -2485,7 +2393,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at groq.com allows only pki.goog, ssl.com, amazon.com, comodoca.com, digicert.com, letsencrypt.org. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at groq.com allows only amazon.com, comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -2499,7 +2407,7 @@
       "preload": false,
       "raw": "max-age=15552000"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:36Z"
     },
     {
      "host": "deepseek.com",
@@ -2556,7 +2464,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "api.deepseek.com",
@@ -2613,7 +2521,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "replicate.com",
@@ -2707,7 +2615,7 @@
       "preload": false,
       "raw": "max-age=15552000"
      },
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "elevenlabs.io",
@@ -2764,7 +2672,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "stability.ai",
@@ -2828,7 +2736,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "midjourney.com",
@@ -2917,7 +2825,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "character.ai",
@@ -3006,7 +2914,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "cursor.com",
@@ -3070,7 +2978,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:31Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     }
    ]
   },
@@ -3150,44 +3058,44 @@
        {
         "flags": 0,
         "tag": "issue",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
         "value": "digicert.com"
        },
        {
         "flags": 0,
         "tag": "issue",
         "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
        }
       ],
       "issuers": [
-       "letsencrypt.org",
-       "sectigo.com",
        "digicert.com",
-       "globalsign.com"
+       "globalsign.com",
+       "letsencrypt.org",
+       "sectigo.com"
       ],
       "wild": [
        "digicert.com",
@@ -3206,7 +3114,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at github.com allows only letsencrypt.org, sectigo.com, digicert.com, globalsign.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at github.com allows only digicert.com, globalsign.com, letsencrypt.org, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -3220,7 +3128,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubdomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "api.github.com",
@@ -3294,16 +3202,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
         "tag": "issue",
         "value": "digicert.com"
        },
@@ -3326,6 +3224,16 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
        }
       ],
       "issuers": [
@@ -3335,9 +3243,9 @@
        "sectigo.com"
       ],
       "wild": [
+       "digicert.com",
        "letsencrypt.org",
-       "sectigo.com",
-       "digicert.com"
+       "sectigo.com"
       ]
      },
      "advice": [
@@ -3365,7 +3273,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubdomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "gitlab.com",
@@ -3422,7 +3330,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "bitbucket.org",
@@ -3488,7 +3396,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "npmjs.com",
@@ -3562,31 +3470,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "issue",
         "value": "comodoca.com"
        },
@@ -3619,6 +3502,31 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
        }
       ],
       "issuers": [
@@ -3630,12 +3538,12 @@
        "ssl.com"
       ],
       "wild": [
+       "comodoca.com",
        "digicert.com",
        "letsencrypt.org",
        "pki.goog",
        "sectigo.com",
-       "ssl.com",
-       "comodoca.com"
+       "ssl.com"
       ]
      },
      "advice": [
@@ -3664,7 +3572,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "registry.npmjs.org",
@@ -3739,6 +3647,16 @@
        {
         "flags": 0,
         "tag": "issue",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
         "value": "letsencrypt.org"
        },
        {
@@ -3775,24 +3693,14 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "digicert.com; cansignhttpexchanges=yes"
        }
       ],
       "issuers": [
+       "comodoca.com",
+       "digicert.com",
        "letsencrypt.org",
        "pki.goog",
-       "ssl.com",
-       "comodoca.com",
-       "digicert.com"
+       "ssl.com"
       ],
       "wild": [
        "comodoca.com",
@@ -3814,7 +3722,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at npmjs.org allows only letsencrypt.org, pki.goog, ssl.com, comodoca.com, digicert.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at npmjs.org allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -3823,7 +3731,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "pypi.org",
@@ -3880,7 +3788,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "files.pythonhosted.org",
@@ -3937,7 +3845,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "crates.io",
@@ -3997,7 +3905,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "hub.docker.com",
@@ -4070,7 +3978,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "stackoverflow.com",
@@ -4143,7 +4051,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "vercel.com",
@@ -4207,7 +4115,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "netlify.com",
@@ -4267,7 +4175,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "supabase.com",
@@ -4331,7 +4239,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "fly.io",
@@ -4396,7 +4304,7 @@
       "error": "server alert 49"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "render.com",
@@ -4470,31 +4378,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issue",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:security@render.com"
        },
@@ -4502,12 +4385,37 @@
         "flags": 0,
         "tag": "issue",
         "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
        }
       ],
       "issuers": [
+       "digicert.com",
        "letsencrypt.org",
-       "pki.goog",
-       "digicert.com"
+       "pki.goog"
       ],
       "wild": [
        "digicert.com",
@@ -4526,7 +4434,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at render.com allows only letsencrypt.org, pki.goog, digicert.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at render.com allows only digicert.com, letsencrypt.org, pki.goog. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -4540,7 +4448,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "heroku.com",
@@ -4604,7 +4512,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "go.dev",
@@ -4661,7 +4569,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "proxy.golang.org",
@@ -4727,7 +4635,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:37Z"
     },
     {
      "host": "rubygems.org",
@@ -4787,7 +4695,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     }
    ]
   },
@@ -4849,7 +4757,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "console.aws.amazon.com",
@@ -4906,7 +4814,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "cloud.google.com",
@@ -4972,7 +4880,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "console.cloud.google.com",
@@ -5038,7 +4946,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "azure.microsoft.com",
@@ -5105,7 +5013,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "portal.azure.com",
@@ -5172,7 +5080,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "cloudflare.com",
@@ -5341,7 +5249,7 @@
       "preload": false,
       "raw": "max-age=15780000; includeSubDomains"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "dash.cloudflare.com",
@@ -5415,31 +5323,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:tls-abuse@cloudflare.com"
        },
@@ -5466,6 +5349,31 @@
        {
         "flags": 0,
         "tag": "issue",
+        "value": "ssl.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "comodoca.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
         "value": "ssl.com"
        }
       ],
@@ -5510,7 +5418,7 @@
       "preload": false,
       "raw": "max-age=86400; includeSubDomains"
      },
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "digitalocean.com",
@@ -5584,16 +5492,6 @@
       "records": [
        {
         "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
         "tag": "iodef",
         "value": "mailto:security@digitalocean.com"
        },
@@ -5651,6 +5549,16 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "pki.goog; cansignhttpexchanges=yes"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "ssl.com"
        }
       ],
       "issuers": [
@@ -5663,12 +5571,12 @@
        "ssl.com"
       ],
       "wild": [
-       "pki.goog",
-       "ssl.com",
        "comodoca.com",
        "digicert.com",
        "globalsign.com",
-       "letsencrypt.org"
+       "letsencrypt.org",
+       "pki.goog",
+       "ssl.com"
       ]
      },
      "advice": [
@@ -5692,7 +5600,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "akamai.com",
@@ -5761,7 +5669,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "fastly.com",
@@ -5818,7 +5726,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "oracle.com",
@@ -5878,7 +5786,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "ibm.com",
@@ -5947,7 +5855,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "hetzner.com",
@@ -6007,7 +5915,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "ovhcloud.com",
@@ -6080,7 +5988,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     }
    ]
   },
@@ -6151,7 +6059,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "youtube.com",
@@ -6217,7 +6125,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "facebook.com",
@@ -6249,7 +6157,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-25",
+     "leaf_expires": "2026-12-26",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -6269,7 +6177,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-26",
+     "leaf_issued": "2026-09-27",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -6279,14 +6187,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-25",
+      "expires": "2026-12-26",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "instagram.com",
@@ -6318,7 +6226,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-25",
+     "leaf_expires": "2026-12-26",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -6338,7 +6246,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-26",
+     "leaf_issued": "2026-09-27",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -6348,14 +6256,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-25",
+      "expires": "2026-12-26",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "whatsapp.com",
@@ -6387,7 +6295,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-25",
+     "leaf_expires": "2026-12-26",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -6407,7 +6315,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-26",
+     "leaf_issued": "2026-09-27",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -6417,14 +6325,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-25",
+      "expires": "2026-12-26",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "x.com",
@@ -6488,7 +6396,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "linkedin.com",
@@ -6548,7 +6456,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "reddit.com",
@@ -6608,7 +6516,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "wikipedia.org",
@@ -6672,7 +6580,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "amazon.com",
@@ -6732,7 +6640,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "apple.com",
@@ -6809,6 +6717,11 @@
       "records": [
        {
         "flags": 0,
+        "tag": "iodef",
+        "value": "mailto:contact_pki@apple.com"
+       },
+       {
+        "flags": 0,
         "tag": "issue",
         "value": "pki.apple.com"
        },
@@ -6816,11 +6729,6 @@
         "flags": 0,
         "tag": "issuewild",
         "value": "pki.apple.com"
-       },
-       {
-        "flags": 0,
-        "tag": "iodef",
-        "value": "mailto:contact_pki@apple.com"
        }
       ],
       "issuers": [
@@ -6845,7 +6753,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:32Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "microsoft.com",
@@ -6912,7 +6820,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "netflix.com",
@@ -6981,7 +6889,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "tiktok.com",
@@ -7041,7 +6949,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "bing.com",
@@ -7057,7 +6965,7 @@
        "source": "served"
       },
       {
-       "name": "Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation)",
+       "name": "Microsoft TLS G2 RSA CA OCSP 10 (Microsoft Corporation)",
        "key": "RSA-4096",
        "role": "intermediate",
        "p256": false,
@@ -7079,8 +6987,8 @@
        "chrome_new_cert_cutoff": "2027-09-14"
       }
      ],
-     "issuer": "Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation)",
-     "leaf_expires": "2027-03-11",
+     "issuer": "Microsoft TLS G2 RSA CA OCSP 10 (Microsoft Corporation)",
+     "leaf_expires": "2027-03-28",
      "site_key": "RSA-2048",
      "site_key_p256": false,
      "pq": false,
@@ -7100,7 +7008,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-12-01",
+     "leaf_issued": "2026-12-18",
      "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
@@ -7109,7 +7017,7 @@
       "error": "[Errno 104] Connection reset by peer"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     }
    ]
   },
@@ -7178,7 +7086,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "zoom.us",
@@ -7238,7 +7146,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "notion.so",
@@ -7331,7 +7239,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "figma.com",
@@ -7388,7 +7296,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:38Z"
     },
     {
      "host": "atlassian.com",
@@ -7445,7 +7353,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "salesforce.com",
@@ -7505,7 +7413,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "stripe.com",
@@ -7571,7 +7479,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "api.stripe.com",
@@ -7606,8 +7514,8 @@
      "leaf_expires": "2027-05-19",
      "site_key": "RSA-2048",
      "site_key_p256": false,
-     "pq": false,
-     "pq_group": null,
+     "pq": true,
+     "pq_group": "X25519MLKEM768",
      "notes": [
       "issued after 2026-09-14, the last date Chrome (153+) accepts new certificates from DigiCert Assured ID Root G2 (DigiCert Inc): Chrome may already reject it unless another path exists"
      ],
@@ -7631,7 +7539,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "paypal.com",
@@ -7691,7 +7599,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "shopify.com",
@@ -7779,7 +7687,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "dropbox.com",
@@ -7836,7 +7744,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "discord.com",
@@ -7930,7 +7838,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "okta.com",
@@ -7987,7 +7895,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "auth0.com",
@@ -8060,7 +7968,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "twilio.com",
@@ -8118,7 +8026,7 @@
       "error": "server alert 0"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     }
    ]
   },
@@ -8198,6 +8106,11 @@
        {
         "flags": 0,
         "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
         "value": "amazon.com"
        },
        {
@@ -8208,17 +8121,12 @@
        {
         "flags": 0,
         "tag": "issue",
-        "value": "pki.goog"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "digicert.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
         "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "pki.goog"
        },
        {
         "flags": 0,
@@ -8227,11 +8135,11 @@
        }
       ],
       "issuers": [
+       "digicert.com",
        "amazon.com",
        "letsencrypt.org",
-       "pki.goog",
-       "digicert.com",
        "sectigo.com",
+       "pki.goog",
        "entrust.net"
       ],
       "wild": null
@@ -8248,7 +8156,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at fbi.gov allows only amazon.com, letsencrypt.org, pki.goog, digicert.com, sectigo.com, entrust.net. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at fbi.gov allows only digicert.com, amazon.com, letsencrypt.org, sectigo.com, pki.goog, entrust.net. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -8262,7 +8170,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "cisa.gov",
@@ -8331,7 +8239,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "nsa.gov",
@@ -8395,7 +8303,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "nist.gov",
@@ -8468,7 +8376,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "whitehouse.gov",
@@ -8532,7 +8440,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "login.gov",
@@ -8596,7 +8504,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "irs.gov",
@@ -8653,7 +8561,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "usa.gov",
@@ -8717,7 +8625,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "nasa.gov",
@@ -8781,7 +8689,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "gov.uk",
@@ -8841,7 +8749,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "canada.ca",
@@ -8898,7 +8806,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:33Z"
+     "checked_at": "2026-12-19T11:59:39Z"
     },
     {
      "host": "europa.eu",
@@ -8955,7 +8863,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-18T12:40:34Z"
+     "checked_at": "2026-12-19T11:59:40Z"
     }
    ]
   }

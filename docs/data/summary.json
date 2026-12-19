@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:44:24Z",
+ "generated": "2026-12-19T12:03:54Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,39 +7,39 @@
  "microsoft_store_fetched": "2026-12-06T00:32:59Z",
  "summary": {
   "domains": 10000,
-  "answered": 8230,
-  "no_answer": 1770,
+  "answered": 8236,
+  "no_answer": 1764,
   "chrome": {
-   "ok": 6332,
-   "renewal-at-risk": 1834,
-   "no-chrome-root": 41,
+   "ok": 6375,
+   "renewal-at-risk": 1798,
+   "no-chrome-root": 40,
    "blocked": 23
   },
   "edge": {
-   "ok": 6340,
-   "renewal-at-risk": 1834,
-   "no-microsoft-root": 33,
+   "ok": 6383,
+   "renewal-at-risk": 1798,
+   "no-microsoft-root": 32,
    "blocked": 23
   },
   "windows": {
-   "ok": 8185,
-   "no-microsoft-root": 33,
+   "ok": 8192,
+   "no-microsoft-root": 32,
    "blocked": 10,
    "renewal-at-risk": 2
   },
-  "p256_ca": 1857,
+  "p256_ca": 1821,
   "windows_p256_root": 12,
-  "pq": 5377,
+  "pq": 5384,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 1793,
+   "WE1 (Google Trust Services)": 1758,
    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 14,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 11,
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 11,
    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": 7,
    "Amazon ECDSA 256 M01": 6,
-   "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 3,
    "Amazon ECDSA 256 M04": 3,
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 2,
+   "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 2,
    "InCommon ECC OV SSL CA 3 (InCommon, LLC)": 2,
    "Sectigo Public Server Authentication CA EV E36 (Sectigo Limited)": 1,
    "Amazon ECDSA 256 S21": 1,
@@ -49,7 +49,7 @@
   },
   "by_p256_ca_status": {
    "WE1 (Google Trust Services)": {
-    "R": 1793
+    "R": 1758
    },
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": {
     "R": 2
@@ -59,7 +59,7 @@
     "B": 2
    },
    "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": {
-    "R": 3
+    "R": 2
    },
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": {
     "R": 8,
@@ -108,39 +108,119 @@
    }
   },
   "second_cert": {
-   "at_risk": 1857,
-   "safe": 1458,
-   "safe_operator_fixable": 123,
+   "at_risk": 1821,
+   "safe": 1429,
+   "safe_operator_fixable": 119,
    "at_risk_too": 0,
-   "none": 398,
+   "none": 391,
    "unknown": 1
   },
-  "cloudflare_universal": 1695,
+  "cloudflare_universal": 1663,
   "by_rank": {
    "1-1000": {
-    "answered": 767,
-    "p256_ca": 103
+    "answered": 770,
+    "p256_ca": 99
    },
    "1001-10000": {
-    "answered": 7463,
-    "p256_ca": 1754
+    "answered": 7466,
+    "p256_ca": 1722
    }
   },
-  "seconds": 229
+  "seconds": 253
  },
- "changes_since": "2026-12-17",
+ "changes_since": "2026-12-18",
  "changes": [
   {
    "rank": 482,
    "domain": "mzstatic.com",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "Apple Public Server ECC CA 1 - G1 (Apple Inc.)"
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 512,
+   "domain": "shop.app",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 800,
+   "domain": "hugedomains.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 836,
+   "domain": "digitaloceanspaces.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 1102,
+   "domain": "lichess.org",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
    "rank": 1445,
    "domain": "ptt.cc",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 1582,
+   "domain": "qorno.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 1734,
+   "domain": "az24.vn",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 2162,
+   "domain": "dpbossb.net",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 3252,
+   "domain": "postman.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 3568,
+   "domain": "leadconnectorhq.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 4193,
+   "domain": "opencode.ai",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
@@ -150,37 +230,237 @@
    "rank": 4315,
    "domain": "gmarket.co.kr",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
-   "rank": 6077,
-   "domain": "rnp.br",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 6252,
-   "domain": "angelone.in",
-   "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 6390,
-   "domain": "thehackernews.com",
+   "rank": 5157,
+   "domain": "bentley.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 7735,
-   "domain": "xfeed.com",
+   "rank": 5214,
+   "domain": "namebright.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5966,
+   "domain": "pp.ru",
+   "for": "chrome",
+   "from": "no-chrome-root",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5966,
+   "domain": "pp.ru",
+   "for": "windows",
+   "from": "no-chrome-root",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5984,
+   "domain": "castbox.fm",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6112,
+   "domain": "foundationdns.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6252,
+   "domain": "angelone.in",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6325,
+   "domain": "pawchive.pw",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6516,
+   "domain": "heute.at",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6680,
+   "domain": "collinsdictionary.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7050,
+   "domain": "clamav.net",
+   "for": "chrome",
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
+  },
+  {
+   "rank": 7081,
+   "domain": "tickettailor.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7263,
+   "domain": "nfpa.org",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7714,
+   "domain": "zeffy.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7941,
+   "domain": "perfectgirls.xxx",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7982,
+   "domain": "shop.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8165,
+   "domain": "cnnamador.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8570,
+   "domain": "assoass.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8664,
+   "domain": "sport.ro",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8706,
+   "domain": "famethemes.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9648,
+   "domain": "banglachotikahinii.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9693,
+   "domain": "oolveris.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9709,
+   "domain": "azureserv.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9723,
+   "domain": "watchanimeworld.one",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9767,
+   "domain": "nunuporn.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9782,
+   "domain": "leaktube.net",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9811,
+   "domain": "steadfast.com.bd",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9896,
+   "domain": "enloteria.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 9953,
+   "domain": "crickexnow.vip",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
