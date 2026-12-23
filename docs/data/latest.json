@@ -1,32 +1,42 @@
 {
- "generated": "2026-12-22T13:56:51Z",
+ "generated": "2026-12-23T13:44:05Z",
  "cutoff": "2027-03-15",
  "rule": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
  "store_version": 46,
  "summary": {
-  "checked": 105,
-  "errors": 1,
-  "p256_ca": 22,
+  "checked": 106,
+  "errors": 0,
+  "p256_ca": 20,
   "blocked": 0,
-  "renewal_at_risk": 22,
+  "renewal_at_risk": 20,
   "alt_path": 0,
-  "ok": 83,
+  "ok": 86,
   "no_chrome_root": 0,
-  "edge_p256_ca": 22,
+  "edge_p256_ca": 20,
   "windows_p256_root": 0,
   "windows_blocked": 0,
   "pq": 94,
-  "site_key_p256": 56,
+  "site_key_p256": 57,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 20,
-   "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 1,
+   "WE1 (Google Trust Services)": 17,
+   "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 2,
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 1
   }
  },
- "changes_since": "2026-12-21",
+ "changes_since": "2026-12-22",
  "changes": [
   {
-   "host": "x.ai",
+   "host": "grok.com",
+   "from": "renewal-at-risk",
+   "to": "ok"
+  },
+  {
+   "host": "replicate.com",
+   "from": "renewal-at-risk",
+   "to": "ok"
+  },
+  {
+   "host": "character.ai",
    "from": "renewal-at-risk",
    "to": "ok"
   }
@@ -203,7 +213,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "chatgpt.com",
@@ -297,7 +307,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "api.openai.com",
@@ -467,7 +477,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "anthropic.com",
@@ -540,7 +550,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "claude.ai",
@@ -613,7 +623,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "api.anthropic.com",
@@ -747,7 +757,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "x.ai",
@@ -813,15 +823,13 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "grok.com",
-     "status": "renewal-at-risk",
-     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-11, before 15 March 2027: its replacement must come from a CA without a P-256 key",
-     "p256_ca": [
-      "WE1 (Google Trust Services)"
-     ],
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
      "path": [
       {
        "name": "grok.com",
@@ -831,10 +839,10 @@
        "source": "served"
       },
       {
-       "name": "WE1 (Google Trust Services)",
-       "key": "ECDSA P-256",
+       "name": "WE6 (Google Trust Services)",
+       "key": "ECDSA P-384",
        "role": "intermediate",
-       "p256": true,
+       "p256": false,
        "source": "served"
       },
       {
@@ -845,19 +853,17 @@
        "source": "chrome-root-store"
       }
      ],
-     "issuer": "WE1 (Google Trust Services)",
-     "leaf_expires": "2027-02-11",
+     "issuer": "WE6 (Google Trust Services)",
+     "leaf_expires": "2027-02-20",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
      "pq_group": "X25519MLKEM768",
      "notes": [],
      "edge": {
-      "status": "renewal-at-risk",
-      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-11, before 15 March 2027: its replacement must avoid it",
-      "p256_ca": [
-       "WE1 (Google Trust Services)"
-      ],
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
      "windows": {
@@ -866,8 +872,8 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-11-13",
-     "worst": "renewal-at-risk",
+     "leaf_issued": "2026-12-22",
+     "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
       "kind": "rsa",
@@ -876,113 +882,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-02-11",
+      "expires": "2027-03-22",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
-     "caa": {
-      "at": "grok.com",
-      "records": [
-       {
-        "flags": 0,
-        "tag": "iodef",
-        "value": "mailto:caa-reports@x.ai"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "ssl.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "comodoca.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "digicert.com; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "letsencrypt.org"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "pki.goog; cansignhttpexchanges=yes"
-       },
-       {
-        "flags": 0,
-        "tag": "issuewild",
-        "value": "ssl.com"
-       }
-      ],
-      "issuers": [
-       "comodoca.com",
-       "digicert.com",
-       "letsencrypt.org",
-       "pki.goog",
-       "ssl.com"
-      ],
-      "wild": [
-       "comodoca.com",
-       "digicert.com",
-       "letsencrypt.org",
-       "pki.goog",
-       "ssl.com"
-      ]
-     },
-     "advice": [
-      {
-       "kind": "cloudflare",
-       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
-       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
-      },
-      {
-       "kind": "renewal",
-       "text": "This certificate expires 2027-02-11, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
-      },
-      {
-       "kind": "caa",
-       "text": "CAA at grok.com allows only comodoca.com, digicert.com, letsencrypt.org, pki.goog, ssl.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
-      },
-      {
-       "kind": "ca",
-       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
-       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
-      }
-     ],
-     "hsts": {
-      "max_age": 31536000,
-      "include_subdomains": true,
-      "preload": false,
-      "raw": "max-age=31536000; includeSubDomains"
-     },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "advice": [],
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "api.x.ai",
@@ -1169,7 +1076,7 @@
       "preload": false,
       "raw": "max-age=31536000"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "gemini.google.com",
@@ -1235,7 +1142,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "generativelanguage.googleapis.com",
@@ -1301,7 +1208,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "mistral.ai",
@@ -1465,7 +1372,7 @@
       "preload": true,
       "raw": "max-age=15552000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:00Z"
     },
     {
      "host": "api.mistral.ai",
@@ -1531,7 +1438,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "huggingface.co",
@@ -1588,7 +1495,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "openrouter.ai",
@@ -1682,7 +1589,7 @@
       "preload": false,
       "raw": "max-age=63072000; includeSubDomains"
      },
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "perplexity.ai",
@@ -1713,7 +1620,7 @@
       }
      ],
      "issuer": "WE6 (Google Trust Services)",
-     "leaf_expires": "2027-02-17",
+     "leaf_expires": "2027-02-20",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -1731,7 +1638,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-12-19",
+     "leaf_issued": "2026-12-22",
      "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
@@ -1741,14 +1648,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-03-20",
+      "expires": "2027-03-22",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:46Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "cohere.com",
@@ -1812,7 +1719,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "api.cohere.com",
@@ -1876,7 +1783,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "together.ai",
@@ -2040,7 +1947,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "groq.com",
@@ -2104,7 +2011,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "api.groq.com",
@@ -2279,7 +2186,7 @@
       "preload": false,
       "raw": "max-age=15552000"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "deepseek.com",
@@ -2336,7 +2243,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "api.deepseek.com",
@@ -2393,15 +2300,13 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "replicate.com",
-     "status": "renewal-at-risk",
-     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-15, before 15 March 2027: its replacement must come from a CA without a P-256 key",
-     "p256_ca": [
-      "WE1 (Google Trust Services)"
-     ],
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
      "path": [
       {
        "name": "replicate.com",
@@ -2411,10 +2316,10 @@
        "source": "served"
       },
       {
-       "name": "WE1 (Google Trust Services)",
-       "key": "ECDSA P-256",
+       "name": "WE6 (Google Trust Services)",
+       "key": "ECDSA P-384",
        "role": "intermediate",
-       "p256": true,
+       "p256": false,
        "source": "served"
       },
       {
@@ -2425,19 +2330,17 @@
        "source": "chrome-root-store"
       }
      ],
-     "issuer": "WE1 (Google Trust Services)",
-     "leaf_expires": "2027-02-15",
+     "issuer": "WE6 (Google Trust Services)",
+     "leaf_expires": "2027-02-21",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
      "pq_group": "X25519MLKEM768",
      "notes": [],
      "edge": {
-      "status": "renewal-at-risk",
-      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-15, before 15 March 2027: its replacement must avoid it",
-      "p256_ca": [
-       "WE1 (Google Trust Services)"
-      ],
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
      "windows": {
@@ -2446,8 +2349,8 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-12-17",
-     "worst": "renewal-at-risk",
+     "leaf_issued": "2026-12-23",
+     "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
       "kind": "rsa",
@@ -2456,38 +2359,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-03-17",
+      "expires": "2027-03-23",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
-     "caa": {
-      "at": null
-     },
-     "advice": [
-      {
-       "kind": "cloudflare",
-       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
-       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
-      },
-      {
-       "kind": "renewal",
-       "text": "This certificate expires 2027-02-15, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
-      },
-      {
-       "kind": "ca",
-       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
-       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
-      }
-     ],
-     "hsts": {
-      "max_age": 15552000,
-      "include_subdomains": false,
-      "preload": false,
-      "raw": "max-age=15552000"
-     },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "advice": [],
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "elevenlabs.io",
@@ -2544,7 +2423,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "stability.ai",
@@ -2608,7 +2487,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "midjourney.com",
@@ -2674,15 +2553,13 @@
       "via": "openssl"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "character.ai",
-     "status": "renewal-at-risk",
-     "headline": "P-256 CA key in the chain. This certificate expires 2027-02-10, before 15 March 2027: its replacement must come from a CA without a P-256 key",
-     "p256_ca": [
-      "WE1 (Google Trust Services)"
-     ],
+     "status": "ok",
+     "headline": "Not affected: no CA key in the chain is P-256",
+     "p256_ca": [],
      "path": [
       {
        "name": "character.ai",
@@ -2692,10 +2569,10 @@
        "source": "served"
       },
       {
-       "name": "WE1 (Google Trust Services)",
-       "key": "ECDSA P-256",
+       "name": "WE6 (Google Trust Services)",
+       "key": "ECDSA P-384",
        "role": "intermediate",
-       "p256": true,
+       "p256": false,
        "source": "served"
       },
       {
@@ -2706,19 +2583,17 @@
        "source": "chrome-root-store"
       }
      ],
-     "issuer": "WE1 (Google Trust Services)",
-     "leaf_expires": "2027-02-10",
+     "issuer": "WE6 (Google Trust Services)",
+     "leaf_expires": "2027-02-20",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
      "pq_group": "X25519MLKEM768",
      "notes": [],
      "edge": {
-      "status": "renewal-at-risk",
-      "headline": "Edge: P-256 CA key in the chain (WE1 (Google Trust Services)); this certificate expires 2027-02-10, before 15 March 2027: its replacement must avoid it",
-      "p256_ca": [
-       "WE1 (Google Trust Services)"
-      ],
+      "status": "ok",
+      "headline": "Edge: not affected",
+      "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
      "windows": {
@@ -2727,8 +2602,8 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-12-12",
-     "worst": "renewal-at-risk",
+     "leaf_issued": "2026-12-22",
+     "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
       "kind": "rsa",
@@ -2737,33 +2612,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-03-12",
+      "expires": "2027-03-23",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
-     "caa": {
-      "at": null
-     },
-     "advice": [
-      {
-       "kind": "cloudflare",
-       "text": "This site is served by Cloudflare, which chooses the CA for its Universal certificates. Free zones get only an ECDSA certificate, and Cloudflare serves ECDSA first, so Chrome gets it even on paid zones that also have RSA. Choosing the CA needs Advanced Certificate Manager, a paid add-on: there a certificate from Let's Encrypt (whose ECDSA chain is P-384 throughout) avoids the rule. Without it, the fix depends on Cloudflare changing CA before the certificate renews; Cloudflare had said nothing about this rule as of 6 December 2026.",
-       "source": "https://developers.cloudflare.com/ssl/edge-certificates/troubleshooting/ca-faq/"
-      },
-      {
-       "kind": "renewal",
-       "text": "This certificate expires 2027-02-10, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
-      },
-      {
-       "kind": "ca",
-       "text": "Google Trust Services has paused ECDSA issuance until it has intermediates with P-384 keys; its RSA issuance is unchanged (notice of 3 December 2026). It gives no date for the new intermediates.",
-       "source": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults"
-      }
-     ],
-     "hsts": null,
-     "checked_at": "2026-12-22T13:56:47Z"
+     "advice": [],
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "cursor.com",
@@ -2827,7 +2683,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     }
    ]
   },
@@ -2977,12 +2833,152 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubdomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "api.github.com",
-     "status": "error",
-     "error": "api.github.com resolves to a non-public address (127.0.0.2); refused"
+     "status": "renewal-at-risk",
+     "headline": "P-256 CA key in the chain. This certificate expires 2027-01-25, before 15 March 2027: its replacement must come from a CA without a P-256 key",
+     "p256_ca": [
+      "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+     ],
+     "path": [
+      {
+       "name": "*.github.com",
+       "key": "ECDSA P-256",
+       "role": "leaf",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+       "key": "ECDSA P-256",
+       "role": "intermediate",
+       "p256": true,
+       "source": "served"
+      },
+      {
+       "name": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)",
+       "key": "ECDSA P-384",
+       "role": "root",
+       "p256": false,
+       "source": "chrome-root-store"
+      }
+     ],
+     "issuer": "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)",
+     "leaf_expires": "2027-01-25",
+     "site_key": "ECDSA P-256",
+     "site_key_p256": true,
+     "pq": false,
+     "pq_group": null,
+     "notes": [],
+     "edge": {
+      "status": "renewal-at-risk",
+      "headline": "Edge: P-256 CA key in the chain (Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)); this certificate expires 2027-01-25, before 15 March 2027: its replacement must avoid it",
+      "p256_ca": [
+       "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)"
+      ],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "windows": {
+      "status": "ok",
+      "headline": "Windows: not affected",
+      "p256_ca": [],
+      "root": "Sectigo Public Server Authentication Root E46 (Sectigo Limited)"
+     },
+     "leaf_issued": "2026-10-28",
+     "worst": "renewal-at-risk",
+     "p384_key_exchange": false,
+     "other_cert": {
+      "kind": "rsa",
+      "present": true,
+      "status": "ok",
+      "worst": "ok",
+      "key": "RSA-4096",
+      "issuer": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)",
+      "expires": "2027-03-05",
+      "p256_ca": [],
+      "edge": "ok",
+      "windows": "ok",
+      "via": "tls1.2"
+     },
+     "caa": {
+      "at": "github.com",
+      "records": [
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "globalsign.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "digicert.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "letsencrypt.org"
+       },
+       {
+        "flags": 0,
+        "tag": "issuewild",
+        "value": "sectigo.com"
+       }
+      ],
+      "issuers": [
+       "digicert.com",
+       "globalsign.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ],
+      "wild": [
+       "digicert.com",
+       "letsencrypt.org",
+       "sectigo.com"
+      ]
+     },
+     "advice": [
+      {
+       "kind": "fix",
+       "text": "This server already has an RSA certificate (Sectigo Public Server Authentication CA DV R36 (Sectigo Limited)) that no rule affects. Clients that accept ECDSA (as Chrome does, and as this check did) are given the ECDSA one. Stop serving the ECDSA certificate, or replace it with one from a CA key that is not P-256, and every client gets a working chain."
+      },
+      {
+       "kind": "renewal",
+       "text": "This certificate expires 2027-01-25, before the cutoff. The replacement must come from a CA key that is not P-256: an RSA certificate, or ECDSA from a P-384 intermediate and root. Check again after it renews."
+      },
+      {
+       "kind": "caa",
+       "text": "CAA at github.com allows only digicert.com, globalsign.com, letsencrypt.org, sectigo.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+      },
+      {
+       "kind": "ca",
+       "text": "Sectigo had published no plan for its P-256 intermediates (E36, E40) as of 6 December 2026. Its RSA chains are not affected: ask for an RSA certificate, or ask Sectigo for an ECDSA chain without a P-256 key.",
+       "source": null
+      }
+     ],
+     "hsts": {
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "raw": "max-age=31536000; includeSubdomains; preload"
+     },
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "gitlab.com",
@@ -3039,7 +3035,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "bitbucket.org",
@@ -3105,7 +3101,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "npmjs.com",
@@ -3281,7 +3277,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "registry.npmjs.org",
@@ -3347,7 +3343,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "pypi.org",
@@ -3404,7 +3400,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "files.pythonhosted.org",
@@ -3461,7 +3457,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "crates.io",
@@ -3521,7 +3517,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "hub.docker.com",
@@ -3594,7 +3590,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "stackoverflow.com",
@@ -3667,7 +3663,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "vercel.com",
@@ -3731,7 +3727,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "netlify.com",
@@ -3791,7 +3787,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "supabase.com",
@@ -3855,7 +3851,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "fly.io",
@@ -3920,7 +3916,7 @@
       "error": "server alert 49"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "render.com",
@@ -4064,7 +4060,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "heroku.com",
@@ -4128,7 +4124,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "go.dev",
@@ -4185,7 +4181,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "proxy.golang.org",
@@ -4251,7 +4247,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:01Z"
     },
     {
      "host": "rubygems.org",
@@ -4311,7 +4307,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     }
    ]
   },
@@ -4373,7 +4369,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "console.aws.amazon.com",
@@ -4430,7 +4426,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "cloud.google.com",
@@ -4496,7 +4492,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "console.cloud.google.com",
@@ -4562,7 +4558,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "azure.microsoft.com",
@@ -4629,7 +4625,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "portal.azure.com",
@@ -4696,7 +4692,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "cloudflare.com",
@@ -4865,7 +4861,7 @@
       "preload": false,
       "raw": "max-age=15780000; includeSubDomains"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "dash.cloudflare.com",
@@ -5034,7 +5030,7 @@
       "preload": false,
       "raw": "max-age=86400; includeSubDomains"
      },
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "digitalocean.com",
@@ -5107,7 +5103,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "akamai.com",
@@ -5176,7 +5172,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "fastly.com",
@@ -5233,7 +5229,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "oracle.com",
@@ -5293,7 +5289,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "ibm.com",
@@ -5362,7 +5358,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "hetzner.com",
@@ -5422,7 +5418,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "ovhcloud.com",
@@ -5495,7 +5491,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     }
    ]
   },
@@ -5566,7 +5562,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "youtube.com",
@@ -5632,7 +5628,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "facebook.com",
@@ -5664,7 +5660,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-29",
+     "leaf_expires": "2026-12-30",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -5684,7 +5680,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-30",
+     "leaf_issued": "2026-10-01",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -5694,14 +5690,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-29",
+      "expires": "2026-12-30",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "instagram.com",
@@ -5733,7 +5729,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-29",
+     "leaf_expires": "2026-12-30",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -5753,7 +5749,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-30",
+     "leaf_issued": "2026-10-01",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -5763,14 +5759,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-29",
+      "expires": "2026-12-30",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "whatsapp.com",
@@ -5802,7 +5798,7 @@
       }
      ],
      "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-     "leaf_expires": "2026-12-29",
+     "leaf_expires": "2026-12-30",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -5822,7 +5818,7 @@
       "p256_ca": [],
       "root": "DigiCert Global Root G2 (DigiCert Inc)"
      },
-     "leaf_issued": "2026-09-30",
+     "leaf_issued": "2026-10-01",
      "worst": "ok",
      "p384_key_exchange": false,
      "other_cert": {
@@ -5832,14 +5828,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc)",
-      "expires": "2026-12-29",
+      "expires": "2026-12-30",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "x.com",
@@ -5903,7 +5899,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "linkedin.com",
@@ -5963,7 +5959,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "reddit.com",
@@ -6023,7 +6019,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "wikipedia.org",
@@ -6087,7 +6083,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "amazon.com",
@@ -6147,7 +6143,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "apple.com",
@@ -6260,7 +6256,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-22T13:56:47Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "microsoft.com",
@@ -6327,7 +6323,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "netflix.com",
@@ -6396,7 +6392,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "tiktok.com",
@@ -6456,7 +6452,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     },
     {
      "host": "bing.com",
@@ -6524,7 +6520,7 @@
       "error": "[Errno 104] Connection reset by peer"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:02Z"
     }
    ]
   },
@@ -6593,7 +6589,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "zoom.us",
@@ -6653,7 +6649,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "notion.so",
@@ -6746,7 +6742,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "figma.com",
@@ -6803,7 +6799,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "atlassian.com",
@@ -6834,7 +6830,7 @@
       }
      ],
      "issuer": "Amazon RSA 2048 S21",
-     "leaf_expires": "2027-06-20",
+     "leaf_expires": "2027-07-02",
      "site_key": "RSA-2048",
      "site_key_p256": false,
      "pq": true,
@@ -6852,7 +6848,7 @@
       "p256_ca": [],
       "root": "Amazon Root CA 1"
      },
-     "leaf_issued": "2026-12-04",
+     "leaf_issued": "2026-12-16",
      "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
@@ -6860,7 +6856,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "salesforce.com",
@@ -6920,7 +6916,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "stripe.com",
@@ -6986,7 +6982,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "api.stripe.com",
@@ -7046,7 +7042,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "paypal.com",
@@ -7106,7 +7102,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "shopify.com",
@@ -7194,7 +7190,7 @@
       }
      ],
      "hsts": null,
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "dropbox.com",
@@ -7251,7 +7247,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "discord.com",
@@ -7345,7 +7341,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "okta.com",
@@ -7402,7 +7398,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "auth0.com",
@@ -7475,7 +7471,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "twilio.com",
@@ -7533,7 +7529,7 @@
       "error": "server alert 0"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     }
    ]
   },
@@ -7613,17 +7609,7 @@
        {
         "flags": 0,
         "tag": "issue",
-        "value": "sectigo.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
         "value": "digicert.com"
-       },
-       {
-        "flags": 0,
-        "tag": "issue",
-        "value": "pki.goog"
        },
        {
         "flags": 0,
@@ -7633,21 +7619,31 @@
        {
         "flags": 0,
         "tag": "issue",
-        "value": "amazon.com"
+        "value": "pki.goog"
        },
        {
         "flags": 0,
         "tag": "issue",
         "value": "entrust.net"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "sectigo.com"
+       },
+       {
+        "flags": 0,
+        "tag": "issue",
+        "value": "amazon.com"
        }
       ],
       "issuers": [
-       "sectigo.com",
        "digicert.com",
-       "pki.goog",
        "letsencrypt.org",
-       "amazon.com",
-       "entrust.net"
+       "pki.goog",
+       "entrust.net",
+       "sectigo.com",
+       "amazon.com"
       ],
       "wild": null
      },
@@ -7663,7 +7659,7 @@
       },
       {
        "kind": "caa",
-       "text": "CAA at fbi.gov allows only sectigo.com, digicert.com, pki.goog, letsencrypt.org, amazon.com, entrust.net. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
+       "text": "CAA at fbi.gov allows only digicert.com, letsencrypt.org, pki.goog, entrust.net, sectigo.com, amazon.com. If the fix is a certificate from another CA, add that CA's CAA identifier first, or issuance fails."
       },
       {
        "kind": "ca",
@@ -7677,7 +7673,7 @@
       "preload": true,
       "raw": "max-age=31536000; includeSubDomains; preload"
      },
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "cisa.gov",
@@ -7746,7 +7742,7 @@
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "nsa.gov",
@@ -7810,7 +7806,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "nist.gov",
@@ -7841,7 +7837,7 @@
       }
      ],
      "issuer": "WE6 (Google Trust Services)",
-     "leaf_expires": "2027-02-18",
+     "leaf_expires": "2027-02-21",
      "site_key": "ECDSA P-256",
      "site_key_p256": true,
      "pq": true,
@@ -7859,7 +7855,7 @@
       "p256_ca": [],
       "root": "GTS Root R4 (Google Trust Services LLC)"
      },
-     "leaf_issued": "2026-12-20",
+     "leaf_issued": "2026-12-23",
      "worst": "ok",
      "p384_key_exchange": true,
      "other_cert": {
@@ -7869,14 +7865,14 @@
       "worst": "ok",
       "key": "RSA-2048",
       "issuer": "WR1 (Google Trust Services)",
-      "expires": "2027-03-20",
+      "expires": "2027-03-23",
       "p256_ca": [],
       "edge": "ok",
       "windows": "ok",
       "via": "tls1.2"
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "whitehouse.gov",
@@ -7940,7 +7936,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "login.gov",
@@ -8004,7 +8000,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "irs.gov",
@@ -8061,7 +8057,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "usa.gov",
@@ -8125,7 +8121,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "nasa.gov",
@@ -8189,7 +8185,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "gov.uk",
@@ -8246,7 +8242,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "canada.ca",
@@ -8303,7 +8299,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:03Z"
     },
     {
      "host": "europa.eu",
@@ -8360,7 +8356,7 @@
       "present": false
      },
      "advice": [],
-     "checked_at": "2026-12-22T13:56:48Z"
+     "checked_at": "2026-12-23T13:44:04Z"
     }
    ]
   }
