@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:59:09Z",
+ "generated": "2027-01-02T13:43:19Z",
  "list": "Tranco list Q2Z24 (https://tranco-list.eu/list/Q2Z24), created 2026-12-04, top 10000. Cite: Le Pochat et al., NDSS 2019.",
  "cutoff": "2027-03-15",
  "windows_cutoff": "2027-02-23",
@@ -7,31 +7,31 @@
  "microsoft_store_fetched": "2026-12-28T16:32:56Z",
  "summary": {
   "domains": 10000,
-  "answered": 8233,
-  "no_answer": 1767,
+  "answered": 8207,
+  "no_answer": 1793,
   "chrome": {
-   "ok": 7210,
-   "renewal-at-risk": 957,
-   "no-chrome-root": 43,
+   "ok": 7299,
+   "renewal-at-risk": 841,
+   "no-chrome-root": 44,
    "blocked": 23
   },
   "edge": {
-   "ok": 7218,
-   "renewal-at-risk": 957,
-   "no-microsoft-root": 35,
+   "ok": 7307,
+   "renewal-at-risk": 841,
+   "no-microsoft-root": 36,
    "blocked": 23
   },
   "windows": {
-   "ok": 8186,
-   "no-microsoft-root": 35,
+   "ok": 8159,
+   "no-microsoft-root": 36,
    "blocked": 10,
    "renewal-at-risk": 2
   },
-  "p256_ca": 980,
+  "p256_ca": 864,
   "windows_p256_root": 12,
-  "pq": 5432,
+  "pq": 5407,
   "by_p256_ca": {
-   "WE1 (Google Trust Services)": 924,
+   "WE1 (Google Trust Services)": 808,
    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 13,
    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 11,
    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 9,
@@ -47,11 +47,11 @@
    "Amazon ECDSA 256 S17": 1
   },
   "by_p256_ca_status": {
-   "WE1 (Google Trust Services)": {
-    "R": 924
-   },
    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": {
     "R": 2
+   },
+   "WE1 (Google Trust Services)": {
+    "R": 808
    },
    "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": {
     "R": 2
@@ -104,415 +104,431 @@
    }
   },
   "second_cert": {
-   "at_risk": 980,
-   "safe": 807,
-   "safe_operator_fixable": 92,
+   "at_risk": 864,
+   "safe": 713,
+   "safe_operator_fixable": 91,
    "at_risk_too": 0,
-   "none": 172,
+   "none": 150,
    "unknown": 1
   },
-  "cloudflare_universal": 853,
+  "cloudflare_universal": 738,
   "by_rank": {
    "1-1000": {
-    "answered": 769,
-    "p256_ca": 65
+    "answered": 770,
+    "p256_ca": 58
    },
    "1001-10000": {
-    "answered": 7464,
-    "p256_ca": 915
+    "answered": 7437,
+    "p256_ca": 806
    }
   },
-  "seconds": 237
+  "seconds": 262
  },
- "changes_since": "2026-12-31",
+ "changes_since": "2027-01-01",
  "changes": [
   {
-   "rank": 309,
-   "domain": "tinyurl.com",
+   "rank": 2,
+   "domain": "cloudflare.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 599,
-   "domain": "jquery.com",
+   "rank": 172,
+   "domain": "w3.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1324,
-   "domain": "haberler.com",
+   "rank": 202,
+   "domain": "medium.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1385,
-   "domain": "missav.ws",
+   "rank": 691,
+   "domain": "stripchat.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1422,
-   "domain": "jutarnji.hr",
+   "rank": 692,
+   "domain": "itch.io",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1477,
-   "domain": "superporn.com",
+   "rank": 945,
+   "domain": "curseforge.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1523,
-   "domain": "18comic.vip",
+   "rank": 975,
+   "domain": "flightradar24.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1528,
-   "domain": "missav.ai",
+   "rank": 1034,
+   "domain": "crazygames.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1593,
-   "domain": "desitales2.com",
+   "rank": 1036,
+   "domain": "letterboxd.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1602,
-   "domain": "syosetu.org",
+   "rank": 1132,
+   "domain": "plos.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1626,
-   "domain": "twkan.com",
+   "rank": 1360,
+   "domain": "dagbladet.no",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1658,
-   "domain": "betano.pe",
+   "rank": 1406,
+   "domain": "toyhou.se",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1738,
-   "domain": "antarvasna3.com",
+   "rank": 1514,
+   "domain": "pussyspace.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1763,
-   "domain": "freesexkahani.com",
+   "rank": 1541,
+   "domain": "shahvani.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 1832,
-   "domain": "investing.com",
+   "rank": 1543,
+   "domain": "tabletki.ua",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2039,
-   "domain": "conectate.com.do",
+   "rank": 1594,
+   "domain": "serviporno.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2042,
-   "domain": "p4455.com",
+   "rank": 1628,
+   "domain": "autoplius.lt",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2270,
-   "domain": "wpengine.com",
+   "rank": 1654,
+   "domain": "skelbiu.lt",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2312,
-   "domain": "signal.org",
+   "rank": 1732,
+   "domain": "xxxhindi.to",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2499,
-   "domain": "opensource.org",
+   "rank": 1758,
+   "domain": "mobcup.fm",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2730,
-   "domain": "redis.io",
+   "rank": 1789,
+   "domain": "dpboss.tax",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 2904,
-   "domain": "ipapi.co",
+   "rank": 1862,
+   "domain": "moodle.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 3028,
-   "domain": "drpc.org",
+   "rank": 1979,
+   "domain": "crossthegame.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 3564,
-   "domain": "politico.eu",
+   "rank": 2121,
+   "domain": "youtest.me",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 3722,
-   "domain": "mygaru.com",
+   "rank": 2168,
+   "domain": "browserleaks.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4102,
-   "domain": "grandviewresearch.com",
+   "rank": 2228,
+   "domain": "getbootstrap.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4214,
-   "domain": "gitlab.io",
+   "rank": 2257,
+   "domain": "trustedstack.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4338,
-   "domain": "japantimes.co.jp",
+   "rank": 2288,
+   "domain": "permutive.app",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4606,
-   "domain": "apptentive.com",
+   "rank": 2485,
+   "domain": "crunchyroll.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4696,
-   "domain": "domain.com",
+   "rank": 2748,
+   "domain": "ilo.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4762,
-   "domain": "foreignpolicy.com",
+   "rank": 2905,
+   "domain": "webs.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4925,
-   "domain": "worldometers.info",
+   "rank": 3125,
+   "domain": "domaindetails.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4955,
-   "domain": "1337x.to",
+   "rank": 3136,
+   "domain": "brandbucket.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 4966,
-   "domain": "banahosting.com",
+   "rank": 3221,
+   "domain": "joomla.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5056,
-   "domain": "kadencewp.com",
+   "rank": 3358,
+   "domain": "heylink.me",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5108,
-   "domain": "prweb.com",
+   "rank": 3719,
+   "domain": "remotepc.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5154,
-   "domain": "vdo.ai",
+   "rank": 3774,
+   "domain": "ispconfig.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5245,
-   "domain": "axiom.trade",
+   "rank": 3908,
+   "domain": "a-ads.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5267,
-   "domain": "expo.dev",
+   "rank": 4079,
+   "domain": "gulfnews.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5399,
-   "domain": "apkpure.net",
+   "rank": 4162,
+   "domain": "freewebnovel.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5569,
-   "domain": "imunify360.com",
+   "rank": 4268,
+   "domain": "paylocity.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5609,
-   "domain": "metal-archives.com",
+   "rank": 4273,
+   "domain": "desikahani2.net",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5620,
-   "domain": "berliner-zeitung.de",
+   "rank": 4291,
+   "domain": "koselarab.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5671,
-   "domain": "capterra.com",
+   "rank": 4311,
+   "domain": "dynadot.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5683,
-   "domain": "temp-mail.org",
+   "rank": 4795,
+   "domain": "remove.bg",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5784,
-   "domain": "bstats.org",
+   "rank": 4845,
+   "domain": "modsecurity.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5804,
-   "domain": "medrxiv.org",
+   "rank": 5139,
+   "domain": "serverwatch.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5870,
-   "domain": "doaj.org",
+   "rank": 5221,
+   "domain": "tailwindcss.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 5923,
-   "domain": "4chan.org",
+   "rank": 5578,
+   "domain": "angi.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5801,
+   "domain": "4pda.to",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5855,
+   "domain": "pagina12.com.ar",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
@@ -522,645 +538,501 @@
    "rank": 5966,
    "domain": "pp.ru",
    "for": "chrome",
-   "from": "ok",
-   "to": "no-chrome-root",
+   "from": "no-chrome-root",
+   "to": "ok",
    "ca": null
   },
   {
    "rank": 5966,
    "domain": "pp.ru",
    "for": "windows",
+   "from": "no-chrome-root",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 5979,
+   "domain": "beacons.ai",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6160,
+   "domain": "jeuxvideo.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6174,
+   "domain": "btttag.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6180,
+   "domain": "tsn.ua",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6207,
+   "domain": "hostmonster.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6210,
+   "domain": "procyclingstats.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6307,
+   "domain": "nairaland.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6755,
+   "domain": "flightrising.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6769,
+   "domain": "glosbe.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6841,
+   "domain": "cloudflare-gateway.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 6876,
+   "domain": "violity.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7130,
+   "domain": "censor.net",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7259,
+   "domain": "hackernoon.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7326,
+   "domain": "vhlcentral.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7332,
+   "domain": "yesporn.vip",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7398,
+   "domain": "bash.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7399,
+   "domain": "hdporncomics.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7448,
+   "domain": "bitchute.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7468,
+   "domain": "marmiton.org",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7540,
+   "domain": "pokemondb.net",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7553,
+   "domain": "gsp.ro",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7570,
+   "domain": "cash.app",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7657,
+   "domain": "librarything.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7659,
+   "domain": "hanime.tv",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7707,
+   "domain": "jetpunk.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7733,
+   "domain": "aruodas.lt",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7840,
+   "domain": "novelupdates.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 7922,
+   "domain": "techspot.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8092,
+   "domain": "conforama.fr",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8125,
+   "domain": "clearscore.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8152,
+   "domain": "weebcentral.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8213,
+   "domain": "agenteimmobiliare.info",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8248,
+   "domain": "vseosvita.ua",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8296,
+   "domain": "xxxshame.com",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8314,
+   "domain": "manga18.club",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8372,
+   "domain": "saveclip.app",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8428,
+   "domain": "loox.io",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8521,
+   "domain": "stoiximan.gr",
+   "for": "chrome",
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
+  },
+  {
+   "rank": 8532,
+   "domain": "wedos.cz",
+   "for": "chrome",
    "from": "ok",
    "to": "no-chrome-root",
    "ca": null
   },
   {
-   "rank": 6001,
-   "domain": "icons8.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6070,
-   "domain": "boozt.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6299,
-   "domain": "basecamp.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6419,
-   "domain": "dlink.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6545,
-   "domain": "eksisozluk.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6598,
-   "domain": "crowncoinscasino.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 6704,
-   "domain": "dpbosssss.mobi",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7075,
-   "domain": "rolimons.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7175,
-   "domain": "tiermaker.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7218,
-   "domain": "fortnite.gg",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7262,
-   "domain": "wtr-lab.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7329,
-   "domain": "unian.ua",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7360,
-   "domain": "libertatea.ro",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7452,
-   "domain": "printables.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7474,
-   "domain": "danas.rs",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7738,
-   "domain": "uquiz.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7756,
-   "domain": "eurogirlsescort.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7788,
-   "domain": "adam4adam.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7816,
-   "domain": "uta-net.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7825,
-   "domain": "kisskh.co",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7828,
-   "domain": "arabam.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7844,
-   "domain": "donedeal.ie",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7871,
-   "domain": "elitebabes.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7876,
-   "domain": "fanfox.net",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7948,
-   "domain": "allporncomic.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 7956,
-   "domain": "zabbix.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8004,
-   "domain": "fikfap.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8041,
-   "domain": "zerozero.pt",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8045,
-   "domain": "punchng.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8057,
-   "domain": "tukif.porn",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8072,
-   "domain": "emojidb.org",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8171,
-   "domain": "la.lv",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8194,
-   "domain": "modsfire.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8271,
-   "domain": "rule34.gg",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8364,
-   "domain": "list.am",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8366,
-   "domain": "nami.org",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8378,
-   "domain": "fanmtl.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8405,
-   "domain": "net77.cc",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8430,
-   "domain": "thothd.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8447,
-   "domain": "gate.shop",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8503,
-   "domain": "91porn.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8515,
-   "domain": "pussyspace.net",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8581,
-   "domain": "anandabazar.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 8588,
-   "domain": "zonaprop.com.ar",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
+   "rank": 8532,
+   "domain": "wedos.cz",
+   "for": "windows",
+   "from": "ok",
+   "to": "no-chrome-root",
    "ca": null
   },
   {
-   "rank": 8685,
-   "domain": "fortunebusinessinsights.com",
+   "rank": 8569,
+   "domain": "tudogostoso.com.br",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8709,
-   "domain": "dropmms.com",
+   "rank": 8609,
+   "domain": "sextb.net",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8713,
-   "domain": "surahquran.com",
+   "rank": 8633,
+   "domain": "ouo.press",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8731,
-   "domain": "balena-cloud.com",
+   "rank": 8708,
+   "domain": "teenxy.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8805,
-   "domain": "leavenworth-net.com",
+   "rank": 8743,
+   "domain": "jjgirls.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8830,
-   "domain": "momvids.com",
+   "rank": 8880,
+   "domain": "danword.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8842,
-   "domain": "snapsave.app",
+   "rank": 8917,
+   "domain": "deavita.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8913,
-   "domain": "hentairead.com",
+   "rank": 8940,
+   "domain": "gamerxyt.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8918,
-   "domain": "nhentai.to",
+   "rank": 8974,
+   "domain": "pornogratisdiario.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8921,
-   "domain": "appmedia.jp",
+   "rank": 9043,
+   "domain": "bluesystem.me",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 8963,
-   "domain": "cloudflarestream.com",
+   "rank": 9209,
+   "domain": "sexbebin.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9005,
-   "domain": "autogidas.lt",
+   "rank": 9284,
+   "domain": "wantgoo.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9045,
-   "domain": "uakino.best",
+   "rank": 9293,
+   "domain": "agones.gr",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9070,
-   "domain": "andersnoren.se",
+   "rank": 9327,
+   "domain": "mangakakalot.gg",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9076,
-   "domain": "mm-cg.com",
+   "rank": 9478,
+   "domain": "hentaila.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9103,
-   "domain": "animevost.org",
+   "rank": 9531,
+   "domain": "wri.org",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9115,
-   "domain": "diabetes.org",
+   "rank": 9594,
+   "domain": "travesticomlocal.com.br",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9172,
-   "domain": "gekso.org",
+   "rank": 9630,
+   "domain": "fastvideosave.net",
    "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9176,
-   "domain": "megapersonals.eu",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9194,
-   "domain": "dizibox.live",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9215,
-   "domain": "porndos.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9349,
-   "domain": "bluevideos.net",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9363,
-   "domain": "blockaway.net",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9399,
-   "domain": "buumal.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9406,
-   "domain": "playsport.cc",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9436,
-   "domain": "arabxn.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9513,
-   "domain": "heavy-r.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9535,
-   "domain": "clashofclans-layouts.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9549,
-   "domain": "alerts.in.ua",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9552,
-   "domain": "ymcdn.org",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9564,
-   "domain": "uafix.net",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9577,
-   "domain": "xahani.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
+   "from": "ok",
+   "to": "renewal-at-risk",
+   "ca": "WE1 (Google Trust Services)"
   },
   {
-   "rank": 9595,
-   "domain": "fsolver.fr",
+   "rank": 9683,
+   "domain": "niji-gazo.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9675,
-   "domain": "kgirls.net",
+   "rank": 9704,
+   "domain": "futbol11.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9686,
-   "domain": "bisp.gov.pk",
+   "rank": 9733,
+   "domain": "ninogaming.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
@@ -1170,53 +1042,53 @@
    "rank": 9770,
    "domain": "redlights.be",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
+   "from": "renewal-at-risk",
+   "to": "ok",
+   "ca": null
   },
   {
-   "rank": 9773,
-   "domain": "sproutgigs.com",
+   "rank": 9785,
+   "domain": "scan-manga.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9799,
-   "domain": "ioe.vn",
+   "rank": 9822,
+   "domain": "nukistream.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9835,
-   "domain": "miku-doujin.com",
+   "rank": 9858,
+   "domain": "megaescort.info",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9838,
-   "domain": "up-manga.com",
+   "rank": 9882,
+   "domain": "ladyxena.com",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9842,
-   "domain": "aeolservice.es",
+   "rank": 9884,
+   "domain": "betpawa.cd",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9874,
-   "domain": "thisiscm.com",
+   "rank": 9889,
+   "domain": "naijaprey.tv",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
@@ -1226,29 +1098,13 @@
    "rank": 9899,
    "domain": "quartier-rouge.be",
    "for": "chrome",
-   "from": "ok",
-   "to": "renewal-at-risk",
-   "ca": "WE1 (Google Trust Services)"
-  },
-  {
-   "rank": 9945,
-   "domain": "lootedpinay.com",
-   "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
    "ca": null
   },
   {
-   "rank": 9947,
-   "domain": "egy69.com",
-   "for": "chrome",
-   "from": "renewal-at-risk",
-   "to": "ok",
-   "ca": null
-  },
-  {
-   "rank": 9981,
-   "domain": "faymas.in",
+   "rank": 9980,
+   "domain": "doujin-lc.net",
    "for": "chrome",
    "from": "renewal-at-risk",
    "to": "ok",
